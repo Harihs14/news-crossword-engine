@@ -1,3 +1,4 @@
 data/news/
 __pycache__/
 *.pyc
+runs/practice*/

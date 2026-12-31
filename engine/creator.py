@@ -17,13 +17,14 @@ from .config import ARTICLE_CHARS, CREATOR_MODEL, PERSONAS, STYLES
 from .learner import SolveModel, best_recipe, observations, on_target
 from .llm import STR, arr, ask, obj
 
-ANSWERS_PER_ARTICLE = 3
 KEEP_LESSONS = 4
 SETTER = "You set a daily news crossword that people look forward to. You write short, clear, accurate clues."
 
-# Stories nobody wants in a morning puzzle.
+# Stories nobody wants in a morning puzzle: death, violence, and gossip about private lives.
 GRIM = re.compile(r"\b(dead|dies?|died|deaths?|kill\w*|murder\w*|rape\w*|suicide|molest\w*|assault\w*|abus\w*|"
-                  r"funeral|bodies|corpse|stabb\w*|terror\w*|bomb\w*|massacre|genocide|cancer|crash\w*)\b", re.I)
+                  r"funeral|bodies|corpse|stabb\w*|terror\w*|bomb\w*|massacre|genocide|cancer|crash\w*|firing|gunm[ae]n|shot dead|"
+                  r"passes away|passed away|remembering|tributes?|mourn\w*|earthquake|dating|divorce\w*|affair|rumou?rs?|"
+                  r"nude|sex\w*|arrest\w*)\b", re.I)
 DULL = set("""the and for are but not you all any can had her was one our out has him his how its may new now old see
 two way who did get let say she too use that with have this will your from they know want been good much some time very
 when come here just like long make many more only over such take than them well were what said says year years also
@@ -33,7 +34,7 @@ should since through told until week weeks month months today people according i
 monday tuesday wednesday thursday friday saturday sunday january february march april june july august september
 october november december guardian article around because against another already without within became become across
 himself herself themselves something nothing however though although having made went going back down even next then
-four five six seven eight nine ten million billion per cent percent read photo image via film movie match team""".upper().split())
+four five six seven eight nine ten million billion per cent percent read photo image via film movie match team india indian south north east west new day december official statement""".upper().split())
 
 
 class Creator:
@@ -51,43 +52,57 @@ class Creator:
     # ---------- create ----------
 
     def create(self, articles, seed):
+        self.drafts = []                      # every clue written, kept for the record
         cands = []
         for i, a in enumerate(articles):
-            if GRIM.search(a["title"]):
-                continue
-            cands += self._write(i, articles, seed)
+            if not GRIM.search(a["title"]):
+                cands += self._write(i, articles, seed)
         rows, words = grid.make(cands, self.model, self.recipe, seed)[0]
         predicted = {u: [self.model.p(u, w["topic"], w["depth"], w["style"], w["crossing"])
                          for w in words] for u in PERSONAS}
-        return {"grid": rows, "words": words, "candidates": len(cands),
+        return {"grid": rows, "words": words, "recipe": self.recipe, "drafts": self.drafts,
                 "predicted": {u: {"expected_solved": round(sum(p), 1), "chance_on_target": round(on_target(p), 2)}
                               for u, p in predicted.items()}}
 
     def _write(self, i, articles, seed):
         a = articles[i]
         text = f"{a['title']}\n\n{a['body'][:ARTICLE_CHARS]}"
-        options = answer_options(a)
-        if len(options) < ANSWERS_PER_ARTICLE:
+        head, body = answer_options(a, articles)
+        # one word that any headline reader has seen, and two that only a reader of the story would know
+        slots = {f"answer_{n}": o for n, o in enumerate([o for o in (head[:6], body[:10:2], body[1:10:2]) if o], 1)}
+        if not slots:
             return []
+        lists = "\n".join(f"{k}: choose one of {', '.join(o)}" for k, o in slots.items())
         d = ask(CREATOR_MODEL, SETTER, f"""{text}
 
-Choose the {ANSWERS_PER_ARTICLE} best crossword answers from this story. Allowed words: {', '.join(options)}.
-Pick words that matter to the story: names, teams, places, titles, or a vivid noun.
+You are writing crossword clues from this story. Choose the words that matter most to it:
+{lists}
 
-Write two clues for each answer. Both must be true to the story, at most 14 words, and must not contain the answer.
-- plain: tells what happened, so anyone who saw this story knows the word.
-- tricky: points at the same word from the side, with a hint or a deduction. It must still have one fair answer.
-The reader does not have the story in front of them, so say who or what the clue is about.
+For each chosen word write two different clues, at most 14 words each. Both must be true to the story and must not
+contain the word itself.
+- plain: say what happened, with a real name, place or number from the story, so the reader knows which news it is.
+- tricky: point at the same word from the side, still with one real detail from this story.
+
+The reader sees only the clue. "The team leader made a surprising decision" is bad: which team, what decision?
+Good clues, from made-up news:
+- TROPHY, plain: Silverware Kerala lifted after beating Goa on penalties
+- TROPHY, tricky: It left Kochi in the arms of the Kerala captain
+- MUMBAI, plain: City where the new metro line opened to 90,000 riders
+- MUMBAI, tricky: Home of the Gateway, and now of a 33 km underground line
 {self._lesson_text()}""",
-                obj(items=arr(obj(answer={"type": "string", "enum": options}, plain=STR, tricky=STR),
-                              ANSWERS_PER_ARTICLE, ANSWERS_PER_ARTICLE)), seed, temperature=0.6)
+                obj(**{k: obj(answer={"type": "string", "enum": o}, plain=STR, tricky=STR) for k, o in slots.items()}),
+                seed, temperature=0.6)
         clues = []
-        for it in (d or {}).get("items", []):
+        for it in (d or {}).values():
             for style in STYLES:
                 clue = tidy(it[style], it["answer"])
                 if clue and all(c["clue"] != clue for c in clues):
                     clues.append({"answer": it["answer"], "clue": clue, "style": style})
-        return [c for c in (self._finish(c, i, articles) for c in self._open_book_test(text, clues, seed)) if c]
+        fair = self._open_book_test(text, clues, seed)
+        done = [self._finish(c, i, articles) for c in clues]
+        self.drafts += [{**{k: c[k] for k in ("answer", "clue", "topic", "depth", "style")}, "fair": c0 in fair}
+                        for c0, c in zip(clues, done)]
+        return [c for c0, c in zip(clues, done) if c0 in fair]
 
     def _lesson_text(self):
         out = ""
@@ -147,22 +162,28 @@ The reader does not have the story in front of them, so say who or what the clue
         self.lessons = {k: v[-KEEP_LESSONS:] for k, v in lessons.items()}      # newest last
 
 
-def answer_options(a):
-    """Words from the article that could be answers. Because the model may only choose from these,
-    an answer that is not in the news is impossible."""
+def answer_options(a, articles):
+    """Words from the article that could be answers, best first: (seen in a headline, only in the text).
+    The model may only choose from these, so an answer that is not in the news is impossible."""
     text = f"{a['title']}. {a['body'][:ARTICLE_CHARS]}"
-    title = {w.upper() for w in re.findall(r"[A-Za-z]+", a["title"])}
-    score = {}
-    for m in re.finditer(r"(?<![\w'’.-])[A-Za-z]{3,9}(?![\w'’-])", text):
-        w = m.group()
-        if w.upper() in DULL or (w.isupper() and len(w) < 5):
+    heads = {w.upper() for b in articles for w in re.findall(r"[A-Za-z]+", b["title"])}
+    score, part = {}, {}
+    for m in re.finditer(r"(?<![\w'’.-])[A-Za-z]{3,9}(?![\w'’-])", a["title"] + ". " + a["body"][:ARTICLE_CHARS]):
+        w, key = m.group(), m.group().upper()
+        if key in DULL or (w.isupper() and len(w) < 5):
             continue
-        inside = text[max(0, m.start() - 2):m.start()]
-        named = w[0].isupper() and not re.search(r"[.!?\"“]\s?$", inside)
-        score[w.upper()] = score.get(w.upper(), 0) + (3 if named else 0.5)
-    for w in score:
-        score[w] = min(score[w], 9) + (4 if w in title else 0) + (len(w) >= 5)
-    return sorted(score, key=lambda w: (-score[w], w))[:24]
+        if m.start() < len(a["title"]):                # headlines capitalise everything, so judge names in the text
+            score[key] = score.get(key, 0) + 2
+            continue
+        named = w[0].isupper() and re.search(r"[a-z,] $", text[max(0, m.start() - 2):m.start()])
+        score[key] = score.get(key, 0) + (3 if named else 0.4)
+        if w[0].isupper():
+            # half a name ("South" in South Africa) makes an unfair answer; a surname is fine
+            follows = bool(re.match(r" [A-Z][a-z]", text[m.end():m.end() + 3]))
+            part[key] = part.get(key, 0) + (1 if follows else -1)
+    ranked = sorted((w for w in score if part.get(w, 0) <= 0),
+                    key=lambda w: (-min(score[w], 9) - (len(w) >= 5), w))
+    return [w for w in ranked if w in heads], [w for w in ranked if w not in heads]
 
 
 def tidy(clue, answer):

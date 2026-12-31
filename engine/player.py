@@ -4,32 +4,35 @@ Two steps for each persona, both starting from nothing:
 1. Read. The persona gets full articles on its own topic and notes the few facts
    it would still remember that evening. The articles are then gone.
 2. Play. With only those notes, the day's headlines and the letters so far, it
-   says what each open clue might be and how sure it is, then writes in the one
-   it is surest of. This file, not the model, marks the guess, fills in the
+   answers each open clue three times. How often it gives the same answer is how
+   sure it is, and it writes in the one it is surest of. This file, not the model, marks the guess, fills in the
    letters and counts the misses.
 """
 import random
 import re
+from functools import lru_cache
 
 from .config import ARTICLE_CHARS, PERSONAS, PLAYER_MODEL
 from .llm import STR, arr, ask, obj
 
 FACTS = 3
-SURE_ENOUGH = 20          # below this the persona leaves the word blank rather than guess
+TRIES = 3
+SURE_ENOUGH = 2           # the same answer at least twice out of three, otherwise the word is left blank
 
 
 def read_news(persona, articles, seed):
-    me, facts = PERSONAS[persona], []
-    for a in articles:
-        if a["topic"] != me["reads"]:
-            continue
-        d = ask(PLAYER_MODEL, f"You are {me['who']}, an ordinary reader with an ordinary memory.",
-                f"{a['title']}\n\n{a['body'][:ARTICLE_CHARS]}\n\nYou read this over breakfast. It is evening now. "
-                f"Write the {FACTS} facts you would still remember, one short sentence each. Use the names of the main "
-                "people, teams or titles. Forget the small details.",
-                obj(facts=arr(STR, 1, FACTS)), seed, max_tokens=220)
-        facts += [str(f) for f in (d or {}).get("facts", [])[:FACTS]]
-    return facts
+    mine = tuple((a["title"], a["body"][:ARTICLE_CHARS]) for a in articles if a["topic"] == PERSONAS[persona]["reads"])
+    return [f for title, body in mine for f in _remember(persona, title, body, seed)]
+
+
+@lru_cache(None)        # same article, same seed, same notes: saves time, changes nothing
+def _remember(persona, title, body, seed):
+    d = ask(PLAYER_MODEL, f"You are {PERSONAS[persona]['who']}, an ordinary reader with an ordinary memory.",
+            f"{title}\n\n{body}\n\nYou read this over breakfast. It is evening now. "
+            f"Write the {FACTS} facts you would still remember, one short sentence each. Use the names of the main "
+            "people, teams or titles. Forget the small details.",
+            obj(facts=arr(STR, 1, FACTS)), seed, max_tokens=220)
+    return tuple(str(f) for f in (d or {}).get("facts", [])[:FACTS])
 
 
 def _cells(w):
@@ -38,21 +41,24 @@ def _cells(w):
 
 
 def _think(persona, memory, clue, pattern, seed):
-    """What could this clue be? Returns (guess, how sure). Words that do not fit the squares are dropped."""
+    """What could this clue be? Returns (guess, how many of the tries agreed)."""
     known = "" if set(pattern) == {"_"} else f" Letters so far: {' '.join(pattern)}."
-    d = ask(PLAYER_MODEL,
-            f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer honestly from what you know.",
-            f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\n"
-            "Give up to 3 possible answers, best first, and how sure you are of the first one from 0 to 100. "
-            "If you have no idea, give 0.",
-            obj(answers=arr(STR, 1, 3), sure={"type": "integer", "minimum": 0, "maximum": 100}), seed, max_tokens=90)
-    if not d:
+    # a person can count squares and small models cannot, so the reply is held to the shape of the squares
+    shape = "^" + "".join("[A-Z]" if ch == "_" else ch for ch in pattern) + "$"
+    votes = {}
+    for n in range(TRIES):
+        d = ask(PLAYER_MODEL,
+                f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know.",
+                f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\n"
+                "What is the word?",
+                obj(answer={"type": "string", "pattern": shape}), seed + 101 * n, temperature=0.8, max_tokens=30)
+        a = re.sub(r"[^A-Z]", "", str((d or {}).get("answer", "")).upper())
+        if re.match(shape, a):
+            votes[a] = votes.get(a, 0) + 1
+    if not votes:
         return "", 0
-    for n, a in enumerate(d["answers"]):
-        a = re.sub(r"[^A-Z]", "", str(a).upper())
-        if len(a) == len(pattern) and all(p in ("_", ch) for p, ch in zip(pattern, a)):
-            return a, max(0, int(d["sure"]) - 15 * n)
-    return "", 0
+    best = max(votes, key=votes.get)
+    return best, votes[best]
 
 
 def play_one(persona, words, articles, seed=1):

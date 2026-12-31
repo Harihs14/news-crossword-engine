@@ -113,8 +113,13 @@ def make(cands, model, recipe, seed, seconds=25):
         cross = _crossings(placed)
         fit = sum(math.log(on_target([model.p(u, p[0]["topic"], p[0]["depth"], p[0]["style"], x)
                                       for p, x in zip(placed, cross)]) + 1e-6) for u in PERSONAS)
+        have = {}
+        for p in placed:
+            k = "/".join((p[0]["topic"], p[0]["depth"], p[0]["style"]))
+            have[k] = have.get(k, 0) + 1
+        off_recipe = sum(abs(have.get(k, 0) - recipe.get(k, 0)) for k in set(have) | set(recipe)) / 2
         fun = sum(p[0]["fun"] for p in placed) / WORDS
-        score = fit + 0.5 * fun + 1.0 * sum(cross) / WORDS
+        score = fit + 0.5 * fun + 1.0 * sum(cross) / WORDS - 0.3 * off_recipe
         if score > best_score:
             best, best_score = (grid, placed, cross), score
     if not best:

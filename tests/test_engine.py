@@ -32,15 +32,13 @@ class FakeModel:
     """Stands in for every model call. Its player solves by a fixed hidden rule the creator is never told."""
 
     def __init__(self, seed):
-        self.rng = random.Random(seed)
+        self.seed = seed
 
     def ask(self, model, system, prompt, schema, seed, **_):
-        if "Choose the" in prompt:
+        if "Choose the words" in prompt:
             n = int(prompt.split("Story ")[1].split()[0])
-            a = WORDS[n]
-            others = [w for w in schema["properties"]["items"]["items"]["properties"]["answer"]["enum"] if w != a]
-            return {"items": [{"answer": x, "plain": f"Hint number {n} plain", "tricky": f"Hint number {n} tricky"}
-                              for x in [a] + others[:2]]}
+            slot = next(k for k, v in schema["properties"].items() if WORDS[n] in v["properties"]["answer"]["enum"])
+            return {slot: {"answer": WORDS[n], "plain": f"Hint number {n} plain", "tricky": f"Hint number {n} tricky"}}
         if "Answer each clue" in prompt:
             n = int(prompt.split("Hint number ")[1].split()[0])
             return {"answers": [WORDS[n]] * schema["properties"]["answers"]["minItems"]}
@@ -52,7 +50,8 @@ class FakeModel:
             assert WORDS[n].lower() not in prompt.lower(), "an answer leaked to the player"
         who = next(u for u, p in PERSONAS.items() if p["who"] in system)
         p = 0.95 if TOPICS[n // 12] == PERSONAS[who]["reads"] else 0.8 if n % 2 == 0 else 0.1
-        return {"answers": [WORDS[n]] if self.rng.random() < p else ["NO"], "sure": self.rng.randint(40, 90)}
+        knows = random.Random(f"{who}{n}{seed // 1000}{self.seed}").random() < p      # same answer on every try
+        return {"answer": WORDS[n] if knows else "NO"}
 
 
 class Tests(unittest.TestCase):
@@ -72,7 +71,16 @@ class Tests(unittest.TestCase):
     def test_answers_must_really_be_in_the_news(self):
         news = fake_news()
         text = (news[0]["title"] + news[0]["body"]).upper()
-        self.assertTrue(all(w in text for w in creator.answer_options(news[0])))
+        head, body = creator.answer_options(news[0], news)
+        self.assertIn("ORANGE", head)
+        self.assertTrue(all(w in text for w in head + body))
+
+    def test_half_of_a_name_is_not_an_answer(self):
+        a = {"title": "Bavuma leads fightback", "body": "Captain Temba Bavuma led South Africa well. Later South Africa won, and Bavuma smiled."}
+        words = sum(creator.answer_options(a, [a]), [])
+        self.assertIn("BAVUMA", words)
+        self.assertNotIn("SOUTH", words)
+        self.assertNotIn("TEMBA", words)
 
     def test_bad_clues_are_rejected(self):
         self.assertEqual(creator.tidy("Won the final by two wickets (5)", "INDIA"), "Won the final by two wickets")
