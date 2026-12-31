@@ -20,7 +20,7 @@ PERSONAS = {
     "current_affairs_fan": {"reads": "current_affairs", "limit": 6, "who": "a current affairs fan who follows politics, business and tech"},
 }
 
-CREATOR_MODEL = os.environ.get("CREATOR_MODEL", "gemma3:4b-it-qat")     # writes the clues; "claude:sonnet" also works
-PLAYER_MODEL = "llama3.2:latest"       # a different model, so the player does not think like the setter
+CREATOR_MODEL = os.environ.get("CREATOR_MODEL", "claude:sonnet")     # writes the clues; any Ollama model works too
+PLAYER_MODEL = "llama3.2:latest"       # a small local model, not the setter's, so they do not think alike
 ARTICLES_PER_TOPIC = 8
 ARTICLE_CHARS = 2400                   # how much of a long article is read, by creator and player alike

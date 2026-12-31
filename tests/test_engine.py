@@ -43,7 +43,7 @@ class FakeModel:
             out = {}
             for w in schema["properties"]:
                 n = WORDS.index(w) if w in WORDS else 99
-                out[w] = {s: {"kind": f"Hint number {n} Page", "link": "that", "fact": s} for s in STYLES}
+                out[w] = {"skip": False} | {s: {"kind": f"Hint number {n} Page", "link": "that", "fact": s} for s in STYLES}
             return out
         if "Answer each clue" in prompt:
             n = int(prompt.split("Hint number ")[1].split()[0])
@@ -103,6 +103,11 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(memory["headlines"]), len(news))
         self.assertFalse(any("Album" in line or "Merger" in line for line in memory["lines"]))
         self.assertNotIn("merger", player.recall(memory, "Hint about text number 25").lower().replace("story 25", ""))
+
+    def test_player_does_not_answer_with_a_word_from_the_clue(self):
+        with mock.patch.object(player, "ask", lambda *a, **k: {"answer": "Nikhat"}):
+            memory = {"lines": ["Nikhat Zareen won."], "headlines": ["Zareen in final"]}
+            self.assertEqual(player._think("sports_fan", memory, "Boxer Nikhat who won the final", "______", 1)[0], "")
 
     def test_words_never_reached_teach_nothing(self):
         from engine.learner import observations

@@ -3,20 +3,22 @@
 Two agents. The **creator** turns one day of news into a 9x9 crossword with 8 words. The **player** plays it as three
 different readers. After each round the creator changes itself, using only how the player played.
 
-Everything runs on your own machine with small open models. No API key, no cost.
+The creator writes its clues with Claude. The player is a small open model on your own machine, so it stays the same.
 
 ## Run it
 
-You need Python 3.10 or newer (no packages to install) and [Ollama](https://ollama.com).
+You need Python 3.10 or newer (no packages to install), [Ollama](https://ollama.com) for the player, and
+[Claude Code](https://claude.com/claude-code), signed in, for the creator.
 
 ```
-ollama pull gemma3:4b-it-qat
 ollama pull llama3.2
 python run.py all 2026-12-22 2026-12-23 2026-12-24 2026-12-25 2026-12-26 2026-12-28 2026-12-29 2026-12-30
 ```
 
-The first 5 days are the learning rounds. The last 3 are the final run, on days the creator has not seen. Results go to
+The first 5 days are the learning rounds. The last 3 are the final run, on days the creator has not seen. A full run takes a few hours on a laptop. Results go to
 `runs/main/`. To run your own, use `--run mytest`. If it stops, run the same command again and it carries on.
+
+No Claude? Set `CREATOR_MODEL=gemma3:4b-it-qat` after `ollama pull gemma3:4b-it-qat`. It works, but its clues are weaker.
 
 | Command | What it does |
 |---|---|

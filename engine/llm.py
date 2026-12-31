@@ -1,4 +1,4 @@
-"""One small wrapper around a local Ollama server. Nothing leaves the machine and nothing costs money.
+"""One small wrapper for both models: the player on a local Ollama server, the creator on Claude or on Ollama.
 
 Every call is a single message with no history, so nothing carries over from one
 call to the next. Replies are forced into a JSON schema, which small models need.

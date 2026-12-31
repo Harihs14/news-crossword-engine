@@ -95,15 +95,20 @@ plain: say exactly who or what the answer is, then the main thing it did or that
 tricky: give only a loose but true kind (such as "Star", "City", "Company"), then a smaller fact, so the reader has to think.
 Each fact is 4 to 10 words and includes another name or number from the news. Never use the answer word itself.
 
+If the answer is one part of a person's name, give the other part or say "Surname of", so only one word fits.
+Set skip to true for an answer that is a dull everyday word, a child or private person, or too obscure to be fair.
+
 Examples from made-up news, for the answer KOCHI:
 plain: kind "Kerala port city", link "where", fact "Goa lost the cup final on penalties"
 tricky: kind "City", link "whose", fact "new metro line carried 90,000 riders in one day"
 Example for the answer KAPOOR:
 plain: kind "Actor", link "who", fact "sang live at the Pune premiere of Monsoon"
 tricky: kind "Star", link "who", fact "swapped his script for a microphone in Pune"
-{self._lesson_text()}""", obj(**{w: obj(plain=part(), tricky=part()) for w in words}), seed, temperature=0.4, max_tokens=900)
+{self._lesson_text()}""", obj(**{w: obj(skip={"type": "boolean"}, plain=part(), tricky=part()) for w in words}), seed, temperature=0.4, max_tokens=900)
         clues = []
         for w in words:
+            if (d or {}).get(w, {}).get("skip"):
+                continue
             for style in STYLES:
                 c = (d or {}).get(w, {}).get(style)
                 clue = tidy(join(c), w) if c else None

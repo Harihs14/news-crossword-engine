@@ -59,6 +59,14 @@ def _cells(w):
     return [(w["row"] + dr * i, w["col"] + dc * i) for i in range(len(w["answer"]))]
 
 
+def _nearest(guess, in_mind):
+    """Repairs a slip of one letter in a word the persona is looking at."""
+    if guess.upper() in in_mind:
+        return guess
+    near = [w for w in sorted(in_mind) if len(w) == len(guess) and sum(x != y for x, y in zip(w, guess.upper())) == 1]
+    return near[0].capitalize() if near else guess
+
+
 def _think(persona, memory, clue, pattern, seed):
     """What could this clue be? Returns (guess, how many of the tries agreed, all tries)."""
     memory = recall(memory, clue)
@@ -66,6 +74,8 @@ def _think(persona, memory, clue, pattern, seed):
     # written like a name, "Kohli" and not "KOHLI", because that is how the model knows words
     shape = "^" + "".join(("[A-Z]" if i == 0 else "[a-z]") if ch == "_" else ch if i == 0 else ch.lower()
                           for i, ch in enumerate(pattern)) + "$"
+    in_clue = {w.upper() for w in re.findall(r"[A-Za-z]+", clue)}       # nobody answers with a word the clue already says
+    fits = lambda x: re.match(shape, x) and x.upper() not in in_clue
     in_mind = {w.upper() for w in re.findall(r"[A-Za-z]+", memory) if len(w) == len(pattern)}
     system = f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know."
     prompt = (f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\n"
@@ -74,16 +84,17 @@ def _think(persona, memory, clue, pattern, seed):
     for n in range(TRIES):
         d = ask(PLAYER_MODEL, system, prompt, obj(answer=STR), seed + 101 * n, temperature=0.5, max_tokens=30)
         a = re.sub(r"[^a-z]", "", str((d or {}).get("answer", "")).lower()).capitalize()
-        if not re.match(shape, a):
-            # a person counts the squares, sees it does not fit and thinks again
+        if not fits(a):
+            # A person counts the squares, sees it does not fit and thinks again. Held to the squares, the model
+            # can make words up, so this second thought only counts if it is a word it remembers from today.
             d = ask(PLAYER_MODEL, system, f"{prompt} It is not {a or 'blank'}, that does not fit the squares.",
                     obj(answer={"type": "string", "pattern": shape}), seed + 101 * n, temperature=0.5, max_tokens=30)
-            a = str((d or {}).get("answer", ""))
-        if re.match(shape, a):
+            a = _nearest(str((d or {}).get("answer", "")), in_mind)
+            if a.upper() not in in_mind:
+                continue
+        a = _nearest(a, in_mind)
+        if fits(a):
             a = a.upper()
-            if a not in in_mind:            # a slip of one letter in a word it is looking at
-                near = [w for w in sorted(in_mind) if sum(x != y for x, y in zip(w, a)) == 1 and re.match(shape, w.capitalize())]
-                a = near[0] if near else a
             votes[a] = votes.get(a, 0) + 1
     if not votes:
         return "", 0, votes
