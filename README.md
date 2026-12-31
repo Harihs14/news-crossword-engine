@@ -34,7 +34,7 @@ Open `runs/main/final/play.html` in a browser to play the three puzzles yourself
 2. `engine/creator.py` picks answers and writes a plain and a tricky clue for each. The model can only choose words that
    are in the article, and every clue must pass an open-book test: a fresh call, holding the article, has to get the answer.
 3. `engine/grid.py` tries thousands of layouts and keeps the one most likely to land all three readers on 5 or 6.
-4. `engine/player.py` reads as one persona, keeps a few facts per article, then plays from memory. Code marks the guesses.
+4. `engine/player.py` reads as one persona, forgets part of what it read, then plays from the lines each clue brings back. Code marks the guesses.
 5. `engine/learner.py` updates the creator's estimate of who can solve what, and from that the mix of words it aims for.
 
 The creator is never told what the three readers like. It starts at 50% for everything and finds out from the plays.

@@ -23,6 +23,10 @@ def _gap(n):
     return max(TARGET[0] - n, n - TARGET[1], 0)
 
 
+def _average(p):
+    return {u: round(mean(x["words_solved"] for x in p["plays"] + p.get("extra_plays", []) if x["persona"] == u), 1) for u in PERSONAS}
+
+
 def _diagnosis(p):
     """Plain words for the numbers the creator acted on."""
     out = []
@@ -54,7 +58,7 @@ def improvement_log(run):
         bb, ba = c["before"]["beliefs"], c["after"]["beliefs"]
         shifts = sorted(((abs(ba[u][k] - bb[u][k]), u, k) for u in ba for k in ba[u]), reverse=True)[:5]
         entries.append({"round": r["round"], "news_date": p["news_date"], "words_solved": s,
-                        "gave_up": {x["persona"]: x["gave_up"] for x in p["plays"]},
+                        "average_of_3_sittings": _average(p), "gave_up": {x["persona"]: x["gave_up"] for x in p["plays"]},
                         "creator_expected": {u: v["expected_solved"] for u, v in p["predicted"].items()},
                         "what_it_worked_out": _diagnosis(p), "recipe_changes": moves,
                         "beliefs_changed_most": [{"persona": u, "kind_of_word": k, "from": bb[u][k], "to": ba[u][k]} for _, u, k in shifts],
@@ -62,6 +66,7 @@ def improvement_log(run):
         e = entries[-1]
         detail += ["", f"## Round {r['round']}: {p['news_date']}", "",
                    "Solved: " + ", ".join(f"{SHORT[u]} {s[u]}/8" for u in PERSONAS)
+                   + ". Average over 3 sittings: " + ", ".join(str(e["average_of_3_sittings"][u]) for u in PERSONAS)
                    + ". The creator expected " + ", ".join(str(e["creator_expected"][u]) for u in PERSONAS) + ".", "",
                    "| Word | Clue | Topic | Answer found in | Clue style | " + " | ".join(SHORT[u] for u in PERSONAS) + " |",
                    "|---|---|---|---|---|---|---|---|"]

@@ -28,14 +28,16 @@ def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def puzzle_round(creator, day, puzzle_id, seed):
-    """Create one puzzle, then have the player play it."""
+def puzzle_round(creator, day, puzzle_id, seed, sittings=1):
+    """Create one puzzle, then have the player play it. The first sitting is the score.
+    Extra sittings (same player, another random seed) only give the creator more to learn from."""
     articles = news.load(day)
     print(f"[{puzzle_id}] {day}: creator v{creator.version} is writing the puzzle", flush=True)
     made = creator.create(articles, seed)
     print(f"[{puzzle_id}] playing: " + ", ".join(w["answer"] for w in made["words"]), flush=True)
     plays = player.play(made["words"], articles)
     puzzle = {"puzzle_id": puzzle_id, "news_date": day, **made, "plays": plays,
+              "extra_plays": [x for k in range(1, sittings) for x in player.play(made["words"], articles, seed=k + 1)],
               "headlines": [a["title"] for a in articles]}
     for w in puzzle["words"]:
         a = articles[w["article"]]
@@ -63,7 +65,7 @@ def learn(run, days):
         out = run / "rounds" / f"round_{n}.json"
         if not out.exists():
             creator = cr.load(run / f"creator_v{n - 1}.json")
-            puzzle = puzzle_round(creator, day, f"round-{n}", seed=n)
+            puzzle = puzzle_round(creator, day, f"round-{n}", seed=n, sittings=3)
             change = creator.learn(puzzle)
             save(run / f"creator_v{n}.json", creator.state())
             save(out, {"round": n, "puzzle": puzzle, "change": change})
@@ -84,7 +86,7 @@ def final(run, days):
     report.playable(run)
 
 
-def compare(run, days, replays=1):
+def compare(run, days, replays=2):
     """Is the improvement real? Same days, same player, but the creator from before round 1."""
     for n, day in enumerate(days, 1):
         out = run / "compare" / f"untrained-{n}.json"

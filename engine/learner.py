@@ -44,13 +44,13 @@ class SolveModel:
     def learn(self, new_observations):
         self.obs += new_observations
         rows = [(features(o["persona"], o["topic"], o["depth"], o["style"], o["crossing"]),
-                 o["solved"]) for o in self.obs]
-        w = {k: 0.0 for f, _ in rows for k in f}
+                 o["solved"], o["weight"]) for o in self.obs]
+        w = {k: 0.0 for f, _, _ in rows for k in f}
         lr = 4.0 / (len(rows) + 4)
         for _ in range(3000):                       # convex, so plain gradient ascent is enough
             g = {k: -v / PRIOR_SD ** 2 for k, v in w.items()}
-            for f, y in rows:
-                err = y - _sig(sum(w[k] * v for k, v in f.items()))
+            for f, y, weight in rows:
+                err = weight * (y - _sig(sum(w[k] * v for k, v in f.items())))
                 for k, v in f.items():
                     g[k] += err * v
             for k in w:
@@ -70,13 +70,15 @@ def observations(puzzle):
     nothing about how hard those words were.
     """
     by_id = {w["id"]: w for w in puzzle["words"]}
+    sittings = 1 + len(puzzle.get("extra_plays", [])) // len(PERSONAS)
+    weight = round(sittings ** -0.5, 2)       # three tries at one clue tell you less than three clues
     rows = []
-    for play in puzzle["plays"]:
+    for play in puzzle["plays"] + puzzle.get("extra_plays", []):
         for a in play["attempts"]:
             w = by_id[a["word"]]
             rows.append({"persona": play["persona"], "topic": w["topic"], "depth": w["depth"],
                          "style": w["style"], "crossing": w["crossing"],
-                         "solved": int(a["guess"] == w["answer"])})
+                         "solved": int(a["guess"] == w["answer"]), "weight": weight})
     return rows
 
 

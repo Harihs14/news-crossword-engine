@@ -18,6 +18,7 @@ from .learner import SolveModel, best_recipe, observations, on_target
 from .llm import STR, arr, ask, obj
 
 KEEP_LESSONS = 4
+LINKS = ["who", "whose", "where", "that", "which", "in which"]
 SETTER = "You set a daily news crossword that people look forward to. You write short, clear, accurate clues."
 
 # Stories nobody wants in a morning puzzle: death, violence, and gossip about private lives.
@@ -35,6 +36,11 @@ monday tuesday wednesday thursday friday saturday sunday january february march 
 october november december guardian article around because against another already without within became become across
 himself herself themselves something nothing however though although having made went going back down even next then
 four five six seven eight nine ten million billion per cent percent read photo image via film movie match team india indian south north east west new day official statement
+pakistani african lankan australian english chinese american british bangla bangladeshi israeli russian european asian
+board league cup final test school area green blue gold seals strip times office court house police road park cricket
+football stadium assembly congress seats section team club trust fund bank central state city district high supreme
+chief sir shri smt prime dear love life world big top best full free live super royal star stars award awards season
+episode series show song songs film films actors players minister ministry cabinet indians hindi english tamil
 lanka africa zealand kong pradesh bengal nadu kingdom states khan singh kumar instagram twitter facebook youtube journal
 press ltd limited party group minister president singer actor actress player captain""".upper().split())
 
@@ -69,42 +75,42 @@ class Creator:
     def _write(self, i, articles, seed):
         a = articles[i]
         head, body = answer_options(a, articles)
+        words = head[:2] + body[:2]
+        if not words:
+            return []
+        text = f"{a['title']}\n\n{a['body'][:ARTICLE_CHARS]}"
+        about = "\n".join(f"- {w}: {evidence(w, a)}" for w in words)
+        part = lambda: obj(kind=STR, link={"type": "string", "enum": LINKS}, fact=STR)
+        d = ask(CREATOR_MODEL, SETTER, f"""{a['title']}
+{a['body'][:900]}
+
+Write crossword clues for these answers, using only this news:
+{about}
+
+Build every clue from three parts that read as one phrase describing the answer: kind + link + fact.
+plain: say exactly who or what the answer is, then the main thing it did or that happened to it in this news.
+tricky: give only a loose kind ("Player", "City", "Company"), then a smaller fact, so the reader has to think.
+Each fact is 4 to 10 words and includes another name or number from the news. Never use the answer word itself.
+
+Examples from made-up news, for the answer KOCHI:
+plain: kind "Kerala port city", link "where", fact "Goa lost the cup final on penalties"
+tricky: kind "City", link "whose", fact "new metro line carried 90,000 riders in one day"
+Example for the answer KAPOOR:
+plain: kind "Actor", link "who", fact "sang live at the Pune premiere of Monsoon"
+tricky: kind "Star", link "who", fact "swapped his script for a microphone in Pune"
+{self._lesson_text()}""", obj(**{w: obj(plain=part(), tricky=part()) for w in words}), seed, temperature=0.4, max_tokens=900)
         clues = []
-        for answer in head[:2] + body[:2]:
-            clues += self._clues_for(answer, a, seed)
-        fair = self._open_book_test(f"{a['title']}\n\n{a['body'][:ARTICLE_CHARS]}", clues, seed)
+        for w in words:
+            for style in STYLES:
+                c = (d or {}).get(w, {}).get(style)
+                clue = tidy(f"{c['kind']} {c['link']} {c['fact']}", w) if c else None
+                if clue and specific(clue, a) and all(x["clue"] != clue for x in clues):
+                    clues.append({"answer": w, "clue": clue, "style": style})
+        fair = self._open_book_test(text, clues, seed)
         done = [self._finish(c, i, articles) for c in clues]
         self.drafts += [{**{k: c[k] for k in ("answer", "clue", "topic", "depth", "style")}, "fair": c0 in fair}
                         for c0, c in zip(clues, done)]
         return [c for c0, c in zip(clues, done) if c0 in fair]
-
-    def _clues_for(self, answer, a, seed):
-        """One small job at a time: turn the sentences that mention one word into two clues for it."""
-        got, note = {}, ""
-        for attempt in range(2):
-            d = ask(CREATOR_MODEL, SETTER, f"""Today's news: {a['title']}
-What it says about {answer.title()}: {evidence(answer, a)}
-
-Write two crossword clues for the answer {answer}, each at most 14 words, using only the facts above.
-- plain: say what happened, so anyone who saw this news gets it.
-- tricky: point at {answer.title()} from the side, so the reader has to think for a moment.
-Each clue must name another person, team, place, title or number from the facts above, so the reader knows which news
-it is. Never use the word {answer} itself.
-
-Examples from made-up news:
-- TROPHY, plain: Silverware Kerala lifted after beating Goa on penalties
-- TROPHY, tricky: It left Kochi in the arms of the Kerala captain
-- KAPOOR, plain: Surname of the actor who sang live at the Pune premiere of Monsoon
-- KAPOOR, tricky: He swapped his script for a microphone in Pune
-{self._lesson_text()}{note}""", obj(plain=STR, tricky=STR), seed + attempt, temperature=0.5, max_tokens=120)
-            for style in STYLES:
-                clue = tidy((d or {}).get(style, ""), answer)
-                if style not in got and clue and specific(clue, a) and clue not in got.values():
-                    got[style] = clue
-            if len(got) == len(STYLES):
-                break
-            note = f"\nYour last try had no name or number from the facts, or used the word {answer}. Do better."
-        return [{"answer": answer, "clue": c, "style": s} for s, c in got.items()]
 
     def _lesson_text(self):
         out = ""
@@ -153,13 +159,18 @@ Examples from made-up news:
         """Good clue: some personas got it and it took some thought or knowledge. Bad clue: all who tried missed."""
         lessons = {"worked": list(self.lessons["worked"]), "failed": list(self.lessons["failed"])}
         for w in puzzle["words"]:
-            tries = [a["guess"] for p in puzzle["plays"] for a in p["attempts"] if a["word"] == w["id"]]
-            solved = sum(g == w["answer"] for g in tries)
+            who = {}
+            for p in puzzle["plays"] + puzzle.get("extra_plays", []):
+                for a in p["attempts"]:
+                    if a["word"] == w["id"]:
+                        who.setdefault(p["persona"], []).append(a["guess"])
+            tries = [g for gs in who.values() for g in gs]
+            solved = sum(gs.count(w["answer"]) * 2 > len(gs) for gs in who.values())      # personas who usually get it
             entry = {"answer": w["answer"], "clue": w["clue"], "solved_by": solved,
                      "guesses": sorted({g for g in tries if g and g != w["answer"]})}
             if solved == 2 or (solved == 3 and w["style"] == "tricky"):
                 lessons["worked"].append(entry)
-            elif solved == 0 and len(tries) >= 2:
+            elif w["answer"] not in tries and len(who) >= 2:
                 lessons["failed"].append(entry)
         self.lessons = {k: v[-KEEP_LESSONS:] for k, v in lessons.items()}      # newest last
 
@@ -172,10 +183,17 @@ def evidence(answer, a):
 
 
 def specific(clue, a):
-    """A clue needs a real name or number from the story, and none that the story does not have."""
+    """Code's own check on facts: a clue needs a real name or number from the story, none that the story
+    does not have, and most of its other words must come from the story too."""
     text = " " + (a["title"] + " " + a["body"]).lower()
     details = re.findall(r"(?<=\s)[A-Z][A-Za-z]{2,}|\d[\d,.]*\d|\d", clue)
-    return bool(details) and all(re.search(rf"(?<![\w]){re.escape(x.lower())}", text) for x in details)
+    words = [w for w in re.findall(r"[a-z]{4,}", clue.lower()) if w not in ("whose", "where", "which", "that", "with", "from", "their")]
+    seen = sum(w[:5] in text for w in words)
+    return bool(details) and seen >= 0.6 * len(words) \
+        and all(re.search(rf"(?<![\w]){re.escape(x.lower())}", text) for x in details)
+
+
+ORG = r"(Group|Ports|Ltd|Limited|Enterprises|Government|Party|Police|Minister|Chief|Airport|Stadium|Electric|Motors|Bank)"
 
 
 def answer_options(a, articles):
@@ -195,16 +213,21 @@ def answer_options(a, articles):
         score[key] = score.get(key, 0) + (3 if named else 0.4)
         if w[0].isupper():
             # half a name ("South" in South Africa) makes an unfair answer; a surname is fine
-            follows = bool(re.match(r" [A-Z][a-z]", text[m.end():m.end() + 3]))
+            after = text[m.end():m.end() + 14]
+            follows = bool(re.match(r" [A-Z][a-z]", after)) and not re.match(" " + ORG, after)
             part[key] = part.get(key, 0) + (1 if follows else -1)
     names = {m.group().upper() for m in re.finditer(r"(?<=[a-z,] )[A-Z][a-z]{2,8}\b", text[len(a["title"]) + 2:])}
     spread = lambda w: sum(bool(re.search(rf"\b{w}\b", b["title"] + " " + b["body"], re.I)) for b in articles)
 
+    opening = a["body"][:500]
+    times = lambda w, t: len(re.findall(rf"\b{w}\b", t, re.I))
+
     def good(w):
-        """Names, unless half the day's stories have them, and nouns that belong to this story alone."""
+        """A word a reader could remember: a name from the headline, the opening, or said more than once.
+        Other nouns only if this story keeps using them and no other story does."""
         if w in names:
-            return spread(w) <= 5
-        return len(w) >= 5 and spread(w) == 1 and score[w] >= 0.8 and not re.search(r"(ING|ED|LY)$", w)
+            return spread(w) <= 5 and (w in heads or times(w, opening) or times(w, a["body"]) >= 2)
+        return len(w) >= 5 and spread(w) == 1 and times(w, a["body"]) >= 3 and not re.search(r"(ING|ED|LY|S)$", w)
 
     ranked = sorted((w for w in score if part.get(w, 0) <= 0 and good(w)),
                     key=lambda w: (-min(score[w], 9) - (len(w) >= 5), w))

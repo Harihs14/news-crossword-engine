@@ -1,38 +1,57 @@
 """The player. It never changes, and it never sees an answer it has not earned.
 
-Two steps for each persona, both starting from nothing:
-1. Read. The persona gets full articles on its own topic and notes the few facts
-   it would still remember that evening. The articles are then gone.
-2. Play. With only those notes, the day's headlines and the letters so far, it
-   answers each open clue three times. How often it gives the same answer is how
-   sure it is, and it writes in the one it is surest of. This file, not the
-   model, marks the guess, fills in the letters and counts the misses.
+How a persona knows things, all decided by code so it is the same for every puzzle:
+- It reads every article on its own topic, but by evening it has forgotten part of
+  each one: the opening mostly sticks, about half of the rest is gone.
+- For everything else it has only seen the headlines.
+- A clue works like a cue. It brings back the few remembered lines and headlines
+  that share words with it, and only those are in the persona's mind when it answers.
+
+The model then answers each open clue three times. How often it gives the same
+answer is how sure it is, and it writes in the one it is surest of. This file, not
+the model, marks the guess, fills in the letters and counts the misses.
 """
+import math
 import random
 import re
-from functools import lru_cache
 
-from .config import ARTICLE_CHARS, PERSONAS, PLAYER_MODEL
-from .llm import STR, arr, ask, obj
+from .config import PERSONAS, PLAYER_MODEL
+from .llm import STR, ask, obj
 
-FACTS = 3
+KEEP_OPENING, KEEP_REST = 0.95, 0.5      # chance that a line is still remembered in the evening
+LINES, HEADLINES = 5, 5                  # how much one clue can bring back
 TRIES = 3
 SURE_ENOUGH = 2           # the same answer at least twice out of three, otherwise the word is left blank
 
 
+def _stems(text):
+    return {w[:5] for w in re.findall(r"[a-z]{3,}|\d+", text.lower())}
+
+
 def read_news(persona, articles, seed):
-    mine = tuple((a["title"], a["body"][:ARTICLE_CHARS]) for a in articles if a["topic"] == PERSONAS[persona]["reads"])
-    return [f for title, body in mine for f in _remember(persona, title, body, seed)]
+    """What is left in memory by the evening."""
+    rng = random.Random(f"{persona}-{seed}")
+    lines = []
+    for a in articles:
+        if a["topic"] == PERSONAS[persona]["reads"]:
+            for n, line in enumerate(re.split(r"(?<=[.!?])\s+(?=[A-Z\"'‘“])", a["body"])):
+                if len(line) > 25 and rng.random() < (KEEP_OPENING if n < 3 else KEEP_REST):
+                    lines.append(line[:320])
+    return {"lines": lines, "headlines": [a["title"] for a in articles]}
 
 
-@lru_cache(None)        # same article, same seed, same notes: saves time, changes nothing
-def _remember(persona, title, body, seed):
-    d = ask(PLAYER_MODEL, f"You are {PERSONAS[persona]['who']}, an ordinary reader with an ordinary memory.",
-            f"{title}\n\n{body}\n\nYou read this over breakfast. It is evening now. "
-            f"Write the {FACTS} facts you would still remember, one short sentence each. Use the names of the main "
-            "people, teams or titles. Forget the small details.",
-            obj(facts=arr(STR, 1, FACTS)), seed, max_tokens=220)
-    return tuple(str(f) for f in (d or {}).get("facts", [])[:FACTS])
+def recall(memory, clue):
+    """The lines and headlines this clue brings back. Rare shared words count for more."""
+    everything = [_stems(x) for x in memory["lines"] + memory["headlines"]]
+    rare = lambda w: math.log(len(everything) / (1 + sum(w in s for s in everything)))
+    cue = _stems(clue)
+
+    def best(items, n):
+        scored = [(sum(rare(w) for w in cue & _stems(x)), i, x) for i, x in enumerate(items)]
+        return [x for v, _, x in sorted(scored, key=lambda t: (-t[0], t[1]))[:n] if v > 0]
+
+    return (("You remember from today's papers:\n" + "\n".join("- " + x for x in best(memory["lines"], LINES)) + "\n\n")
+            if memory["lines"] else "") + "Headlines you saw:\n" + "\n".join("- " + x for x in best(memory["headlines"], HEADLINES))
 
 
 def _cells(w):
@@ -42,6 +61,7 @@ def _cells(w):
 
 def _think(persona, memory, clue, pattern, seed):
     """What could this clue be? Returns (guess, how many of the tries agreed)."""
+    memory = recall(memory, clue)
     known = "" if set(pattern) == {"_"} else f" Letters so far: {' '.join(pattern)}."
     # a person can count squares and small models cannot, so the reply is held to the shape of the squares
     shape = "^" + "".join("[A-Z]" if ch == "_" else ch for ch in pattern) + "$"
@@ -69,11 +89,7 @@ def _think(persona, memory, clue, pattern, seed):
 
 
 def play_one(persona, words, articles, seed=1):
-    headlines = [a["title"] for a in articles]
-    random.Random(0).shuffle(headlines)
-    memory = ("Headlines you saw today:\n" + "\n".join("- " + h for h in headlines)
-              + "\n\nWhat you remember from the articles you read:\n"
-              + "\n".join("- " + f for f in read_news(persona, articles, seed)))
+    memory = read_news(persona, articles, seed)
     cells, attempts, thoughts, streak = {}, [], {}, 0
     todo = {w["id"]: w for w in words}
     while todo and streak < PERSONAS[persona]["limit"]:

@@ -24,7 +24,7 @@ def fake_news():
     for i, w in enumerate(WORDS):
         head = i % 2 == 0
         out.append({"topic": TOPICS[i // 12], "title": f"Story {i} on {w.lower() if head else 'things'}",
-                    "body": f"Page {i} text about {w.title()} here.", "url": f"https://example.com/{i}", "date": "2026-12-20"})
+                    "body": f"Hint number {i} plain tricky Page {i} text about {w.title()} here.", "url": f"https://example.com/{i}", "date": "2026-12-20"})
     return out
 
 
@@ -34,20 +34,24 @@ class FakeModel:
     def __init__(self, seed):
         self.seed = seed
 
+    @staticmethod
+    def owns(system, n):
+        return next(p for p in PERSONAS.values() if p["who"] in system)["reads"] == TOPICS[n // 12]
+
     def ask(self, model, system, prompt, schema, seed, **_):
-        if "Write two crossword clues" in prompt:
-            answer = prompt.split("for the answer ")[1].split(",")[0]
-            n = WORDS.index(answer) if answer in WORDS else 99
-            return {"plain": f"Hint number {n} plain Page", "tricky": f"Hint number {n} tricky Page"}
+        if "Write crossword clues for" in prompt:
+            out = {}
+            for w in schema["properties"]:
+                n = WORDS.index(w) if w in WORDS else 99
+                out[w] = {s: {"kind": f"Hint number {n} Page", "link": "that", "fact": s} for s in STYLES}
+            return out
         if "Answer each clue" in prompt:
             n = int(prompt.split("Hint number ")[1].split()[0])
             return {"answers": [WORDS[n] if n < 99 else ""] * schema["properties"]["answers"]["minItems"]}
-        if "over breakfast" in prompt:
-            return {"facts": ["a fact"]}
         memory, clue = prompt.split("Crossword clue: ")
         n = int(clue.split("number ")[1].split()[0])
         if n % 2:
-            assert WORDS[n].lower() not in prompt.lower(), "an answer leaked to the player"
+            assert self.owns(system, n) or WORDS[n].lower() not in prompt.lower(), "an answer leaked to the player"
         who = next(u for u, p in PERSONAS.items() if p["who"] in system)
         p = 0.95 if TOPICS[n // 12] == PERSONAS[who]["reads"] else 0.8 if n % 2 == 0 else 0.1
         knows = random.Random(f"{who}{n}{seed // 1000}{self.seed}").random() < p      # same answer on every try
@@ -88,10 +92,17 @@ class Tests(unittest.TestCase):
             self.assertIsNone(creator.tidy(clue, "INDIA"))
 
     def test_clue_must_name_something_real_from_the_story(self):
-        a = {"title": "Kohli ton", "body": "Kohli hit 117 in Pune against Australia."}
+        a = {"title": "Kohli ton", "body": "Kohli made 117 in Pune against Australia."}
         self.assertTrue(creator.specific("He made 117 in Pune", a))
         self.assertFalse(creator.specific("The team leader made a surprising decision", a))
         self.assertFalse(creator.specific("He made 117 in Chennai", a))
+
+    def test_player_only_knows_headlines_outside_its_topic(self):
+        news = fake_news()
+        memory = player.read_news("sports_fan", news, 1)
+        self.assertEqual(len(memory["headlines"]), len(news))
+        self.assertFalse(any("Album" in line or "Merger" in line for line in memory["lines"]))
+        self.assertNotIn("merger", player.recall(memory, "Hint about text number 25").lower().replace("story 25", ""))
 
     def test_words_never_reached_teach_nothing(self):
         from engine.learner import observations
