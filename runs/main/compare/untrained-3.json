@@ -1,0 +1,1199 @@
+{
+ "puzzle_id": "untrained-3",
+ "news_date": "2026-12-30",
+ "grid": [
+  "##SOLAN##",
+  "##U######",
+  "##H###P#P",
+  "#RANDHAWA",
+  "##N###S#R",
+  "P#A#KIWIS",
+  "U#####A#I",
+  "NAYAGAN##",
+  "E########"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 3,
+   "crossing": 0.2,
+   "answer": "SOLAN",
+   "clue": "Himachal district cricket team which reached 457/5 against Hamirpur in Under-14 play",
+   "style": "plain",
+   "topic": "sports",
+   "article": 7,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "66 Runs In One Over! 14-Year-Old Namhe Mittal Stuns Cricket World With Explosive Century",
+    "url": "https://www.freepressjournal.in/sports/66-runs-in-one-over-14-year-old-namhe-mittal-stuns-cricket-world-with-explosive-century",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "crossing": 0.33,
+   "answer": "SUHANA",
+   "clue": "Star whose first theatrical release paired her with Shah Rukh",
+   "style": "tricky",
+   "topic": "entertainment",
+   "article": 8,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "'Her First Movie Was Archies': Priyanka Chopra's Cousin Meerra Chopraa Questions Shah Rukh Khan's Daughter Suhana Khan's Best Debutant Tag for King",
+    "url": "https://www.freepressjournal.in/entertainment/her-first-movie-was-archies-priyanka-chopras-cousin-meerra-chopraa-questions-shah-rukh-khans-daughter-suhana-khans-best-debutant-tag-for-king",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 3,
+   "col": 7,
+   "crossing": 0.5,
+   "answer": "PASWAN",
+   "clue": "Union minister Chirag who welcomed Bihar cabinet's ₹2,606 crore industrial expansion",
+   "style": "plain",
+   "topic": "current_affairs",
+   "article": 17,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "Chirag Paswan Welcomes Bihar Cabinet's Key Development Decisions On ₹2,606 Crore Industrial Expansion, Buddha Museum & Ganga Path",
+    "url": "https://www.freepressjournal.in/business/chirag-paswan-welcomes-bihar-cabinets-key-development-decisions-on-2606-crore-industrial-expansion-buddha-museum-ganga-path",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 9,
+   "crossing": 0.4,
+   "answer": "PARSI",
+   "clue": "Wedding tradition that joined Bengali customs when Krishna married Chirag",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 14,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Yeh Hai Mohabbatein Fame Krishna Mukherjee Announces Separation From Husband Chirag Batliwalla, Says ‘We Didn't Get The Ending We Once Imagined’",
+    "url": "https://www.freepressjournal.in/entertainment/yeh-hai-mohabbatein-fame-krishna-mukherjee-announces-separation-from-husband-chirag-batliwalla-says-we-didnt-get-the-ending-we-once-imagined",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 4,
+   "col": 2,
+   "crossing": 0.38,
+   "answer": "RANDHAWA",
+   "clue": "Surname of singer Guru who apologised over an AI photo with Nanak",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 9,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "'Never Want To Hurt Sentiments...': Guru Randhawa Apologises After Backlash Over AI-Generated Photo With Guru Nanak, Deletes Post",
+    "url": "https://www.freepressjournal.in/entertainment/never-want-to-hurt-sentiments-guru-randhawa-apologises-after-backlash-over-ai-generated-photo-with-guru-nanak-deletes-post",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 6,
+   "col": 1,
+   "crossing": 0.25,
+   "answer": "PUNE",
+   "clue": "Indian city where Janith Liyanage got his lost wallet back",
+   "style": "plain",
+   "topic": "sports",
+   "article": 1,
+   "depth": "headline",
+   "fun": 3.5,
+   "source": {
+    "title": "Sri Lankan All-Rounder Janith Liyanage Gets Lost Wallet Back In Pune After Indian Man's Heartwarming Gesture",
+    "url": "https://www.freepressjournal.in/sports/sri-lankan-all-rounder-janith-liyanage-gets-lost-wallet-back-in-pune-after-indian-mans-heartwarming-gesture",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "crossing": 0.4,
+   "answer": "KIWIS",
+   "clue": "Visitors who won the Adelaide test last week",
+   "style": "tricky",
+   "topic": "sports",
+   "article": 3,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Australia vs New Zealand 3rd Test Ends In Rain-Hit Draw At MCG As Kiwis Retain 1-0 Series Lead",
+    "url": "https://www.freepressjournal.in/sports/australia-vs-new-zealand-3rd-test-ends-in-rain-hit-draw-at-mcg-as-kiwis-retain-1-0-series-lead",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "crossing": 0.29,
+   "answer": "NAYAGAN",
+   "clue": "Jana ___, Mamitha Baiju film that failed to make a mark, like Kara",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 10,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal-Mamitha Baiju's Tamil Film Earns ₹12.10 Crore On Tuesday, Gives King Tough Competition",
+    "url": "https://www.freepressjournal.in/entertainment/irandu-vaanam-box-office-collection-day-5-vishnu-vishal-mamitha-baijus-tamil-film-earns-rs-1210-crore-on-tuesday-gives-king-tough-competition",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "recipe": {
+  "sports/headline/plain": 1,
+  "sports/headline/tricky": 1,
+  "sports/body/plain": 1,
+  "sports/body/tricky": 1,
+  "entertainment/headline/plain": 1,
+  "entertainment/headline/tricky": 1,
+  "entertainment/body/plain": 1,
+  "current_affairs/headline/plain": 1
+ },
+ "drafts": [
+  {
+   "answer": "DJOKOVIC",
+   "clue": "Surname of tennis star Novak who called physios to an injured youngster at Six Kings",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SLAM",
+   "clue": "Last word of the Six Kings event where Novak Djokovic rushed to help an injured youngster",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SERBIAN",
+   "clue": "Nationality of star Novak Djokovic who helped a hurt youngster at Six Kings practice",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "LIYANAGE",
+   "clue": "Surname of Sri Lankan all-rounder Janith who got his lost wallet back in Pune",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "LIYANAGE",
+   "clue": "Cricketer who thanked Gopal Bhai for a Rajkot find",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "PUNE",
+   "clue": "Indian city where Janith Liyanage got his lost wallet back",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RAJKOT",
+   "clue": "City where India won with 21 balls to spare",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "NEYMAR",
+   "clue": "Brazilian football star who welcomed baby girl Mariah with Bruna Biancardi",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "NEYMAR",
+   "clue": "Star whose Santos contract now runs until 2027",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "BRAZILIAN",
+   "clue": "Nationality that describes Neymar, new father of Mariah",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AUSTRALIA",
+   "clue": "Test cricket side that drew with New Zealand in Melbourne's rain",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KIWIS",
+   "clue": "New Zealand's cricketers who kept a 1-0 series lead at MCG",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KIWIS",
+   "clue": "Visitors who won the Adelaide test last week",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CONWAY",
+   "clue": "New Zealand opener Devon who was run out for 19 before tea",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SMITH",
+   "clue": "Australian batter Steve who fell short of a century against New Zealand",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ALCARAZ",
+   "clue": "Spanish tennis star Carlos who hopes to watch Ronaldo in the Riyadh derby",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ALCARAZ",
+   "clue": "Player whose schedule may decide a January 1 outing",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DJOKOVIC",
+   "clue": "Serbian tennis legend Novak who eagerly awaits Ronaldo's 1,000th career goal",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SOLAN",
+   "clue": "Himachal district cricket team which reached 457/5 against Hamirpur in Under-14 play",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SOLAN",
+   "clue": "Side that collected 66 runs from a single over",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SUHANA",
+   "clue": "Shah Rukh Khan's daughter whose Best Debutant tag for King Meerra Chopraa questioned",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SUHANA",
+   "clue": "Star whose first theatrical release paired her with Shah Rukh",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DEBUTANT",
+   "clue": "Screen first-timer which Meerra Chopraa says Suhana isn't, after The Archies",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "NETFLIX",
+   "clue": "Streaming service where Zoya Akhtar's film The Archies was released",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "TWEET",
+   "clue": "Message that drew Meerra's reply, 'Her first movie was archies!!!'",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "NANAK",
+   "clue": "Sikhism's first Guru whose AI image with Randhawa sparked a backlash",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "NANAK",
+   "clue": "Spiritual leader who Randhawa credits for every stage and blessing",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RANDHAWA",
+   "clue": "Surname of singer Guru who apologised over an AI photo with Nanak",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SIKH",
+   "clue": "Follower of the faith whose first Guru, Nanak, appeared in AI picture",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SIKH",
+   "clue": "Believer whose spiritual leader Randhawa showed in AI image",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "PICTURE",
+   "clue": "AI-generated image that Randhawa deleted and apologised for after backlash",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PICTURE",
+   "clue": "Gift that a fan handed Randhawa at his Delhi concert",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "VAANAM",
+   "clue": "Irandu ___, Tamil film that earned ₹12.10 crore on Tuesday, challenging King",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KING",
+   "clue": "Shah Rukh Khan film that got tough Tuesday competition from Irandu Vaanam",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KING",
+   "clue": "Film that had 13,838 shows and earned Rs. 13.80 crore",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "NAYAGAN",
+   "clue": "Jana ___, Mamitha Baiju film that failed to make a mark, like Kara",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KARA",
+   "clue": "Mamitha Baiju film that failed at the box office, like Jana Nayagan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KARA",
+   "clue": "Film that shared Jana Nayagan's disappointing fate this year",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KANGANA",
+   "clue": "Actress with the surname Ranaut who lost FPJ's Best Actress poll to Shraddha Kapoor",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KANGANA",
+   "clue": "Star Ranaut whose share of reader votes was 28.2 percent",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SHRADDHA",
+   "clue": "Actress with the surname Kapoor who beat Kangana Ranaut to win FPJ's Best Actress poll",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SHRADDHA",
+   "clue": "Star Kapoor whose share of reader votes reached 59.7 percent",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "BEHEN",
+   "clue": "Second word of the film title Maa ___ which earned Triptii Dimri a Best Actress nomination",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AICWA",
+   "clue": "Indian cine workers' association that slammed Neetu Kapoor over a Dubai gathering",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AICWA",
+   "clue": "Organisation whose statement said India's wounds aren't party music",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "NEETU",
+   "clue": "Ranbir Kapoor's mother who drew AICWA's anger over a Dubai gathering",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "NEETU",
+   "clue": "Celebrity Kapoor who joined a December 29 get-together in Dubai",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "PAKISTAN",
+   "clue": "Country whose artistes joined Neetu Kapoor at a Dubai gathering",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PAKISTAN",
+   "clue": "Nation whose actor Humayun Saeed attended a Dubai celebration",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "HUMAYUN",
+   "clue": "Actor Saeed who was among Pakistani artistes celebrating with Neetu Kapoor",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Shraddha Kapoor film that beat Ramayana in the Free Press Journal poll",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Film that finished ahead of Ranbir Kapoor's 17.2 percent starrer",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RAMAYANA",
+   "clue": "Nitesh Tiwari film that lost to Shraddha Kapoor's Eetha in FPJ's poll",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RAMAYANA",
+   "clue": "Film that drew 17.2 percent in a readers' vote on X",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DRISHYAM",
+   "clue": "Ajay Devgn film that got only 6.9 percent of FPJ poll votes",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "DRISHYAM",
+   "clue": "Film whose 'Conclusion' won just 6.9 percent support",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KRISHNA",
+   "clue": "Actress Mukherjee who announced her separation from husband Chirag Batliwalla",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BENGALI",
+   "clue": "Wedding tradition that joined Parsi customs when Krishna married Chirag",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PARSI",
+   "clue": "Wedding tradition that joined Bengali customs when Krishna married Chirag",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PARSI",
+   "clue": "Style in which Krishna and Chirag celebrated after a Bengali ceremony",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "GOLMAAL",
+   "clue": "Rohit Shetty's comedy franchise whose fifth film is a 2027 sequel to watch",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GOLMAAL",
+   "clue": "Series whose ensemble cast includes Akshay Kumar and Priyamani",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "COMMUNION",
+   "clue": "'The Conjuring: First ___', a horror film that arrives in 2027 as a prequel to 2013's original",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "COMMUNION",
+   "clue": "Word that follows 'First' in a Conjuring film title",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "FORCE",
+   "clue": "John Abraham's film franchise whose third instalment brings back ACP Yashvardhan Singh",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "FORCE",
+   "clue": "Series whose new chapter features Harshvardhan Rane and Tanya Maniktala",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DIVYA",
+   "clue": "Actress with the surname Khossla who will star in Khosla Ka Ghosla 2",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "DIVYA",
+   "clue": "Star who joins Anupam Kher in a Prashant Bhagia film",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": false
+  },
+  {
+   "answer": "BELAGAVI",
+   "clue": "District whose hospital took in a critically injured 58-year-old",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "EXPLOSION",
+   "clue": "Gas cylinder blast that blew off a house roof in Belagavi",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "REFINERY",
+   "clue": "MRPL facility where a huge blast struck in Mangaluru on September 30",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "REFINERY",
+   "clue": "Site that Minister UT Khader inspected after a deadly blast",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": false
+  },
+  {
+   "answer": "PASWAN",
+   "clue": "Union minister Chirag who welcomed Bihar cabinet's ₹2,606 crore industrial expansion",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BIHAR",
+   "clue": "State whose cabinet cleared a ₹2,606 crore industrial expansion",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BIHAR",
+   "clue": "Place whose spiritual heritage gets a ₹77.23 crore boost",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "VAISHALI",
+   "clue": "Bihar district where a ₹2,606 crore industrial expansion should draw investment",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "VAISHALI",
+   "clue": "Place where a Buddha memorial stupa gets 20.56 acres",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CHOUDHARY",
+   "clue": "Bihar Chief Minister Samrat who received Chirag Paswan's thanks for cabinet decisions",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CHOUDHARY",
+   "clue": "Surname of a leader whose cabinet impressed a Union Food Processing Industries Minister",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "LABS",
+   "clue": "'AI Living ___' platform that Andhra Pradesh launched with ₹100-an-hour Nvidia GPUs",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "LABS",
+   "clue": "Workplaces where researchers can tap 28 government data APIs",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "GEMMA",
+   "clue": "Google AI model that Andhra Pradesh's new platform hosts for users",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GEMMA",
+   "clue": "Model that shares an Andhra menu with Qwen and Sarvam",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DELHI",
+   "clue": "National capital where the four-UT Election Commission will be headquartered",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "DELHI",
+   "clue": "City where Lakshadweep's new poll body will have its headquarters",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "LADAKH",
+   "clue": "Region where some Jammu and Kashmir panchayat laws apply",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "REPO",
+   "clue": "Policy rate that the Reserve Bank of India raised to 6 per cent",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "REPO",
+   "clue": "Rate whose rise followed the committee's December 2–4 meeting",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "BANKS",
+   "clue": "Lenders that face opportunities and challenges from RBI's rate hike",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MARGINS",
+   "clue": "Differences which the M in NIM stands for, at banks",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "VAISHNAW",
+   "clue": "Surname of Ashwini, IT Minister who said digital services must obey Indian laws",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "UNION",
+   "clue": "Word that precedes Minister for Electronics and Information Technology",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SAFETY",
+   "clue": "Online protection concern that MeitY's December 24 Consultation Paper addresses",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  }
+ ],
+ "predicted": {
+  "sports_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  },
+  "entertainment_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  },
+  "current_affairs_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "SOLAN"
+    },
+    {
+     "word": "2D",
+     "guess": "PASWAN"
+    },
+    {
+     "word": "4A",
+     "guess": "RANDHAWA"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 3,
+   "tries": [
+    {
+     "word": "1A",
+     "tries": {
+      "SOLAN": 3
+     }
+    },
+    {
+     "word": "2D",
+     "tries": {
+      "PASWAN": 3
+     }
+    },
+    {
+     "word": "4A",
+     "tries": {
+      "RANDHAWA": 3
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {}
+    },
+    {
+     "word": "3D",
+     "tries": {}
+    },
+    {
+     "word": "5D",
+     "tries": {}
+    }
+   ]
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "RANDHAWA"
+    },
+    {
+     "word": "1D",
+     "guess": "SUHANA"
+    },
+    {
+     "word": "2D",
+     "guess": "PASWAN"
+    },
+    {
+     "word": "3D",
+     "guess": "PARSI"
+    },
+    {
+     "word": "5D",
+     "guess": "PUNE"
+    },
+    {
+     "word": "7A",
+     "guess": "NAYAGAN"
+    },
+    {
+     "word": "6A",
+     "guess": "NEWZS"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "tries": [
+    {
+     "word": "4A",
+     "tries": {
+      "RANDHAWA": 3
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {
+      "SUHANA": 3
+     }
+    },
+    {
+     "word": "2D",
+     "tries": {
+      "PASWAN": 3
+     }
+    },
+    {
+     "word": "3D",
+     "tries": {
+      "PARSI": 3
+     }
+    },
+    {
+     "word": "5D",
+     "tries": {
+      "PUNE": 3
+     }
+    },
+    {
+     "word": "7A",
+     "tries": {
+      "NAYAGAN": 3
+     }
+    },
+    {
+     "word": "6A",
+     "tries": {
+      "NEWZS": 2
+     }
+    },
+    {
+     "word": "1A",
+     "tries": {}
+    }
+   ]
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "RANDHAWA"
+    },
+    {
+     "word": "2D",
+     "guess": "PASWAN"
+    },
+    {
+     "word": "5D",
+     "guess": "PUNE"
+    },
+    {
+     "word": "1A",
+     "guess": "HAMIR"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3,
+   "tries": [
+    {
+     "word": "4A",
+     "tries": {
+      "RANDHAWA": 3
+     }
+    },
+    {
+     "word": "2D",
+     "tries": {
+      "PASWAN": 3
+     }
+    },
+    {
+     "word": "5D",
+     "tries": {
+      "PUNE": 3
+     }
+    },
+    {
+     "word": "1A",
+     "tries": {
+      "HAMIR": 2
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {}
+    },
+    {
+     "word": "3D",
+     "tries": {}
+    },
+    {
+     "word": "6A",
+     "tries": {}
+    },
+    {
+     "word": "7A",
+     "tries": {}
+    }
+   ]
+  }
+ ],
+ "extra_plays": [],
+ "headlines": [
+  "Novak Djokovic Rushes To Help Injured Young Player, Calls Physios During Six Kings Slam Practice | WATCH",
+  "Sri Lankan All-Rounder Janith Liyanage Gets Lost Wallet Back In Pune After Indian Man's Heartwarming Gesture",
+  "Neymar And Bruna Biancardi Welcome Baby Girl Mariah, Share Emotional First Moments With Their Newborn Daughter | Watch",
+  "Australia vs New Zealand 3rd Test Ends In Rain-Hit Draw At MCG As Kiwis Retain 1-0 Series Lead",
+  "'We Are Greatly Anticipating His 1,000th Goal': Djokovic Hails Ronaldo's Record Chase As Alcaraz Hopes To Watch Him In Riyadh Derby | Video",
+  "SK Bansal Dies At 86: Remembering The Veteran Umpire Behind Harbhajan Singh's Historic 2001 Hat-Trick At Eden Gardens",
+  "Who Was Diogenes Vinicius? Neymar's Santos Teammate Dies At 25 In Tragic Boat Accident",
+  "66 Runs In One Over! 14-Year-Old Namhe Mittal Stuns Cricket World With Explosive Century",
+  "'Her First Movie Was Archies': Priyanka Chopra's Cousin Meerra Chopraa Questions Shah Rukh Khan's Daughter Suhana Khan's Best Debutant Tag for King",
+  "'Never Want To Hurt Sentiments...': Guru Randhawa Apologises After Backlash Over AI-Generated Photo With Guru Nanak, Deletes Post",
+  "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal-Mamitha Baiju's Tamil Film Earns ₹12.10 Crore On Tuesday, Gives King Tough Competition",
+  "FPJ Poll Results: Shraddha Kapoor Beats Kangana Ranaut, Triptii Dimri And Sai Pallavi To Become Best Actress Of 2026",
+  "'No Celebration At The Cost Of National Sentiments': AICWA Slams Neetu Kapoor & Bollywood Celebrities Over Dubai Gathering With Pakistani Artistes, Demands Public Apology",
+  "FPJ Poll Results: Ranveer Singh's Dhurandhar The Revenge Voted Best Film Of 2026; Shraddha Kapoor's Eetha Beats Ramayana",
+  "Yeh Hai Mohabbatein Fame Krishna Mukherjee Announces Separation From Husband Chirag Batliwalla, Says ‘We Didn't Get The Ending We Once Imagined’",
+  "Golmaal 5, Tumbbad 2 To The Conjuring First Communion: Film Sequels To Look Forward To In 2027",
+  "Karnataka: Massive Gas Cylinder Explosion During Cooking Blows Off House Roof In Belagavi, 5 Family Members Injured | Video",
+  "Chirag Paswan Welcomes Bihar Cabinet's Key Development Decisions On ₹2,606 Crore Industrial Expansion, Buddha Museum & Ganga Path",
+  "Andhra Pradesh Launches AI Living Labs, Offers Nvidia H100 GPUs At ₹100/Hour: How Will Students & Startups Benefit?",
+  "'Pakistani Terrorists Lying In Wait To Kill Hasina': Awami League Leader Claims Security Threats Behind Her Delayed Bangladesh Return | Video",
+  "Four Union Territories To Get Separate Election Commission For Local Body Polls Under New 2026 Rules",
+  "How Will RBI's Repo Rate Hike Impact The Banking Sector And General Public? Know Here",
+  "All Digital Services Operating In India Must Comply With Indian Laws, Says Union IT Minister Ashwini Vaishnaw",
+  "Bangladesh Army Joins Joint Operation In Sheikh Hasina's Home District Gopalganj Amid Unrest, Hundreds Arrested"
+ ]
+}

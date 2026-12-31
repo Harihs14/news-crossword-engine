@@ -1,0 +1,395 @@
+[
+ {
+  "round": 1,
+  "news_date": "2026-12-22",
+  "words_solved": {
+   "sports_fan": 7,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 5
+  },
+  "average_of_3_sittings": {
+   "sports_fan": 6.3,
+   "entertainment_fan": 6,
+   "current_affairs_fan": 5
+  },
+  "gave_up": {
+   "sports_fan": false,
+   "entertainment_fan": false,
+   "current_affairs_fan": false
+  },
+  "creator_expected": {
+   "sports_fan": 4.0,
+   "entertainment_fan": 4.0,
+   "current_affairs_fan": 4.0
+  },
+  "what_it_worked_out": "Sports fan solved 7, 1 too many, so the next mix must be harder for them; Entertainment fan solved 6, on target; Current affairs fan solved 5, on target.",
+  "recipe_changes": [
+   "current_affairs/headline/tricky: 0 -> 1",
+   "entertainment/body/plain: 1 -> 0",
+   "entertainment/body/tricky: 0 -> 1",
+   "sports/body/plain: 1 -> 0",
+   "sports/body/tricky: 1 -> 2",
+   "sports/headline/tricky: 1 -> 0"
+  ],
+  "beliefs_changed_most": [
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "entertainment/headline",
+    "from": 0.5,
+    "to": 0.98
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "sports/headline",
+    "from": 0.5,
+    "to": 0.97
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.5,
+    "to": 0.96
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.5,
+    "to": 0.95
+   },
+   {
+    "persona": "current_affairs_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.5,
+    "to": 0.95
+   }
+  ],
+  "new_clue_lessons": {
+   "worked": [
+    {
+     "answer": "RAHUL",
+     "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+     "solved_by": 3,
+     "guesses": []
+    },
+    {
+     "answer": "GAMBHIR",
+     "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+     "solved_by": 3,
+     "guesses": []
+    }
+   ],
+   "failed": []
+  }
+ },
+ {
+  "round": 2,
+  "news_date": "2026-12-23",
+  "words_solved": {
+   "sports_fan": 7,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 6
+  },
+  "average_of_3_sittings": {
+   "sports_fan": 7,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 6
+  },
+  "gave_up": {
+   "sports_fan": false,
+   "entertainment_fan": false,
+   "current_affairs_fan": false
+  },
+  "creator_expected": {
+   "sports_fan": 5.9,
+   "entertainment_fan": 5.7,
+   "current_affairs_fan": 5.0
+  },
+  "what_it_worked_out": "Sports fan solved 7, 1 too many, so the next mix must be harder for them; Entertainment fan solved 7, 1 too many, so the next mix must be harder for them; Current affairs fan solved 6, on target.",
+  "recipe_changes": [
+   "entertainment/headline/plain: 1 -> 0",
+   "sports/headline/tricky: 0 -> 1"
+  ],
+  "beliefs_changed_most": [
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "current_affairs/body",
+    "from": 0.41,
+    "to": 0.55
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "sports/body",
+    "from": 0.56,
+    "to": 0.7
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "entertainment/body",
+    "from": 0.68,
+    "to": 0.8
+   },
+   {
+    "persona": "current_affairs_fan",
+    "kind_of_word": "sports/body",
+    "from": 0.08,
+    "to": 0.17
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "sports/body",
+    "from": 0.14,
+    "to": 0.22
+   }
+  ],
+  "new_clue_lessons": {
+   "worked": [
+    {
+     "answer": "MARSH",
+     "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+     "solved_by": 3,
+     "guesses": []
+    },
+    {
+     "answer": "QAZI",
+     "clue": "Star Touqeer who saw immense love within Salman",
+     "solved_by": 3,
+     "guesses": []
+    }
+   ],
+   "failed": []
+  }
+ },
+ {
+  "round": 3,
+  "news_date": "2026-12-24",
+  "words_solved": {
+   "sports_fan": 7,
+   "entertainment_fan": 7,
+   "current_affairs_fan": 6
+  },
+  "average_of_3_sittings": {
+   "sports_fan": 7,
+   "entertainment_fan": 6.7,
+   "current_affairs_fan": 5.7
+  },
+  "gave_up": {
+   "sports_fan": false,
+   "entertainment_fan": false,
+   "current_affairs_fan": false
+  },
+  "creator_expected": {
+   "sports_fan": 6.5,
+   "entertainment_fan": 6.3,
+   "current_affairs_fan": 5.4
+  },
+  "what_it_worked_out": "Sports fan solved 7, 1 too many, so the next mix must be harder for them; Entertainment fan solved 7, 1 too many, so the next mix must be harder for them; Current affairs fan solved 6, on target.",
+  "recipe_changes": [
+   "current_affairs/body/plain: 0 -> 2",
+   "entertainment/body/plain: 0 -> 1",
+   "entertainment/body/tricky: 1 -> 0",
+   "sports/body/tricky: 2 -> 0"
+  ],
+  "beliefs_changed_most": [
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "current_affairs/body",
+    "from": 0.55,
+    "to": 0.4
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "sports/body",
+    "from": 0.7,
+    "to": 0.81
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "sports/body",
+    "from": 0.22,
+    "to": 0.28
+   },
+   {
+    "persona": "current_affairs_fan",
+    "kind_of_word": "sports/body",
+    "from": 0.17,
+    "to": 0.22
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.97,
+    "to": 0.92
+   }
+  ],
+  "new_clue_lessons": {
+   "worked": [
+    {
+     "answer": "PEDNEKAR",
+     "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+     "solved_by": 3,
+     "guesses": []
+    },
+    {
+     "answer": "PRASAD",
+     "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+     "solved_by": 3,
+     "guesses": []
+    }
+   ],
+   "failed": []
+  }
+ },
+ {
+  "round": 4,
+  "news_date": "2026-12-25",
+  "words_solved": {
+   "sports_fan": 4,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 6
+  },
+  "average_of_3_sittings": {
+   "sports_fan": 4.7,
+   "entertainment_fan": 5.3,
+   "current_affairs_fan": 5.7
+  },
+  "gave_up": {
+   "sports_fan": true,
+   "entertainment_fan": false,
+   "current_affairs_fan": false
+  },
+  "creator_expected": {
+   "sports_fan": 6.1,
+   "entertainment_fan": 6.5,
+   "current_affairs_fan": 5.4
+  },
+  "what_it_worked_out": "Sports fan solved 4, 1 too few, so the next mix must be easier for them; Entertainment fan solved 5, on target; Current affairs fan solved 6, on target. Nobody got CORRIDOR, KING.",
+  "recipe_changes": [
+   "current_affairs/body/plain: 2 -> 0",
+   "current_affairs/body/tricky: 0 -> 2",
+   "current_affairs/headline/tricky: 1 -> 0",
+   "entertainment/body/plain: 1 -> 0",
+   "entertainment/headline/plain: 0 -> 1",
+   "entertainment/headline/tricky: 1 -> 0",
+   "sports/headline/plain: 1 -> 3"
+  ],
+  "beliefs_changed_most": [
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "current_affairs/body",
+    "from": 0.41,
+    "to": 0.08
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "current_affairs/body",
+    "from": 0.4,
+    "to": 0.09
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "entertainment/headline",
+    "from": 0.96,
+    "to": 0.79
+   },
+   {
+    "persona": "current_affairs_fan",
+    "kind_of_word": "entertainment/headline",
+    "from": 0.96,
+    "to": 0.79
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.97,
+    "to": 0.84
+   }
+  ],
+  "new_clue_lessons": {
+   "worked": [
+    {
+     "answer": "MARSH",
+     "clue": "Player whose new deal pays USD 2.8 million per season",
+     "solved_by": 3,
+     "guesses": []
+    }
+   ],
+   "failed": [
+    {
+     "answer": "CORRIDOR",
+     "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+     "solved_by": 0,
+     "guesses": []
+    }
+   ]
+  }
+ },
+ {
+  "round": 5,
+  "news_date": "2026-12-26",
+  "words_solved": {
+   "sports_fan": 5,
+   "entertainment_fan": 5,
+   "current_affairs_fan": 6
+  },
+  "average_of_3_sittings": {
+   "sports_fan": 5,
+   "entertainment_fan": 5.3,
+   "current_affairs_fan": 5.7
+  },
+  "gave_up": {
+   "sports_fan": true,
+   "entertainment_fan": false,
+   "current_affairs_fan": false
+  },
+  "creator_expected": {
+   "sports_fan": 5.1,
+   "entertainment_fan": 5.1,
+   "current_affairs_fan": 5.5
+  },
+  "what_it_worked_out": "Sports fan solved 5, on target; Entertainment fan solved 5, on target; Current affairs fan solved 6, on target. Nobody got RESERVE, CIVIC.",
+  "recipe_changes": [],
+  "beliefs_changed_most": [
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.84,
+    "to": 0.82
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "current_affairs/headline",
+    "from": 0.79,
+    "to": 0.81
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "current_affairs/body",
+    "from": 0.08,
+    "to": 0.06
+   },
+   {
+    "persona": "sports_fan",
+    "kind_of_word": "entertainment/headline",
+    "from": 0.79,
+    "to": 0.8
+   },
+   {
+    "persona": "entertainment_fan",
+    "kind_of_word": "sports/headline",
+    "from": 0.95,
+    "to": 0.96
+   }
+  ],
+  "new_clue_lessons": {
+   "worked": [],
+   "failed": [
+    {
+     "answer": "RESERVE",
+     "clue": "Position that grew by $129 million at the IMF",
+     "solved_by": 0,
+     "guesses": []
+    }
+   ]
+  }
+ }
+]

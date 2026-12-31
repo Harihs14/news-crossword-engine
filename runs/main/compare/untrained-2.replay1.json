@@ -1,0 +1,261 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "GLOBE"
+   },
+   {
+    "word": "2D",
+    "guess": "WALIA"
+   },
+   {
+    "word": "3A",
+    "guess": "HAVANA"
+   },
+   {
+    "word": "4D",
+    "guess": "KAMPLI"
+   },
+   {
+    "word": "5A",
+    "guess": "AUSTRALIA"
+   },
+   {
+    "word": "6D",
+    "guess": "RYU"
+   },
+   {
+    "word": "7A",
+    "guess": "KAPUR"
+   },
+   {
+    "word": "8A",
+    "guess": "PADMINI"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "GLOBE": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "WALIA": 3
+    }
+   },
+   {
+    "word": "3A",
+    "tries": {
+     "HAVANA": 3
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {
+     "KAMPLI": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "AUSTRALIA": 3
+    }
+   },
+   {
+    "word": "6D",
+    "tries": {
+     "RYU": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "KAPUR": 3
+    }
+   },
+   {
+    "word": "8A",
+    "tries": {
+     "PADMINI": 3
+    }
+   }
+  ]
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "YUVAA"
+   },
+   {
+    "word": "2D",
+    "guess": "WALIA"
+   },
+   {
+    "word": "3A",
+    "guess": "HAVANA"
+   },
+   {
+    "word": "5A",
+    "guess": "AUSTRALIA"
+   },
+   {
+    "word": "8A",
+    "guess": "PADMINI"
+   },
+   {
+    "word": "6D",
+    "guess": "RYU"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "YUVAA": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "WALIA": 3
+    }
+   },
+   {
+    "word": "3A",
+    "tries": {
+     "HAVANA": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "AUSTRALIA": 3
+    }
+   },
+   {
+    "word": "8A",
+    "tries": {
+     "PADMINI": 3
+    }
+   },
+   {
+    "word": "6D",
+    "tries": {
+     "RYU": 2
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {}
+   },
+   {
+    "word": "7A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "WALIA"
+   },
+   {
+    "word": "3A",
+    "guess": "HAVANA"
+   },
+   {
+    "word": "5A",
+    "guess": "AUSTRALIA"
+   },
+   {
+    "word": "6D",
+    "guess": "RYU"
+   },
+   {
+    "word": "8A",
+    "guess": "PADMINI"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5,
+  "tries": [
+   {
+    "word": "2D",
+    "tries": {
+     "WALIA": 3
+    }
+   },
+   {
+    "word": "3A",
+    "tries": {
+     "HAVANA": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "AUSTRALIA": 3
+    }
+   },
+   {
+    "word": "6D",
+    "tries": {
+     "RYU": 3
+    }
+   },
+   {
+    "word": "8A",
+    "tries": {
+     "PADMINI": 3
+    }
+   },
+   {
+    "word": "1D",
+    "tries": {
+     "KARTA": 1
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {}
+   },
+   {
+    "word": "7A",
+    "tries": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,1755 @@
+{
+ "round": 4,
+ "puzzle": {
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-25",
+  "grid": [
+   "####SANTA",
+   "G#C#E####",
+   "A#O#T####",
+   "MARSH##K#",
+   "B#R#I##A#",
+   "H#I##K#B#",
+   "I#DEFICIT",
+   "R#O##N#N#",
+   "##R##G#I#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 5,
+    "crossing": 0.2,
+    "answer": "SANTA",
+    "clue": "Christmas gift-bringer who delivered early for Lauren Gottlieb, she says",
+    "style": "plain",
+    "topic": "entertainment",
+    "article": 12,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "‘I’ve Already Had A Little Christmas Magic This Year’: Lauren Gottlieb | FPJ EXCLUSIVE",
+     "url": "https://www.freepressjournal.in/entertainment/ive-already-had-a-little-christmas-magic-this-year-lauren-gottlieb-fpj-exclusive",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "crossing": 0.4,
+    "answer": "SETHI",
+    "clue": "BJP vice-president Priya who questioned Farooq Abdullah's challenge to five nominations",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 20,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "Farooq Abdullah Moves High Court Against Nomination Of 5 J&K MLAs, BJP Questions National Conference's Stand",
+     "url": "https://www.freepressjournal.in/india/farooq-abdullah-moves-high-court-against-nomination-of-5-jk-mlas-bjp-questions-national-conferences-stand",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 1,
+    "crossing": 0.14,
+    "answer": "GAMBHIR",
+    "clue": "Surname of India's head coach whose unusual hand gestures against Sri Lanka went viral",
+    "style": "plain",
+    "topic": "sports",
+    "article": 5,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "IND vs SL 2nd T20: What Was Gautam Gambhir Trying To Signal? Team India Head Coach's Unusual Hand Gestures Goes Viral | WATCH",
+     "url": "https://www.freepressjournal.in/sports/ind-vs-sl-2nd-t20-what-was-gautam-gambhir-trying-to-signal-team-india-head-coachs-unusual-hand-gestures-goes-viral-watch",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "crossing": 0.25,
+    "answer": "CORRIDOR",
+    "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 19,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "China's Belt & Road Initiative Expands Strategic Reach Into Bay Of Bengal Through Myanmar's Kyaukphyu Deep-Sea Port",
+     "url": "https://www.freepressjournal.in/world/chinas-belt-road-initiative-expands-strategic-reach-into-bay-of-bengal-through-myanmars-kyaukphyu-deep-sea-port",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "crossing": 0.6,
+    "answer": "MARSH",
+    "clue": "Player whose new deal pays USD 2.8 million per season",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 3,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "'Amazing Opportunity For My Family And Me': Mitchell Marsh Reveals Why He Quit IPL 2027 For $2.8 Million PSL Deal",
+     "url": "https://www.freepressjournal.in/sports/amazing-opportunity-for-my-family-and-me-mitchell-marsh-reveals-why-he-quit-ipl-2027-for-28-million-psl-deal",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 8,
+    "crossing": 0.17,
+    "answer": "KABINI",
+    "clue": "Karnataka safari spot where Virat Kohli's Christmas holiday video went viral",
+    "style": "plain",
+    "topic": "sports",
+    "article": 7,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Virat Kohli, Anushka Sharma's Jungle Safari Video Goes Viral During Christmas Holiday In Kabini",
+     "url": "https://www.freepressjournal.in/sports/virat-kohli-anushka-sharmas-jungle-safari-video-goes-viral-during-christmas-holiday-in-kabini",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "6D",
+    "direction": "down",
+    "row": 6,
+    "col": 6,
+    "crossing": 0.25,
+    "answer": "KING",
+    "clue": "Release that trailed Ranbir Kapoor's epic by Rs 15.60 crore",
+    "style": "tricky",
+    "topic": "entertainment",
+    "article": 13,
+    "depth": "headline",
+    "fun": 3.5,
+    "source": {
+     "title": "King Vs Ramayana Box Office Collection Day 1: Shah Rukh Khan Starrer Earns ₹49.25 Crore, While Ranbir Kapoor-Sai Pallavi's Film Minted ₹64.85 Crore",
+     "url": "https://www.freepressjournal.in/entertainment/king-vs-ramayana-box-office-collection-day-1-shah-rukh-khan-starrer-earns-4925-crore-while-ranbir-kapoor-sai-pallavis-film-minted-6485-crore",
+     "published_date": "2026-12-25"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 3,
+    "crossing": 0.43,
+    "answer": "DEFICIT",
+    "clue": "Fiscal gap that India is likely to hold to 4.3% target",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 17,
+    "depth": "headline",
+    "fun": 3.5,
+    "source": {
+     "title": "India Likely To Meet 4.3% Fiscal Deficit Target In FY27, Narrow To Around 4% In FY28 Amid Higher GDP Growth And Tax Collections: EY Report",
+     "url": "https://www.freepressjournal.in/business/india-likely-to-meet-43-fiscal-deficit-target-in-fy27-narrow-to-around-4-in-fy28-amid-higher-gdp-growth-and-tax-collections-ey-report",
+     "published_date": "2026-12-25"
+    }
+   }
+  ],
+  "recipe": {
+   "sports/headline/plain": 1,
+   "sports/headline/tricky": 1,
+   "entertainment/headline/tricky": 1,
+   "entertainment/body/plain": 1,
+   "current_affairs/headline/plain": 1,
+   "current_affairs/headline/tricky": 1,
+   "current_affairs/body/plain": 2
+  },
+  "drafts": [
+   {
+    "answer": "AGARKAR",
+    "clue": "Ajit, former India chief selector who hailed Arshdeep Singh's powerplay bowling",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SHARMA",
+    "clue": "Surname of a star who made an eagle and seven birdies at Beldih",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "OPEN",
+    "clue": "Word after TATA in a golf event's name where Shubhankar Sharma grabbed a four-shot lead",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "OPEN",
+    "clue": "Word that follows Jaipur in Sharma's win two weeks ago",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CHOUHAN",
+    "clue": "Surname of golfer Om Prakash who shared third at eight-under 134 in Jamshedpur",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHOUHAN",
+    "clue": "Surname of a Mhow player who tops season rankings but trails Sharma in Jamshedpur",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Australia's T20I captain Mitchell who quit IPL 2027 for a PSL deal",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Player whose new deal pays USD 2.8 million per season",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AUSTRALIA",
+    "clue": "Country whose T20I captain Mitchell Marsh has quit the IPL",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AUSTRALIA",
+    "clue": "Team where Marsh hopes to take part in the Olympics",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GIANTS",
+    "clue": "Second part of Lucknow Super team's name which had retained Marsh before he quit",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Surname of the India wicketkeeper-batter who broke Rizwan's record with 1,343 T20I runs",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Batter who has amassed 368 runs against Sri Lanka",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RIZWAN",
+    "clue": "Pakistan batter Mohammad whose calendar-year T20I run record fell to Ishan Kishan",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CUTTACK",
+    "clue": "Host city where Ishan Kishan hit 82 against Sri Lanka",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "YADAV",
+    "clue": "Surname of Suryakumar, the batter who scored 1,164 T20I runs in 2022",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "YADAV",
+    "clue": "Cricketer who sits just behind Abhishek Sharma on the list",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "clue": "Surname of India's head coach whose unusual hand gestures against Sri Lanka went viral",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BARABATI",
+    "clue": "Venue where Gautam Gambhir's hand signals became a talking point",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CUTTACK",
+    "clue": "Host city where India met Sri Lanka at Barabati Stadium",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CUTTACK",
+    "clue": "City where a coach's gestures got fans guessing on December 24",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Surname of cricketer Ishan who used an MC Stan song on Instagram",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Surname of a batter who brought Santa into a cheeky festive message",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BARABATI",
+    "clue": "Cricket stadium where India beat Sri Lanka by 30 runs",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANUSHKA",
+    "clue": "Sharma whose Kabini safari video with Virat Kohli went viral",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANUSHKA",
+    "clue": "Sharma who landed at Mandakalli Airport on December 24",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KABINI",
+    "clue": "Karnataka safari spot where Virat Kohli's Christmas holiday video went viral",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KARNATAKA",
+    "clue": "Indian state where Virat Kohli is spending Christmas, including a Kabini safari",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KARNATAKA",
+    "clue": "State where Vamika's family is enjoying a Christmas break",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MUNJYA",
+    "clue": "Film whose star Abhay Verma had a Shah Rukh fanboy moment",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MUNJYA",
+    "clue": "Title that shot Abhay Verma to fame",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "VERMA",
+    "clue": "Surname of actor Abhay who called Shah Rukh Khan his guru in a note",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SAFED",
+    "clue": "Film that gave Abhay Verma his big-screen debut",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "WATAN",
+    "clue": "Hindi word for homeland that appears twice in an Abhay Verma title",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "WATAN",
+    "clue": "Word that follows both Ae and Mere for Abhay Verma",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PANDAY",
+    "clue": "Surname of Alanna who welcomed a baby girl with husband Ivor McCray",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BASU",
+    "clue": "Surname of Bipasha who congratulated Alanna and Ivor on their baby girl",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KARAN",
+    "clue": "First name of filmmaker Johar whose 'seniority deserves respect' post drew Naseeruddin Shah's dig",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KARAN",
+    "clue": "Half of a Johar name who went cryptic after Shah's Dhurandhar remark spread widely",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHAH",
+    "clue": "Surname of actor Naseeruddin who reacted to the Dhurandhar controversy he had sparked",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RANVEER",
+    "clue": "BeerBiceps star Allahbadia who proposed to Juhi Bhatt again in Mumbai",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RANVEER",
+    "clue": "Fiancé who asked for 'no nazar' after going down on one knee for Juhi",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GOTTLIEB",
+    "clue": "Surname of actress Lauren who had early Christmas magic on a Sweden trip",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MAGIC",
+    "clue": "Christmas wonder that Lauren Gottlieb says she has already had",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MAGIC",
+    "clue": "Thing that Gottlieb tasted early, with a trip to Sweden",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SANTA",
+    "clue": "Christmas gift-bringer who delivered early for Lauren Gottlieb, she says",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DEVA",
+    "clue": "Dancer Prabhu who reunited with Lauren Gottlieb in a show",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DEVA",
+    "clue": "Star Prabhu whose show with Gottlieb brought back ABCD memories",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RAMAYANA",
+    "clue": "Ranbir Kapoor-Sai Pallavi film that minted Rs 64.85 crore on its first day",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KING",
+    "clue": "Shah Rukh Khan film that earned Rs 49.25 crore on its first day",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KING",
+    "clue": "Release that trailed Ranbir Kapoor's epic by Rs 15.60 crore",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KAREENA",
+    "clue": "Star Kapoor Khan who joined Saif as 'Proud Parents' for Taimur",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AMMA",
+    "clue": "Word that follows Abba in Jeh's red-lettered note",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "FISCAL",
+    "clue": "Type of deficit where India is likely to meet its 4.3% target",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DEFICIT",
+    "clue": "Fiscal gap that India is likely to hold to 4.3% target",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "Partner of Sind in a bank's name that reported an attempted cyber incident after SBI's leak",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KOTAK",
+    "clue": "Mahindra's partner in a bank's name that reported unusual cloud activity after SBI's leak",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHINA",
+    "clue": "Country whose Belt and Road reaches Bay of Bengal via Myanmar",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHINA",
+    "clue": "Nation that wants to depend less on the Malacca Strait",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KYAUKPHYU",
+    "clue": "Myanmar deep-sea port that expands China's strategic reach into Bay of Bengal",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KYAUKPHYU",
+    "clue": "Project which is advancing alongside the Muse-Mandalay railway",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MALACCA",
+    "clue": "Shipping lane that makes the Bay of Bengal tempting to Beijing",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CORRIDOR",
+    "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CORRIDOR",
+    "clue": "Flagship whose key parts include a port in Rakhine State",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ABDULLAH",
+    "clue": "National Conference president Farooq who moved High Court against nomination of five MLAs",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ABDULLAH",
+    "clue": "Surname of a leader whose son Omar became Chief Minister",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SETHI",
+    "clue": "BJP vice-president Priya who questioned Farooq Abdullah's challenge to five nominations",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "VENU",
+    "clue": "Surname of the Sundaram-Clayton managing director whose leadership worried resigning director R Anandakrishnan",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "VENU",
+    "clue": "Surname which Lakshmi shares with her brother Sudarshan",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DISPUTE",
+    "clue": "TVS family ownership quarrel that spilled into the Sundaram-Clayton boardroom",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DISPUTE",
+    "clue": "Battle in which family assets worth ₹1 lakh crore are contested",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "EXITS",
+    "clue": "Senior management departures that Anandakrishnan tied to inconsistent direction at Sundaram-Clayton",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "EXITS",
+    "clue": "Moves that several Sundaram-Clayton senior executives made in recent months",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "HASINA",
+    "clue": "Surname of ousted Bangladesh PM Sheikh who expected homecoming has Bangladesh on high alert",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "HASINA",
+    "clue": "Surname of a leader whose supporters were asked to gather at Jashore's border",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RETURN",
+    "clue": "Sheikh Hasina's expected homecoming that has put Bangladesh and its borders on alert",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RETURN",
+    "clue": "Move that Hasina had planned to make by the 26th night",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KOLKATA",
+    "clue": "Indian city where Hasina is expected to arrive on December 26",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KOLKATA",
+    "clue": "City where around 100 Awami League officials prepare to depart",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   }
+  ],
+  "predicted": {
+   "sports_fan": {
+    "expected_solved": 6.1,
+    "chance_on_target": 0.67
+   },
+   "entertainment_fan": {
+    "expected_solved": 6.5,
+    "chance_on_target": 0.5
+   },
+   "current_affairs_fan": {
+    "expected_solved": 5.4,
+    "chance_on_target": 0.88
+   }
+  },
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "6D",
+      "guess": ""
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     }
+    ],
+    "gave_up": true,
+    "words_solved": 4,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 1
+      }
+     },
+     {
+      "word": "6D",
+      "tries": {
+       "MINI": 1
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "6D",
+      "guess": ""
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "6D",
+      "tries": {
+       "FILM": 1
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "1D",
+      "guess": "SETHI"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     },
+     {
+      "word": "6D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {
+       "SETHI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 2
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     },
+     {
+      "word": "6D",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "extra_plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     },
+     {
+      "word": "6D",
+      "guess": ""
+     }
+    ],
+    "gave_up": true,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {
+       "SINHA": 1
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     },
+     {
+      "word": "6D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "6D",
+      "guess": "KING"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "6D",
+      "tries": {
+       "KING": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "1D",
+      "guess": "SETHI"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     },
+     {
+      "word": "6D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {
+       "SETHI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     },
+     {
+      "word": "6D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     },
+     {
+      "word": "6D",
+      "guess": ""
+     }
+    ],
+    "gave_up": true,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 2
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     },
+     {
+      "word": "6D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "2D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "6D",
+      "guess": "DIAS"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "6D",
+      "tries": {
+       "DIAS": 2
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "SANTA"
+     },
+     {
+      "word": "1D",
+      "guess": "SETHI"
+     },
+     {
+      "word": "4A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5D",
+      "guess": "KABINI"
+     },
+     {
+      "word": "6D",
+      "guess": "LOSS"
+     },
+     {
+      "word": "7A",
+      "guess": "DEFICIT"
+     },
+     {
+      "word": "2D",
+      "guess": ""
+     },
+     {
+      "word": "3D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "SANTA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {
+       "SETHI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KABINI": 3
+      }
+     },
+     {
+      "word": "6D",
+      "tries": {
+       "LOSS": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "DEFICIT": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "GAMBHIR": 1
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "headlines": [
+   "Who Was Clarence Munyai? Two-Time Olympian And South Africa's 200m Record Holder Dies At 28",
+   "Ajit Agarkar Hails Arshdeep Singh’s Powerplay Bowling, Praises Vaibhav Sooryavanshi And Abhishek Sharma’s Explosive Opening Partnership",
+   "TATA Open 2026: Shubhankar Sharma Fires Eight-Under 64 To Take Four-Shot Lead After Second Round In Jamshedpur",
+   "'Amazing Opportunity For My Family And Me': Mitchell Marsh Reveals Why He Quit IPL 2027 For $2.8 Million PSL Deal",
+   "Ishan Kishan Breaks Mohammad Rizwan's Record To Become Highest T20I Run-Scorer In A Calendar Year With 1,343 Runs",
+   "IND vs SL 2nd T20: What Was Gautam Gambhir Trying To Signal? Team India Head Coach's Unusual Hand Gestures Goes Viral | WATCH",
+   "IND vs SL T20: Ishan Kishan Wades Into Bigg Boss 20 Winner War By Using MC Stan Song In Insta Post; Check Here",
+   "Virat Kohli, Anushka Sharma's Jungle Safari Video Goes Viral During Christmas Holiday In Kabini",
+   "Munjya Actor Abhay Verma's Fanboy Moment With Shah Rukh Khan Is All Heart, Pens Emotional Note Calling Him 'My Teacher, My Guru'",
+   "Ahaan Panday's Sister Alanna Panday Welcomes Second Child, A Baby Girl With Husband Ivor McCray, Shares FIRST Glimpse; Ananya, Bipasha Basu And Others React",
+   "'Propaganda Will Sooner Or Later Be Exposed': Naseeruddin Shah Reacts To Dhurandhar Controversy, Takes Dig At Karan Johar's 'Seniority Deserves Respect' Post",
+   "Ranveer Allahbadia AKA BeerBiceps' Christmas Surprise For Juhi Bhatt Is Another Proposal, This Time In Front Of Family In Mumbai; Urges 'No Nazar'",
+   "‘I’ve Already Had A Little Christmas Magic This Year’: Lauren Gottlieb | FPJ EXCLUSIVE",
+   "King Vs Ramayana Box Office Collection Day 1: Shah Rukh Khan Starrer Earns ₹49.25 Crore, While Ranbir Kapoor-Sai Pallavi's Film Minted ₹64.85 Crore",
+   "Divya Agarwal Reshares 2027 Wishlist After Divorce Announcement With Apurva Padgaonkar; 'Done With Healing, Now I'd Like My Dream Life'",
+   "Kareena Kapoor Khan's Christmas Gets Extra Special As Sons Taimur & Jeh Surprise Her With The Cutest Handwritten Letters",
+   "Coimbatore Techie Murder: CCTV Shows Main Accused Riding Scooter With Victim Hours Before Her Headless Body Was Found",
+   "India Likely To Meet 4.3% Fiscal Deficit Target In FY27, Narrow To Around 4% In FY28 Amid Higher GDP Growth And Tax Collections: EY Report",
+   "Cyberattacks On Indian Banks: What Users Need To Do To Protect Their Accounts",
+   "China's Belt & Road Initiative Expands Strategic Reach Into Bay Of Bengal Through Myanmar's Kyaukphyu Deep-Sea Port",
+   "Farooq Abdullah Moves High Court Against Nomination Of 5 J&K MLAs, BJP Questions National Conference's Stand",
+   "TVS Family Dispute Spills Into Boardroom As Sundaram-Clayton Director Resigns, Raises Concerns Over Lakshmi Venu’s Leadership",
+   "SpaceX Sued After Technician Dies, Lawsuit Alleges 80-Hour Weeks Despite 48-Hour Medical Limit",
+   "Homecoming Or Political Drama? Bangladesh On High Alert, Borders Fortified Ahead Of Sheikh Hasina’s Impending Return"
+  ]
+ },
+ "change": {
+  "before": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/headline/tricky": 1,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/plain": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/headline/tricky": 1,
+    "current_affairs/body/plain": 2
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.99,
+     "sports/body": 0.81,
+     "entertainment/headline": 0.96,
+     "entertainment/body": 0.11,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.41
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.97,
+     "sports/body": 0.28,
+     "entertainment/headline": 0.98,
+     "entertainment/body": 0.84,
+     "current_affairs/headline": 0.92,
+     "current_affairs/body": 0.4
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.22,
+     "entertainment/headline": 0.96,
+     "entertainment/body": 0.07,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.2
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "MARSH",
+      "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PEDNEKAR",
+      "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PRASAD",
+      "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": []
+   }
+  },
+  "after": {
+   "recipe": {
+    "sports/headline/plain": 3,
+    "sports/headline/tricky": 1,
+    "entertainment/headline/plain": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/body/tricky": 2
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.82,
+     "entertainment/headline": 0.79,
+     "entertainment/body": 0.15,
+     "current_affairs/headline": 0.84,
+     "current_affairs/body": 0.08
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.95,
+     "sports/body": 0.3,
+     "entertainment/headline": 0.89,
+     "entertainment/body": 0.81,
+     "current_affairs/headline": 0.79,
+     "current_affairs/body": 0.09
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.9,
+     "sports/body": 0.28,
+     "entertainment/headline": 0.79,
+     "entertainment/body": 0.19,
+     "current_affairs/headline": 0.88,
+     "current_affairs/body": 0.26
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PEDNEKAR",
+      "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PRASAD",
+      "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "MARSH",
+      "clue": "Player whose new deal pays USD 2.8 million per season",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": [
+     {
+      "answer": "CORRIDOR",
+      "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+      "solved_by": 0,
+      "guesses": []
+     }
+    ]
+   }
+  }
+ }
+}

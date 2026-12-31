@@ -1,0 +1,1225 @@
+{
+ "puzzle_id": "untrained-2",
+ "news_date": "2026-12-29",
+ "grid": [
+  "Y####W###",
+  "U#HAVANA#",
+  "V####L###",
+  "A####I##K",
+  "AUSTRALIA",
+  "####Y###M",
+  "#KAPUR##P",
+  "########L",
+  "##PADMINI"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "crossing": 0.2,
+   "answer": "YUVAA",
+   "clue": "Panel discussion host where Kusha and Swati's mocking of water servers happened",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 15,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "'Shameless Women, Entitled Fools': Kusha Kapila, Swati Sachdeva Slammed For Mocking Men Serving Water During Panel Discussion - VIDEO",
+    "url": "https://www.freepressjournal.in/entertainment/shameless-women-entitled-fools-kusha-kapila-swati-sachdeva-slammed-for-mocking-men-serving-water-during-panel-discussion-video",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 6,
+   "crossing": 0.4,
+   "answer": "WALIA",
+   "clue": "Surname of singer Jasmin who took a scooty to beat Goa traffic",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 14,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "Arijit Singh Takes Scooty Ride To Beat Goa Traffic Ahead Of Home Festival 2026; Jasmin Walia And DJ Sukhbir Also Struggle To Reach Venue - VIDEO",
+    "url": "https://www.freepressjournal.in/entertainment/arijit-singh-takes-scooty-ride-to-beat-goa-traffic-ahead-of-home-festival-2026-jasmin-walia-also-struggles-to-reach-venue-video",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 2,
+   "col": 3,
+   "crossing": 0.17,
+   "answer": "HAVANA",
+   "clue": "Cuban city where CPM condemns a US military attack",
+   "style": "plain",
+   "topic": "current_affairs",
+   "article": 20,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "‘Stand Firmly With Cuba’: CPM Condemns US Military Attack On Havana, Calls For Global Solidarity Against US Aggression",
+    "url": "https://www.freepressjournal.in/india/stand-firmly-with-cuba-cpm-condemns-us-military-attack-on-havana-calls-for-global-solidarity-against-us-aggression",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "crossing": 0.33,
+   "answer": "KAMPLI",
+   "clue": "Karnataka place where Nandikotkur players went for a cricket tournament",
+   "style": "plain",
+   "topic": "sports",
+   "article": 5,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "'They Had So Much Of Life Ahead Of Them': Yuvraj Singh Shares Emotional Post After Kurnool Cricket Tragedy",
+    "url": "https://www.freepressjournal.in/sports/they-had-so-much-of-life-ahead-of-them-yuvraj-singh-shares-emotional-post-after-kurnool-cricket-tragedy",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "crossing": 0.44,
+   "answer": "AUSTRALIA",
+   "clue": "Cricket team whose wicket celebration Josh Hazlewood and Jack Clayton avoided",
+   "style": "plain",
+   "topic": "sports",
+   "article": 6,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "Why Josh Hazlewood & Jack Clayton Refused To Join Australian Teammates During Wicket Celebration Against New Zealand?",
+    "url": "https://www.freepressjournal.in/sports/why-josh-hazlewood-jack-clayton-refused-to-join-australian-teammates-during-wicket-celebration-against-new-zealand",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 5,
+   "col": 5,
+   "crossing": 0.67,
+   "answer": "RYU",
+   "clue": "Shito's partner in a team whose athletes struck gold 7 times in Mumbai",
+   "style": "tricky",
+   "topic": "sports",
+   "article": 7,
+   "depth": "headline",
+   "fun": 3.5,
+   "source": {
+    "title": "Shito Ryu Clinches First-Place Trophy At 27th Open State-Level Karate Championship 2026 With 34 Medals, Including 7 Gold",
+    "url": "https://www.freepressjournal.in/sports/shito-ryu-clinches-first-place-trophy-at-27th-open-state-level-karate-championship-2026-with-34-medals-including-7-gold",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 2,
+   "crossing": 0.2,
+   "answer": "KAPUR",
+   "clue": "Surname of a host whose breakfast podcast got Yuvraj talking about Abhishek",
+   "style": "tricky",
+   "topic": "sports",
+   "article": 1,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Yuvraj Singh's Mother Caught Abhishek Sharma Sneaking Out At Night; Ex-Cricketer Made Him Run Around 3.6 Km | VIDEO",
+    "url": "https://www.freepressjournal.in/sports/yuvraj-singhs-mother-caught-abhishek-sharma-sneaking-out-at-night-ex-cricketer-made-him-run-around-36-km-video",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 9,
+   "col": 3,
+   "crossing": 0.14,
+   "answer": "PADMINI",
+   "clue": "Relative named Kolhapure whose pride went up a level after December release",
+   "style": "tricky",
+   "topic": "entertainment",
+   "article": 12,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "'Shraddha Kapoor Has Taken My Pride To Another Level': Padmini Kolhapure Watches Niece's Eetha In 'Packed' Theatre 3 Weeks After Release",
+    "url": "https://www.freepressjournal.in/entertainment/shraddha-kapoor-has-taken-my-pride-to-another-level-padmini-kolhapure-watches-nieces-eetha-in-packed-theatre-3-weeks-after-release",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "recipe": {
+  "sports/headline/plain": 1,
+  "sports/headline/tricky": 1,
+  "sports/body/plain": 1,
+  "sports/body/tricky": 1,
+  "entertainment/headline/plain": 1,
+  "entertainment/headline/tricky": 1,
+  "entertainment/body/plain": 1,
+  "current_affairs/headline/plain": 1
+ },
+ "drafts": [
+  {
+   "answer": "CENTURION",
+   "clue": "Venue where SuperSport Park staged a series-levelling win",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "ENGLAND",
+   "clue": "Cricket team that lost to South Africa by 191 runs",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ENGLAND",
+   "clue": "Visitors whose series with South Africa now stands level",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "AUSTRALIA",
+   "clue": "Cricket team that sits third in WTC standings with 62.22%",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AUSTRALIA",
+   "clue": "Side whose Melbourne opponents are eyeing a series-clinching win",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "ABHISHEK",
+   "clue": "Young cricketer Sharma who Yuvraj Singh's mother caught sneaking out at night",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ABHISHEK",
+   "clue": "Youngster Sharma who stayed at Yuvraj's house during training days",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "YUVRAJ",
+   "clue": "Former India cricketer Singh who made Abhishek Sharma run about 3.6 km",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "YUVRAJ",
+   "clue": "Senior Singh who told Gaurav Kapur about a late-night escape",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CHAMPIONS",
+   "clue": "Last word of Gaurav Kapur's podcast title where Yuvraj told how Abhishek was caught sneaking out",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KAPUR",
+   "clue": "Surname of a host whose breakfast podcast got Yuvraj talking about Abhishek",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DJOKOVIC",
+   "clue": "Serbian tennis great who beat Alexander Zverev to reach Six Kings final",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MUSETTI",
+   "clue": "Italian tennis player who will face Novak Djokovic in Six Kings final",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ALCARAZ",
+   "clue": "Spanish tennis player who lost to Lorenzo Musetti in the semifinal",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ALCARAZ",
+   "clue": "Star who lost a thrilling 2025 final to Jannik Sinner",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RIYADH",
+   "clue": "Six Kings Slam city where Djokovic beat Zverev in the semifinals",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RIYADH",
+   "clue": "City whose Season counts a 2024 tennis debut as standout",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RONALDO",
+   "clue": "Footballer Cristiano who revealed Georgina's retirement request as 1,000 goals near",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GEORGINA",
+   "clue": "Ms Rodriguez, Ronaldo's wife who jokingly asked him to retire after 1,000 goals",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GEORGINA",
+   "clue": "Rodriguez who wants Cristiano beside her more after eight goals",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DUBAI",
+   "clue": "Globe Soccer Awards host city where Ronaldo received 'The Greatest' prize in 2026",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GREATEST",
+   "clue": "Title of the prestigious award that Ronaldo received at the Globe Soccer Awards",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GREATEST",
+   "clue": "Honour that came Cristiano's way during a 2026 Dubai ceremony",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KURNOOL",
+   "clue": "Place where a lorry collision occurred near Nalakadoddi Cross",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KAMPLI",
+   "clue": "Karnataka place where Nandikotkur players went for a cricket tournament",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KAMPLI",
+   "clue": "Place whose Premier League drew a team from Andhra Pradesh",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CLAYTON",
+   "clue": "Surname of Jack, the player who stayed out of the wicket celebration with Josh Hazlewood",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "HAZLEWOOD",
+   "clue": "Surname of Josh, the bowler who refused to join teammates celebrating a New Zealand wicket",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "HAZLEWOOD",
+   "clue": "Surname of a Josh who shared the wickets with Pat Cummins and Todd Murphy",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "AUSTRALIA",
+   "clue": "Cricket team whose wicket celebration Josh Hazlewood and Jack Clayton avoided",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BLUNDELL",
+   "clue": "Surname of Tom, New Zealand's wicketkeeper-batter who was dismissed by Cameron Green after scoring 112",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RYU",
+   "clue": "Shito ___, karate association that clinched first-place trophy with 34 medals",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RYU",
+   "clue": "Shito's partner in a team whose athletes struck gold 7 times in Mumbai",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MUMBAI",
+   "clue": "Championship host city where Shito Ryu took first place with 34 medals",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MUMBAI",
+   "clue": "City where Om Samarth Bharat Vyayam Mandir welcomed karate fighters",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Shraddha Kapoor movie that crossed the ₹140 crore mark on day 25",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Film that faced King with just over 1,000 shows",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KAPOOR",
+   "clue": "Surname of Shraddha, the star whose Eetha crossed the ₹140 crore mark",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KHAT",
+   "clue": "Aakhri ___, Rajesh Khanna's debut film that completes 60 years since its December 30 release",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KHAT",
+   "clue": "Title word whose film was India's entry for the 40th Academy Awards",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KHANNA",
+   "clue": "Surname of superstar Rajesh whose 84th birth anniversary recalls his 1966 debut",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KHANNA",
+   "clue": "Star's surname whose loneliness Gautam Chintamani explored in Dark Star",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "AMRITSAR",
+   "clue": "Punjab city where Rajesh Khanna was born in 1942",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AMRITSAR",
+   "clue": "City that gave birth to a maker of 17 consecutive hits",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Shraddha Kapoor film that Padmini Kolhapure watched in a packed theatre",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "EETHA",
+   "clue": "Release that earned five stars from an aunt on Instagram",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "PADMINI",
+   "clue": "Actress Kolhapure who watched niece Shraddha Kapoor's Eetha in packed theatre",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PADMINI",
+   "clue": "Relative named Kolhapure whose pride went up a level after December release",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "GAURAV",
+   "clue": "YouTuber Taneja who went to court over the Mau controversy",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GAURAV",
+   "clue": "Influencer who disabled comments, saying Mau trolling wasn't why",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": false
+  },
+  {
+   "answer": "MAU",
+   "clue": "Pet whose name follows #JusticeFor in Flying Beast's caption",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "FESTIVAL",
+   "clue": "Goa music event that Arijit Singh rode a scooty to reach",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "WALIA",
+   "clue": "Surname of singer Jasmin who took a scooty to beat Goa traffic",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "WALIA",
+   "clue": "Surname of a performer who had only 5 minutes to get on set",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KUSHA",
+   "clue": "Actress-content creator Kapila who was slammed with Swati for mocking water servers",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KUSHA",
+   "clue": "Creator who joined Swati in remarking on men carrying water",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SWATI",
+   "clue": "Stand-up comedian Sachdeva who was slammed with Kusha for mocking water servers",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SWATI",
+   "clue": "Performer who likened 8 women on stage to kanjaks",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "YUVAA",
+   "clue": "Panel discussion host where Kusha and Swati's mocking of water servers happened",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "YUVAA",
+   "clue": "Organiser whose stage seated 8 women before the water arrived",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "FEMINISM",
+   "clue": "Women's rights movement that users discussed after Kusha and Swati's water jokes",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "FEMINISM",
+   "clue": "Idea that one user contrasted with misandry after Yuvaa panel",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CHRISTMAS",
+   "clue": "Festival whose greetings Hemant Soren and Father Khes exchanged",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CHRISTMAS",
+   "clue": "Occasion that Soren says brings society a message of harmony",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RANCHI",
+   "clue": "Jharkhand city where Hemant Soren and Father Khes swapped Christmas greetings",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RANCHI",
+   "clue": "City where Kanke Road hosts the Chief Minister's residential office",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MICROSOFT",
+   "clue": "Tech giant whose first Voluntary Exit Offer takes effect December 31",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MICROSOFT",
+   "clue": "Company that gave around 60,000 employees an option to leave",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RELOCATE",
+   "clue": "Move abroad which IBM told some US staff to do, or resign",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "OFFER",
+   "clue": "Microsoft's voluntary exit proposal whose December 31 deadline may see thousands leave",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "OFFER",
+   "clue": "Deal that reached around 60,000 employees in October",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CANADA",
+   "clue": "North American country where Microsoft's exit decision window closed December 1",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CUBA",
+   "clue": "Nation where Hegseth's pictures showed wrecked drone-making sites",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "TRUMP",
+   "clue": "US President Donald whose 'powerful weapons' claim about Cuba is under scanner",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "TRUMP",
+   "clue": "Leader who said 'powerful weapons' three times about Cuba",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CUBAN",
+   "clue": "Nationality whose drones resemble a Rs 6,000 model on Amazon",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "HEGSETH",
+   "clue": "US Defence Secretary Pete who shared images of the Cuba strikes on X",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "HEGSETH",
+   "clue": "Official whose X photos showed relatively small drones in Cuba",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CUBA",
+   "clue": "Country that CPM backs against alleged US military attack",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CUBA",
+   "clue": "Nation whose ambassador to India met MA Baby",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "HAVANA",
+   "clue": "Cuban city where CPM condemns a US military attack",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AGUILERA",
+   "clue": "Surname of Cuban envoy Juan Carlos Marsan who condemned an alleged US attack on Havana",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CHAUDHARY",
+   "clue": "Surname of Finance Minister of State Pankaj who told Rajya Sabha crypto remains unregulated in India",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BENIOFF",
+   "clue": "Surname of Salesforce CEO Marc who urged post-quantum encryption alongside a US Admiral",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PAPARO",
+   "clue": "Surname of US Admiral Samuel J who urged post-quantum encryption with Marc Benioff",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CHAIRMAN",
+   "clue": "Salesforce role beside CEO in which Marc Benioff urged post-quantum encryption",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "VISIT",
+   "clue": "State trip that will take Luxembourg's Grand Ducal Couple to Mumbai",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "VISIT",
+   "clue": "Event that starts in New Delhi and concludes in Mumbai",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MUMBAI",
+   "clue": "India's financial capital where Luxembourg's Grand Ducal Couple will head, alongside GIFT City",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MUMBAI",
+   "clue": "City where Luxembourg's first State tour of India will end",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "GUILLAUME",
+   "clue": "Luxembourg's Grand Duke who will tour India with Grand Duchess Stéphanie",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "GUILLAUME",
+   "clue": "Royal who will meet finance sector representatives in Mumbai",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DUKE",
+   "clue": "Luxembourg's Grand ___ Guillaume who will bring around 100 delegates to India",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  }
+ ],
+ "predicted": {
+  "sports_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  },
+  "entertainment_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  },
+  "current_affairs_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "GLOBE"
+    },
+    {
+     "word": "2D",
+     "guess": "WALIA"
+    },
+    {
+     "word": "3A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "4D",
+     "guess": "KAMPLI"
+    },
+    {
+     "word": "5A",
+     "guess": "AUSTRALIA"
+    },
+    {
+     "word": "6D",
+     "guess": "RYU"
+    },
+    {
+     "word": "7A",
+     "guess": "KAPUR"
+    },
+    {
+     "word": "8A",
+     "guess": "PADMINI"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7,
+   "tries": [
+    {
+     "word": "1D",
+     "tries": {
+      "GLOBE": 3
+     }
+    },
+    {
+     "word": "2D",
+     "tries": {
+      "WALIA": 3
+     }
+    },
+    {
+     "word": "3A",
+     "tries": {
+      "HAVANA": 3
+     }
+    },
+    {
+     "word": "4D",
+     "tries": {
+      "KAMPLI": 3
+     }
+    },
+    {
+     "word": "5A",
+     "tries": {
+      "AUSTRALIA": 3
+     }
+    },
+    {
+     "word": "6D",
+     "tries": {
+      "RYU": 3
+     }
+    },
+    {
+     "word": "7A",
+     "tries": {
+      "KAPUR": 3
+     }
+    },
+    {
+     "word": "8A",
+     "tries": {
+      "PADMINI": 2
+     }
+    }
+   ]
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "YUVAA"
+    },
+    {
+     "word": "2D",
+     "guess": "WALIA"
+    },
+    {
+     "word": "3A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "8A",
+     "guess": "PADMINI"
+    },
+    {
+     "word": "5A",
+     "guess": "AUSTRALIA"
+    },
+    {
+     "word": "6D",
+     "guess": "RYU"
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "tries": [
+    {
+     "word": "1D",
+     "tries": {
+      "YUVAA": 3
+     }
+    },
+    {
+     "word": "2D",
+     "tries": {
+      "WALIA": 3
+     }
+    },
+    {
+     "word": "3A",
+     "tries": {
+      "HAVANA": 3
+     }
+    },
+    {
+     "word": "8A",
+     "tries": {
+      "PADMINI": 3
+     }
+    },
+    {
+     "word": "5A",
+     "tries": {
+      "AUSTRALIA": 2
+     }
+    },
+    {
+     "word": "6D",
+     "tries": {
+      "RYU": 3
+     }
+    },
+    {
+     "word": "4D",
+     "tries": {}
+    },
+    {
+     "word": "7A",
+     "tries": {}
+    }
+   ]
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "WALIA"
+    },
+    {
+     "word": "3A",
+     "guess": "HAVANA"
+    },
+    {
+     "word": "5A",
+     "guess": "AUSTRALIA"
+    },
+    {
+     "word": "6D",
+     "guess": "RYU"
+    },
+    {
+     "word": "8A",
+     "guess": "PADMINI"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "tries": [
+    {
+     "word": "2D",
+     "tries": {
+      "WALIA": 3
+     }
+    },
+    {
+     "word": "3A",
+     "tries": {
+      "HAVANA": 3
+     }
+    },
+    {
+     "word": "5A",
+     "tries": {
+      "AUSTRALIA": 3
+     }
+    },
+    {
+     "word": "6D",
+     "tries": {
+      "RYU": 3
+     }
+    },
+    {
+     "word": "8A",
+     "tries": {
+      "PADMINI": 3
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {}
+    },
+    {
+     "word": "4D",
+     "tries": {}
+    },
+    {
+     "word": "7A",
+     "tries": {}
+    }
+   ]
+  }
+ ],
+ "extra_plays": [],
+ "headlines": [
+  "WTC Standings: South Africa Consolidate Top Spot After Centurion Test Victory, India's Final Qualification Hopes Remain Alive",
+  "Yuvraj Singh's Mother Caught Abhishek Sharma Sneaking Out At Night; Ex-Cricketer Made Him Run Around 3.6 Km | VIDEO",
+  "Shikhar Dhawan Mourns Death Of 6 Young Cricketers In Andhra Pradesh Road Accident; Says 'Really Sad To Hear'",
+  "Novak Djokovic Defeats World No. 1 Alexander Zverev In Straight Sets To Reach Six Kings Slam 2026 Final Against Lorenzo Musetti | Watch",
+  "'8 Goals And You Retire': Cristiano Ronaldo Reveals Georgina Rodriguez's Hilarious Retirement Request As He Nears 1,000 Career Goals | WATCH",
+  "'They Had So Much Of Life Ahead Of Them': Yuvraj Singh Shares Emotional Post After Kurnool Cricket Tragedy",
+  "Why Josh Hazlewood & Jack Clayton Refused To Join Australian Teammates During Wicket Celebration Against New Zealand?",
+  "Shito Ryu Clinches First-Place Trophy At 27th Open State-Level Karate Championship 2026 With 34 Medals, Including 7 Gold",
+  "Eetha Box Office Collection Day 25: Shraddha Kapoor Starrer Earns ₹1.40 Crore, Crosses ₹140 Crore Mark",
+  "Rajesh Khanna’s 84th Birth Anniversary: Revisiting His Forgotten Debut Film Aakhri Khat As It Turns 60",
+  "Ahaan Panday's Cousin Ronit Kanuga's Last Instagram Post For Saiyaara Actor Goes Viral After His Death: 'You Are A Superstar'",
+  "'I Will Be Very Biased': Actress Amreen Bhui Reacts To Backlash Over Playing Muslim Suicide Bomber In Shah Rukh Khan's King",
+  "'Shraddha Kapoor Has Taken My Pride To Another Level': Padmini Kolhapure Watches Niece's Eetha In 'Packed' Theatre 3 Weeks After Release",
+  "Gaurav Taneja Aka Flying Beast Takes Mau Controversy To Court, Challenges Trolls To Submit Animal Cruelty Evidence: 'Hope Apne Sirf Content Ke Liye Video Nahi Banayi Ho' - VIDEO",
+  "Arijit Singh Takes Scooty Ride To Beat Goa Traffic Ahead Of Home Festival 2026; Jasmin Walia And DJ Sukhbir Also Struggle To Reach Venue - VIDEO",
+  "'Shameless Women, Entitled Fools': Kusha Kapila, Swati Sachdeva Slammed For Mocking Men Serving Water During Panel Discussion - VIDEO",
+  "Jharkhand CM Hemant Soren Meets Jesuit Conference President Father Ajit Khes In Ranchi, Exchanges Christmas Greetings",
+  "Gold Rebounds ₹1,200 To ₹1,28,800 Per 10 Grams, Silver Rises ₹1,000 To ₹1.53 Lakh Per Kg On Bargain Hunting",
+  "IBM’s ‘Relocate Or Resign’ Ultimatum, Microsoft’s Voluntary Exit Comes Into Effect On Dec 31; Thousands To Be Impacted",
+  "President Donald Trump's 'Powerful Weapons' Claim Under Scanner After US Releases Cuba Strike Images",
+  "‘Stand Firmly With Cuba’: CPM Condemns US Military Attack On Havana, Calls For Global Solidarity Against US Aggression",
+  "No New Crypto Regulatory Framework On The Horizon, Government Keeps Exchanges Under AML Watch",
+  "'AI Threats Could Expose Encryption Weaknesses': Salesforce CEO Marc Benioff & US Admiral Urge Shift To Post-Quantum Encryption",
+  "India-Luxembourg Economic Ties Set For Boost As Grand Ducal Couple To Visit Mumbai & GIFT City With Around 100-Member Delegation"
+ ]
+}

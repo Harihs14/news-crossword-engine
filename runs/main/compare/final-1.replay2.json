@@ -1,0 +1,263 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "STRAIT"
+   },
+   {
+    "word": "2A",
+    "guess": "ARJUN"
+   },
+   {
+    "word": "3D",
+    "guess": "NICHOLAS"
+   },
+   {
+    "word": "4A",
+    "guess": "IYER"
+   },
+   {
+    "word": "6A",
+    "guess": "SHAMI"
+   },
+   {
+    "word": "7A",
+    "guess": "KAPIL"
+   },
+   {
+    "word": "8A",
+    "guess": "AIBA"
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "STRAIT": 3
+    }
+   },
+   {
+    "word": "2A",
+    "tries": {
+     "ARJUN": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "NICHOLAS": 3
+    }
+   },
+   {
+    "word": "4A",
+    "tries": {
+     "IYER": 3
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {
+     "SHAMI": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "KAPIL": 3
+    }
+   },
+   {
+    "word": "8A",
+    "tries": {
+     "AIBA": 2
+    }
+   },
+   {
+    "word": "5D",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "STRAIT"
+   },
+   {
+    "word": "2A",
+    "guess": "ARJUN"
+   },
+   {
+    "word": "4A",
+    "guess": "IYER"
+   },
+   {
+    "word": "6A",
+    "guess": "SHAMI"
+   },
+   {
+    "word": "7A",
+    "guess": "KAPIL"
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "5D",
+    "guess": ""
+   },
+   {
+    "word": "8A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 5,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "STRAIT": 3
+    }
+   },
+   {
+    "word": "2A",
+    "tries": {
+     "ARJUN": 3
+    }
+   },
+   {
+    "word": "4A",
+    "tries": {
+     "IYER": 3
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {
+     "SHAMI": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "KAPIL": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "NICHOLAS": 1
+    }
+   },
+   {
+    "word": "5D",
+    "tries": {}
+   },
+   {
+    "word": "8A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "STRAIT"
+   },
+   {
+    "word": "2A",
+    "guess": "ARJUN"
+   },
+   {
+    "word": "4A",
+    "guess": "IYER"
+   },
+   {
+    "word": "5D",
+    "guess": "DHAKA"
+   },
+   {
+    "word": "6A",
+    "guess": "SHAMI"
+   },
+   {
+    "word": "3D",
+    "guess": "NICHOLAS"
+   },
+   {
+    "word": "7A",
+    "guess": "KAPIL"
+   },
+   {
+    "word": "8A",
+    "guess": "AXIS"
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 8,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "STRAIT": 3
+    }
+   },
+   {
+    "word": "2A",
+    "tries": {
+     "ARJUN": 3
+    }
+   },
+   {
+    "word": "4A",
+    "tries": {
+     "IYER": 3
+    }
+   },
+   {
+    "word": "5D",
+    "tries": {
+     "DHAKA": 3
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {
+     "SHAMI": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "NICHOLAS": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "KAPIL": 3
+    }
+   },
+   {
+    "word": "8A",
+    "tries": {
+     "AXIS": 3
+    }
+   }
+  ]
+ }
+]

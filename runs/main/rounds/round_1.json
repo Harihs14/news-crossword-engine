@@ -1,0 +1,1830 @@
+{
+ "round": 1,
+ "puzzle": {
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-22",
+  "grid": [
+   "MISHRA###",
+   "E###A#S##",
+   "N#G#H#A##",
+   "DHANUSH##",
+   "I#M#L#A##",
+   "S#B###R##",
+   "#CHOPRA##",
+   "##I###N##",
+   "#ARENA###"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "crossing": 0.33,
+    "answer": "MISHRA",
+    "clue": "Surname of Justice Ashwani Kumar who joined the Supreme Court as it reached 38 judges",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 16,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "CJI Surya Kant Swears In Ashwani Kumar Mishra And KM Nataraj As Supreme Court Attains Full Strength Of 38 Judges",
+     "url": "https://www.freepressjournal.in/india/cji-surya-kant-swears-in-ashwani-kumar-mishra-and-km-nataraj-as-supreme-court-attains-full-strength-of-38-judges",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 1,
+    "crossing": 0.33,
+    "answer": "MENDIS",
+    "clue": "Player whose dismissal is listed with Shai Hope's and Kamil Pooran's",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 0,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "Naman Dhir's Six T20I Wickets Have One Incredible Thing In Common",
+     "url": "https://www.freepressjournal.in/sports/naman-dhirs-six-t20i-wickets-have-one-incredible-thing-in-common",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "crossing": 0.4,
+    "answer": "RAHUL",
+    "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+    "style": "tricky",
+    "topic": "entertainment",
+    "article": 13,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Bigg Boss 20 Winner Row: 'Shall Never Do Any Wrong...', Rahul Kanal Shares Cryptic Post After Netizens Claim Yung DSA Won Because Of Political Support",
+     "url": "https://www.freepressjournal.in/entertainment/bigg-boss-20-winner-row-shall-never-do-any-wrong-rahul-kanal-shares-cryptic-post-after-netizens-claim-yung-dsa-won-because-of-political-support",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 2,
+    "col": 7,
+    "crossing": 0.29,
+    "answer": "SAHARAN",
+    "clue": "Surname of Uday, the batter who LSG bought for ₹6.40 crore at auction",
+    "style": "plain",
+    "topic": "sports",
+    "article": 5,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "VIDEO: Uday Saharan Wasn't Expecting ₹6.40 Crore IPL Deal; Reveals How He Found Out About LSG's Bid During IPL 2027 Auction",
+     "url": "https://www.freepressjournal.in/sports/video-uday-saharan-wasnt-expecting-640-crore-ipl-deal-reveals-how-he-found-out-about-lsgs-bid-during-ipl-2027-auction",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "crossing": 0.43,
+    "answer": "GAMBHIR",
+    "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 6,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "IND vs SL 1st T20I: Gautam Gambhir, Shreyas Iyer Involved In Heated On-Field Exchange? Visuals From Drinks Break Go Viral",
+     "url": "https://www.freepressjournal.in/sports/ind-vs-sl-1st-t20i-gautam-gambhir-shreyas-iyer-involved-in-heated-on-field-exchange-visuals-from-drinks-break-go-viral",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "5A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "crossing": 0.57,
+    "answer": "DHANUSH",
+    "clue": "Actor who was mobbed by fans at a Tamil Nadu temple",
+    "style": "plain",
+    "topic": "entertainment",
+    "article": 15,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Dhanush Struggles To Make His Way Through Huge Crowd As Fans Mob Him At Tamil Nadu Temple – VIDEO",
+     "url": "https://www.freepressjournal.in/entertainment/dhanush-struggles-to-make-his-way-through-huge-crowd-as-fans-mob-him-at-tamil-nadu-temple-during-visit-to-offer-prayers-video",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 7,
+    "col": 2,
+    "crossing": 0.33,
+    "answer": "CHOPRA",
+    "clue": "Surname of host Anupama who asked Anil Kapoor to switch to English",
+    "style": "plain",
+    "topic": "entertainment",
+    "article": 11,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "'Disrespectful, Disappointing': Anil Kapoor Criticised For Refusing To Switch From Hindi To English For Tamil Actors At Roundtable - VIDEO",
+     "url": "https://www.freepressjournal.in/entertainment/disrespectful-disappointing-anil-kapoor-criticised-for-refusing-to-switch-from-hindi-to-english-for-tamil-actors-at-roundtable-video",
+     "published_date": "2026-12-22"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "crossing": 0.2,
+    "answer": "ARENA",
+    "clue": "Google Play gaming championship where Dhoni backed India's global potential at 2026 finale",
+    "style": "plain",
+    "topic": "sports",
+    "article": 2,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "'Indians, We Are Very Good At Skill': MS Dhoni Backs India's Gaming Global Potential, Highlights Opportunities For Aspiring Players",
+     "url": "https://www.freepressjournal.in/sports/indians-we-are-very-good-at-skill-ms-dhoni-backs-indias-gaming-global-potential-highlights-opportunities-for-aspiring-players",
+     "published_date": "2026-12-22"
+    }
+   }
+  ],
+  "recipe": {
+   "sports/headline/plain": 1,
+   "sports/headline/tricky": 1,
+   "sports/body/plain": 1,
+   "sports/body/tricky": 1,
+   "entertainment/headline/plain": 1,
+   "entertainment/headline/tricky": 1,
+   "entertainment/body/plain": 1,
+   "current_affairs/headline/plain": 1
+  },
+  "drafts": [
+   {
+    "answer": "MENDIS",
+    "clue": "Player whose dismissal is listed with Shai Hope's and Kamil Pooran's",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ABHISHEK",
+    "clue": "Batter Sharma who smashed Theekshana for 32 runs in six balls",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ABHISHEK",
+    "clue": "Star Sharma who had Shastri talking of Yuvraj's sigh of relief",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHASTRI",
+    "clue": "Commentator Ravi who said Yuvraj Singh will breathe a sigh of relief",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BOUNDARY",
+    "clue": "Hit to the rope that Abhishek drove through covers to finish 32-run over",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BOUNDARY",
+    "clue": "Shot that came off Abhishek's outside edge before Shastri's quip",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SPINNER",
+    "clue": "Bowler like Theekshana who was taken apart by Abhishek in a 32-run over",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SPINNER",
+    "clue": "Bowler who went short and saw Abhishek hit a third six",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DHONI",
+    "clue": "Surname of Mahendra Singh, cricketer who backed India's potential on the global gaming stage",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DHONI",
+    "clue": "Legend who played a Battle Royale showmatch at Google Play Arena",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DIRECTOR",
+    "clue": "Managing job title that Aditya Swamy holds at Google Play",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DIRECTOR",
+    "clue": "Title that Akshat Rathee carries at NODWIN, alongside Co-founder",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ARENA",
+    "clue": "Google Play gaming championship where Dhoni backed India's global potential at 2026 finale",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ARENA",
+    "clue": "Event whose grand finale featured a panel with Sundar Raman",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ROYALE",
+    "clue": "Second word of Battle showmatch game genre in which Dhoni competed at Google Play Arena",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ROYALE",
+    "clue": "Word that follows Battle in MS Dhoni's showmatch",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DHANUSH",
+    "clue": "Surname of T, wrestler whose bout with Nitin Kumar was interrupted by a dog",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DHANUSH",
+    "clue": "Athlete who shared the mat with Nitin Kumar and a canine",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "VARANASI",
+    "clue": "City where a dog invaded the Dhanush vs Nitin Kumar bout",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SAHARAN",
+    "clue": "Surname of Uday, the batter who LSG bought for ₹6.40 crore at auction",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AUCTION",
+    "clue": "IPL 2027 player sale where LSG bought Uday Saharan for ₹6.40 crore",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AUCTION",
+    "clue": "Event whose result reached Uday Saharan only after he batted",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AHMEDABAD",
+    "clue": "Match venue city where Uday Saharan was playing against Delhi",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DELHI",
+    "clue": "Opposing side that Uday Saharan was playing against in Ahmedabad",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DELHI",
+    "clue": "Team that shared the field with Saharan on his ₹6.40 crore day",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "India captain Shreyas who had a heated on-field exchange with coach Gambhir",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "Leader Shreyas whose bowling changes reportedly strayed from Gambhir's plans",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "clue": "India head coach Gautam who had a heated on-field exchange with captain Iyer",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "clue": "Surname of India head coach Gautam who was filmed sleeping inside the team bus",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GAMBHIR",
+    "clue": "Coach whose nap during the Sri Lanka series sparked debate",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHETTY",
+    "clue": "Surname of Golmaal 5 director Rohit who warned fans against fake Facebook and X accounts",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SHETTY",
+    "clue": "Surname of a Rohit who says Instagram is his only official social home",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GOLMAAL",
+    "clue": "Comedy franchise whose 5th film's director flagged fake Facebook, X accounts",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "YUNG",
+    "clue": "Stage-name partner of rapper DSA who won Bigg Boss 20, sparking chaos in Pune",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PUNE",
+    "clue": "Rapper Yung DSA's home city where Bigg Boss 20 win celebrations led to an FIR",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "METRO",
+    "clue": "Network whose Yerawada stop saw around 200 people gather",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MACHARE",
+    "clue": "Surname of rapper Harsh Vijay who won Bigg Boss 20 as Yung DSA",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MACHARE",
+    "clue": "Family name of Harsh Vijay who pocketed a Rs 50 lakh prize",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "JUSTIN",
+    "clue": "Singer Timberlake who Britney Spears defended amid documentary backlash",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JUSTIN",
+    "clue": "Star whose 'heart' Spears blessed after the Timberlake documentary",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SPEARS",
+    "clue": "Surname of singer Britney who defended Justin Timberlake amid documentary backlash",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SPEARS",
+    "clue": "Star whose 2023 memoir discussed an abortion, before Timberlake's docuseries",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "VARIETY",
+    "clue": "Publication that reported Britney Spears defending Justin Timberlake",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "VARIETY",
+    "clue": "Outlet which noted a Monday social media post by Spears",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "WOMAN",
+    "clue": "Word in which 'The ___ in Me' upset Timberlake's secret",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KAPOOR",
+    "clue": "Surname of actor Anil who kept speaking Hindi despite Tamil actor Sananth's presence",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KAPOOR",
+    "clue": "Surname of a star who wanted to be himself at Anupama Chopra's roundtable",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ANIL",
+    "clue": "First name of actor Kapoor who stuck to Hindi despite Tamil actor Rishikanth's presence",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHOPRA",
+    "clue": "Surname of host Anupama who asked Anil Kapoor to switch to English",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RAHUL",
+    "clue": "Politician with the surname Kanal who posted cryptically amid claims politics helped Yung DSA",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RAHUL",
+    "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BOSS",
+    "clue": "Second word of reality show Bigg ___ where Yung DSA's win sparked claims of political support",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "QAZI",
+    "clue": "Finalist with the surname Touqeer who lost the season 20 finale to Yung DSA",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "QAZI",
+    "clue": "Favourite named Touqeer who expected trophy went to Yung instead",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "JAWAN",
+    "clue": "Shah Rukh Khan blockbuster whose opening-day advance record King has yet to surpass",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JAWAN",
+    "clue": "Film that shares a box office benchmark with Pathaan",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KING",
+    "clue": "Film that has already moved ahead of Dunki",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CHRISTMAS",
+    "clue": "Holiday festival that King arrives just ahead of, on December 24",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHRISTMAS",
+    "clue": "Occasion whose holiday period could further favour Shah Rukh Khan",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DUNKI",
+    "clue": "Previous Shah Rukh Khan release that King has already moved ahead of",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DUNKI",
+    "clue": "Film which trails King in the latest Sacnilk-reported figures",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DHANUSH",
+    "clue": "Actor who was mobbed by fans at a Tamil Nadu temple",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DHANUSH",
+    "clue": "Star who dressed in white to greet crowds on December 22",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "TEMPLE",
+    "clue": "Place of worship where fans mobbed Dhanush in Tamil Nadu",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "TEMPLE",
+    "clue": "Site whose premises saw Dhanush waving, dressed in white",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MADURAI",
+    "clue": "Tamil Nadu city where Dhanush is currently shooting his upcoming film",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MISHRA",
+    "clue": "Surname of Justice Ashwani Kumar who joined the Supreme Court as it reached 38 judges",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "NATARAJ",
+    "clue": "Surname of senior advocate K.M who joined the Supreme Court, sworn in by Surya Kant",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "State sharing a High Court with Haryana whose Chief Justice Ashwani Mishra moved to the Supreme Court",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "State where Justice Mishra was transferred in July 2025",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "JEFFERIES",
+    "clue": "Brokerage who sees December air traffic recovering as fuel falls 17%",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JEFFERIES",
+    "clue": "Company that noted Akasa Air's climb to a 7.1% share",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "INDIGO",
+    "clue": "Company whose international traffic fell 14% in November",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "NETWORK",
+    "clue": "Muse feature that Meta launched to link users' AI agents",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "NETWORK",
+    "clue": "Feature whose tab sits in the Muse app's side menu",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "META",
+    "clue": "Tech company that launched Muse Network to connect AI agents",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "META",
+    "clue": "Company whose curbs on WhatsApp rivals drew India's attention",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SPACES",
+    "clue": "Muse areas that Meta has now made shareable for collaboration",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SPACES",
+    "clue": "Areas where Muse users can team up on plans",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AGENT",
+    "clue": "Muse AI helper that can now work with friends' counterparts via Network",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AGENT",
+    "clue": "Helper that Muse users can ask to send invitations",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KHALID",
+    "clue": "Surname of riots case accused Umar who walked out of Tihar on four-day bail",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KHALID",
+    "clue": "Surname of a son who got a week-long reprieve back in 2022",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "TIHAR",
+    "clue": "Jail where Umar Khalid walked out on interim bail",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "TIHAR",
+    "clue": "Place where Umar Khalid hugged his father on Tuesday",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DELHI",
+    "clue": "City which Khalid may not leave during four-day bail",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CABLES",
+    "clue": "Products that Oswal makes along with high-voltage conductors",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "EQUITY",
+    "clue": "Share ownership which Oswal is selling at ₹100-106 per share",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": false
+   },
+   {
+    "answer": "EQUITY",
+    "clue": "Stake that Oswal's ₹300 crore fresh issue puts on offer",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "TENCENT",
+    "clue": "Chinese tech company whose capital spending hit 166.1 billion RMB in nine months",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "TENCENT",
+    "clue": "Company whose cash flow, pooled with Alibaba and Baidu, turned negative",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   }
+  ],
+  "predicted": {
+   "sports_fan": {
+    "expected_solved": 4.0,
+    "chance_on_target": 0.33
+   },
+   "entertainment_fan": {
+    "expected_solved": 4.0,
+    "chance_on_target": 0.33
+   },
+   "current_affairs_fan": {
+    "expected_solved": 4.0,
+    "chance_on_target": 0.33
+   }
+  },
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "MENDIS"
+     },
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "7A",
+      "guess": "ARENA"
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "MENDIS": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "ARENA": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SHARMA": 1
+      }
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "6A",
+      "guess": "CHOPRA"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "CHOPRA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 2
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "6A",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "extra_plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "7A",
+      "guess": "ARENA"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "ARENA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "6A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "6A",
+      "guess": "CHOPRA"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "CHOPRA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "CHOPRA": 1,
+       "SHARMA": 1
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "7A",
+      "guess": "ARENA"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "ARENA": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "6A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "6A",
+      "guess": "CHOPRA"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "CHOPRA": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1A",
+      "guess": "MISHRA"
+     },
+     {
+      "word": "2D",
+      "guess": "RAHUL"
+     },
+     {
+      "word": "3D",
+      "guess": "SAHARAN"
+     },
+     {
+      "word": "4D",
+      "guess": "GAMBHIR"
+     },
+     {
+      "word": "5A",
+      "guess": "DHANUSH"
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     },
+     {
+      "word": "1D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1A",
+      "tries": {
+       "MISHRA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "RAHUL": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "SAHARAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GAMBHIR": 3
+      }
+     },
+     {
+      "word": "5A",
+      "tries": {
+       "DHANUSH": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SHARMA": 1
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "headlines": [
+   "Naman Dhir's Six T20I Wickets Have One Incredible Thing In Common",
+   "32 Runs In 6 Balls! Ravi Shastri Says ‘Yuvraj Singh Will Breathe A Sigh of Relief’ As Abhishek Sharma Destroys Theekshana",
+   "'Indians, We Are Very Good At Skill': MS Dhoni Backs India's Gaming Global Potential, Highlights Opportunities For Aspiring Players",
+   "Dog Invades Wrestling Mat Mid-Bout! Unexpected Interruption During T Dhanush vs Nitin Kumar Clash Leaves Spectators Surprised At Senior National Wrestling Championship | WATCH",
+   "Diego Maradona Death Case: Six Medical Team Members Convicted, Sentences Up To 10 Years",
+   "VIDEO: Uday Saharan Wasn't Expecting ₹6.40 Crore IPL Deal; Reveals How He Found Out About LSG's Bid During IPL 2027 Auction",
+   "IND vs SL 1st T20I: Gautam Gambhir, Shreyas Iyer Involved In Heated On-Field Exchange? Visuals From Drinks Break Go Viral",
+   "'Shouldn't The Sanctity Be Maintained?': Gautam Gambhir's Viral Sleeping Video Sparks Privacy Debate! Netizens Question Anonymous Person For Recording Inside Team Bus",
+   "Golmaal 5 Director Rohit Shetty Warns Fans Against Fake Facebook, X Accounts: 'Request Everyone To Not Engage...'",
+   "Yung DSA's Bigg Boss 20 Win Sparks Chaos In Pune; FIR Filed Against Fans Over Traffic Disruption, Dangerous Stunts",
+   "'Stop Hating On Him': Britney Spears Defends Justin Timberlake Amid Backlash Over Documentary And Past Relationship",
+   "'Disrespectful, Disappointing': Anil Kapoor Criticised For Refusing To Switch From Hindi To English For Tamil Actors At Roundtable - VIDEO",
+   "'If You Are Gonna Date Me...': Kusha Kapila Confesses Being On Dating App Weeks After Ex-Husband Zorawar's 'I'm A Loser' Video - WATCH",
+   "Bigg Boss 20 Winner Row: 'Shall Never Do Any Wrong...', Rahul Kanal Shares Cryptic Post After Netizens Claim Yung DSA Won Because Of Political Support",
+   "King Advance Booking: Shah Rukh Khan's Film Crosses ₹30 Crore, Trails Jawan And Pathaan",
+   "Dhanush Struggles To Make His Way Through Huge Crowd As Fans Mob Him At Tamil Nadu Temple – VIDEO",
+   "CJI Surya Kant Swears In Ashwani Kumar Mishra And KM Nataraj As Supreme Court Attains Full Strength Of 38 Judges",
+   "Indian Airlines Set For A Smoother Ride, Jefferies Sees December Traffic Recovery As Fuel Prices Fall 17%",
+   "Meta Launches Muse Network To Let Personal AI Agents Collaborate With Friends, Family & Colleagues",
+   "63 Indians Recruited Into Russian Army Dead, 122 Still With Russian Forces; MEA Warns Citizens Against Fraudulent Job Offers",
+   "Umar Khalid Walks Out Of Tihar Jail, Days After Interim Bail Granted For Mother's Heart Procedure",
+   "Oswal Cables Powers Up For ₹435 Crore IPO, Public Issue Opens On December 28 At ₹100-106 Per Share",
+   "China's AI Revolution Faces Economic Challenges As Weak Domestic Demand, Rising Infrastructure Costs & Employment Pressures Persist",
+   "UAE Tragedy: Several Indians Among 12 Killed, 31 Injured After Loaded Truck Collides With Bus On Sharjah’s Emirates Street"
+  ]
+ },
+ "change": {
+  "before": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/headline/tricky": 1,
+    "sports/body/plain": 1,
+    "sports/body/tricky": 1,
+    "entertainment/headline/plain": 1,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/plain": 1,
+    "current_affairs/headline/plain": 1
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.5,
+     "sports/body": 0.5,
+     "entertainment/headline": 0.5,
+     "entertainment/body": 0.5,
+     "current_affairs/headline": 0.5,
+     "current_affairs/body": 0.5
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.5,
+     "sports/body": 0.5,
+     "entertainment/headline": 0.5,
+     "entertainment/body": 0.5,
+     "current_affairs/headline": 0.5,
+     "current_affairs/body": 0.5
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.5,
+     "sports/body": 0.5,
+     "entertainment/headline": 0.5,
+     "entertainment/body": 0.5,
+     "current_affairs/headline": 0.5,
+     "current_affairs/body": 0.5
+    }
+   },
+   "lessons": {
+    "worked": [],
+    "failed": []
+   }
+  },
+  "after": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/body/tricky": 2,
+    "entertainment/headline/plain": 1,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/tricky": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/headline/tricky": 1
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.97,
+     "sports/body": 0.56,
+     "entertainment/headline": 0.94,
+     "entertainment/body": 0.18,
+     "current_affairs/headline": 0.95,
+     "current_affairs/body": 0.39
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.93,
+     "sports/body": 0.14,
+     "entertainment/headline": 0.98,
+     "entertainment/body": 0.68,
+     "current_affairs/headline": 0.96,
+     "current_affairs/body": 0.41
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.93,
+     "sports/body": 0.08,
+     "entertainment/headline": 0.94,
+     "entertainment/body": 0.12,
+     "current_affairs/headline": 0.95,
+     "current_affairs/body": 0.18
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "RAHUL",
+      "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "GAMBHIR",
+      "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": []
+   }
+  }
+ }
+}

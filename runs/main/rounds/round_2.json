@@ -1,0 +1,1870 @@
+{
+ "round": 2,
+ "puzzle": {
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-23",
+  "grid": [
+   "####V####",
+   "##C#E####",
+   "JOHAR#G#S",
+   "##I#MARSH",
+   "##N#A#E#A",
+   "##M###W#M",
+   "##A##QAZI",
+   "##Y###L##",
+   "#NIFTY###"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 5,
+    "crossing": 0.4,
+    "answer": "VERMA",
+    "clue": "Surname of India batter Shafali whose century helped seal a 3-0 series whitewash",
+    "style": "plain",
+    "topic": "sports",
+    "article": 4,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "India Women Beat South Africa By 154 Runs As Smriti Mandhana And Shafali Verma's Centuries Seal 3-0 ODI Series Whitewash | Watch",
+     "url": "https://www.freepressjournal.in/sports/india-women-beat-south-africa-by-154-runs-as-smriti-mandhana-and-shafali-vermas-centuries-seal-3-0-odi-series-whitewash-watch",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 2,
+    "col": 3,
+    "crossing": 0.25,
+    "answer": "CHINMAYI",
+    "clue": "Singer Sripaada who slammed Anil Kapoor for refusing to speak English",
+    "style": "plain",
+    "topic": "entertainment",
+    "article": 8,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Chinmayi Sripaada Slams Anil Kapoor For Refusing To Speak English For Tamil Actors: 'This Demeanour Is Lacking In Social Graces'",
+     "url": "https://www.freepressjournal.in/entertainment/chinmayi-sripaada-slams-anil-kapoor-for-refusing-to-speak-english-for-tamil-actors-this-demeanour-is-lacking-in-social-graces",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 1,
+    "crossing": 0.4,
+    "answer": "JOHAR",
+    "clue": "Mr Karan who ribbed Samay for signing deals with his critics",
+    "style": "tricky",
+    "topic": "entertainment",
+    "article": 13,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "'Brutal Insult': Samay Raina Takes A Dig At Sunil Pal On Koffee With Karan 9, Jokes About His ₹45K 'Price Tag' - VIDEO",
+     "url": "https://www.freepressjournal.in/entertainment/brutal-insult-samay-raina-takes-a-dig-at-sunil-pal-on-koffee-with-karan-9-jokes-about-his-45k-price-tag-video",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 7,
+    "crossing": 0.33,
+    "answer": "GREWAL",
+    "clue": "Surname of actor-singer Gippy who punjab-linked premises were searched by the ED",
+    "style": "plain",
+    "topic": "entertainment",
+    "article": 15,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "ED Raids Gippy Grewal's Premises In Punjab Over Alleged Suspicious Foreign Transactions In FEMA Probe",
+     "url": "https://www.freepressjournal.in/entertainment/ed-raids-gippy-grewals-premises-in-punjab-over-alleged-suspicious-foreign-transactions-in-fema-probe",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 3,
+    "col": 9,
+    "crossing": 0.4,
+    "answer": "SHAMI",
+    "clue": "Star who confirmed he would share a stage with Jayant Chaudhary",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 2,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "PM Narendra Modi Hugs Mohammed Shami During Hapur Visit As Buzz Around Cricketer's Political Entry Intensifies | Watch",
+     "url": "https://www.freepressjournal.in/sports/pm-narendra-modi-hugs-mohammed-shami-during-hapur-visit-as-buzz-around-cricketers-political-entry-intensifies-watch",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 4,
+    "col": 5,
+    "crossing": 0.6,
+    "answer": "MARSH",
+    "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 6,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "'No One In Pakistan Wants To Be Mitchell Marsh': Stuart Broad Questions PSL's Multi-Million-Dollar Deals For Overseas Stars Amid Growing Pay Disparity",
+     "url": "https://www.freepressjournal.in/sports/no-one-in-pakistan-wants-to-be-mitchell-marsh-stuart-broad-questions-psls-multi-million-dollar-deals-for-overseas-stars-amid-growing-pay-disparity",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 7,
+    "col": 6,
+    "crossing": 0.5,
+    "answer": "QAZI",
+    "clue": "Star Touqeer who saw immense love within Salman",
+    "style": "tricky",
+    "topic": "entertainment",
+    "article": 10,
+    "depth": "headline",
+    "fun": 3.5,
+    "source": {
+     "title": "Did Qazi Touqeer Apologise To Salman Khan At Bigg Boss 20 Success Party? Viral Video Shows Singer Folding Hands",
+     "url": "https://www.freepressjournal.in/entertainment/did-qazi-touqeer-apologise-to-salman-khan-at-bigg-boss-20-success-party-viral-video-shows-singer-folding-hands",
+     "published_date": "2026-12-23"
+    }
+   },
+   {
+    "id": "8A",
+    "direction": "across",
+    "row": 9,
+    "col": 2,
+    "crossing": 0.2,
+    "answer": "NIFTY",
+    "clue": "India's benchmark index which is likely to hit 29,500 by December 2027",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 23,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Nifty Likely To Hit 29,500 By December 2027 With 15% Upside Potential Driven By Earnings Growth, Says Emkay Global Report",
+     "url": "https://www.freepressjournal.in/business/nifty-likely-to-hit-29500-by-december-2027-with-15-upside-potential-driven-by-earnings-growth-says-emkay-global-report",
+     "published_date": "2026-12-23"
+    }
+   }
+  ],
+  "recipe": {
+   "sports/headline/plain": 1,
+   "sports/body/tricky": 2,
+   "entertainment/headline/plain": 1,
+   "entertainment/headline/tricky": 1,
+   "entertainment/body/tricky": 1,
+   "current_affairs/headline/plain": 1,
+   "current_affairs/headline/tricky": 1
+  },
+  "drafts": [
+   {
+    "answer": "RODRIGUES",
+    "clue": "Jemimah, India cricketer who was startled with Harmanpreet by a pitch invader",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RODRIGUES",
+    "clue": "Star Jemimah whose scare came after a South Africa 3rd ODI",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MANDHANA",
+    "clue": "Smriti, India batter who contributed 137 runs as India posted 378/5",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RAHUL",
+    "clue": "KL, the batter who replaced Iyer as Gill's ODI deputy",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "Shreyas, the batter who was named India captain to face Zimbabwe",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "Shreyas whose lost ODI deputy job preceded leading against Zimbabwe",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MUMBAI",
+    "clue": "Shreyas Iyer's home city which will host the January 9 match",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Wicketkeeper-batter Ishan who was named Iyer's deputy for the series",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Ishan who will be Iyer's right-hand man from January 3",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHAMI",
+    "clue": "Cricketer Mohammed who got a hug from PM Modi in Hapur",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SHAMI",
+    "clue": "Star who confirmed he would share a stage with Jayant Chaudhary",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "HAPUR",
+    "clue": "Uttar Pradesh spot where PM Modi hugged cricketer Mohammed Shami",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "HAPUR",
+    "clue": "Place whose people Shami would tell about any electoral entry",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CHAUDHARY",
+    "clue": "Surname of RLD chief Jayant who was to share a stage with PM Modi",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MITTAL",
+    "clue": "Surname of Aditya whose Westview Sports completed a $1.65 billion takeover",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ROYALS",
+    "clue": "Rajasthan franchise that Aditya Mittal's Westview Sports took over for $1.65 billion",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ROYALS",
+    "clue": "Team name that Paarl shares with Rajasthan in Westview's deal",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BADALE",
+    "clue": "Surname of Manoj who sold to Westview but retains a small stake",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "LAKSHMI",
+    "clue": "First name of the Mittal who announced the Rajasthan acquisition back in May",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MANDHANA",
+    "clue": "Surname of India batter Smriti whose century helped seal a 3-0 series whitewash",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MANDHANA",
+    "clue": "Star who needed only 117 balls to reach 137 runs",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "VERMA",
+    "clue": "Surname of India batter Shafali whose century helped seal a 3-0 series whitewash",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BOSCH",
+    "clue": "Surname of South Africa batter Anneke who hit a gritty half-century against India",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BOSCH",
+    "clue": "Batter who shared a 60-run stand with Alexandra Candler",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KAPP",
+    "clue": "Surname of South Africa bowler Marizanne who dismissed India's Pratika Rawal in the fifth over",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KAPP",
+    "clue": "Player who struck when India had just 17 runs",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DUGOUT",
+    "clue": "Team seating area where Sooryavanshi's viral 'homework' moment unfolded against Sri Lanka",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DUGOUT",
+    "clue": "Spot where a 15-year-old's pen and paper amused fans",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RAJKOT",
+    "clue": "City where Sri Lanka came visiting on December 22",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BROAD",
+    "clue": "Stuart, the former England cricketer who questioned PSL's multi-million-dollar deals for overseas stars",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BROAD",
+    "clue": "Stuart who spoke out on the 'For the Love of Cricket' podcast",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Mitchell, the Aussie opener whose USD 8.4 million PSL deal drew Broad's questions",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BROOK",
+    "clue": "Harry, the English cricketer who is a highly paid player in The Hundred",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ENGLAND",
+    "clue": "Cricket nation Stuart Broad played for where The Hundred pays Harry Brook highly",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ENGLAND",
+    "clue": "Country whose youngsters should want to be Harry Brook, says Broad",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PAKISTAN",
+    "clue": "Cricketing nation that is exploring a make-your-team league to boost PSL",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "FANTASY",
+    "clue": "Type of cricket league that Pakistan is exploring to make the PSL more popular",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "FANTASY",
+    "clue": "Gaming genre whose paid contests were prohibited by India's 2025 law",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": false
+   },
+   {
+    "answer": "KAPOOR",
+    "clue": "Surname of actor Anil who refused to switch to English, drawing Chinmayi's ire",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KAPOOR",
+    "clue": "Surname of a star whose next film King also features Shah Rukh Khan",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CHINMAYI",
+    "clue": "Singer Sripaada who slammed Anil Kapoor for refusing to speak English",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANUPAMA",
+    "clue": "Host Chopra who asked Anil Kapoor to speak more English",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANUPAMA",
+    "clue": "Ms Chopra whose THR India roundtable sparked a row over language",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SALMAN",
+    "clue": "Bigg Boss host Khan who got folded hands from Qazi in viral video",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SALMAN",
+    "clue": "Star Khan who has a pure heart, according to Qazi Touqeer",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "QAZI",
+    "clue": "Singer Touqeer who folded hands before Salman in a viral video",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "QAZI",
+    "clue": "Star Touqeer who saw immense love within Salman",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "YUNG",
+    "clue": "First name of rapper DSA who won Bigg Boss 20 and Rs 50 lakh",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "YUNG",
+    "clue": "Pune performer DSA whose victory left many Bigg Boss 20 viewers shocked",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "FINALE",
+    "clue": "Bigg Boss 20's last show where Yung DSA beat Qazi to the trophy",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "FINALE",
+    "clue": "Event that came just days before the December 23 party",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BOLLYWOOD",
+    "clue": "Industry that showed gangsters' romances long before Bhiku Mhatre",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AGRAWAL",
+    "clue": "Journalist Vivek who revisited screen gangsters with co-author Manish Pachouly",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AGRAWAL",
+    "clue": "Vivek who recounted meeting Santosh Shetty in Bangkok",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SATYA",
+    "clue": "Gangster film that Manish Pachouly named almost instantly in conversation",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SATYA",
+    "clue": "Title that surfaced again as Agrawal recalled a Bangkok meeting",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AJAZ",
+    "clue": "Actor Khan who was reportedly stopped by security at season 20 party",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AJAZ",
+    "clue": "Star Khan who had plenty to say about Qazi Touqeer's defeat",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BOSS",
+    "clue": "Reality show word after Bigg whose season 20 party saw Ajaz Khan stopped",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BOSS",
+    "clue": "Bigg title word in which Qazi Touqeer had to settle for runner-up",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "STAN",
+    "clue": "Season 16 winner MC whose toilet trophy picture drew questions for Ajaz Khan",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KARAN",
+    "clue": "Host Johar whose show saw Samay Raina mock Sunil Pal",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KARAN",
+    "clue": "Mr Johar who noted Samay signs deals even with Mukesh Khanna",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": false
+   },
+   {
+    "answer": "RAINA",
+    "clue": "Comedian Samay who joked that Sunil Pal's price is ₹45,000",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RAINA",
+    "clue": "Guest Samay whose YouTube show drew Sunil Pal's criticism in 2025",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": false
+   },
+   {
+    "answer": "KHANNA",
+    "clue": "Surname of Mukesh who criticised Samay, yet got a brand deal together",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JOHAR",
+    "clue": "Host Karan whose Koffee show saw Samay mock Sunil Pal",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JOHAR",
+    "clue": "Mr Karan who ribbed Samay for signing deals with his critics",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "Northern state where ED searched premises linked to Gippy Grewal",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "State in which AAP accuses the Centre of unleashing central agencies",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GREWAL",
+    "clue": "Surname of actor-singer Gippy who punjab-linked premises were searched by the ED",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RUPEE",
+    "clue": "Indian money unit that slipped to 92.83 against the US dollar",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "NIFTY",
+    "clue": "Stock market benchmark that gained 60.80 points to end at 25,526",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GANGAJAL",
+    "clue": "Holy water that BJP workers sprinkled after Rahul Gandhi's visit",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GANDHI",
+    "clue": "Surname of Rahul, the Congress leader whose mine blast visit drew a BJP purification ritual",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GANDHI",
+    "clue": "Surname of a leader who met families hit by the December 13 explosion",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KULTI",
+    "clue": "Paschim Bardhaman area where Rahul Gandhi met families hit by mine explosion",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KULTI",
+    "clue": "Place whose Chinakuri coal mine drew a Congress visitor",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ASANSOL",
+    "clue": "West Bengal city where BJP workers sprinkled Gangajal after Rahul Gandhi's visit",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ASANSOL",
+    "clue": "City whose region drew Rahul Gandhi after the Chinakuri explosion",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ASIA",
+    "clue": "With 'West', the region whose conflict lifted global fertiliser prices, Sitharaman said",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RABI",
+    "clue": "Crop season whose P and K subsidy estimate reached ₹62,370 crore",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RABI",
+    "clue": "Season whose 2025-26 edition had a ₹37,952 crore provision",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ANTHROPIC",
+    "clue": "AI company whose agents could bypass human oversight undetected, METR said",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANTHROPIC",
+    "clue": "Company where two METR researchers planted simulated attacks",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "THAILAND",
+    "clue": "Country which a 31-year-old was reportedly visiting for the first time",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SCUBA",
+    "clue": "Type of diving in which an Indian woman went missing in Thailand",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PATTAYA",
+    "clue": "Thai city where an Indian tourist vanished while diving off Koh Sak",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PATTAYA",
+    "clue": "City whose police were reportedly informed only around 7:27 pm",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "NIFTY",
+    "clue": "India's benchmark index which is likely to hit 29,500 by December 2027",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "NIFTY",
+    "clue": "Index whose earnings could grow around 19.5 per cent in FY27",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DELHI",
+    "clue": "Capital, after 'New' where a report saw Nifty reaching 29,500",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   }
+  ],
+  "predicted": {
+   "sports_fan": {
+    "expected_solved": 5.9,
+    "chance_on_target": 0.7
+   },
+   "entertainment_fan": {
+    "expected_solved": 5.7,
+    "chance_on_target": 0.84
+   },
+   "current_affairs_fan": {
+    "expected_solved": 5.0,
+    "chance_on_target": 0.8
+   }
+  },
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "5D",
+      "guess": "SHAMI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "SHAMI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": "JOHAR"
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "JOHAR": 2
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {}
+     },
+     {
+      "word": "5D",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "extra_plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "5D",
+      "guess": "SHAMI"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "SHAMI": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "3A",
+      "guess": "JOHAR"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "JOHAR": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {}
+     },
+     {
+      "word": "5D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "5D",
+      "guess": "SHAMI"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "SHAMI": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "3A",
+      "guess": "JOHAR"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "JOHAR": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 2
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "CHINMAYI"
+     },
+     {
+      "word": "4D",
+      "guess": "GREWAL"
+     },
+     {
+      "word": "6A",
+      "guess": "MARSH"
+     },
+     {
+      "word": "1D",
+      "guess": "VERMA"
+     },
+     {
+      "word": "7A",
+      "guess": "QAZI"
+     },
+     {
+      "word": "8A",
+      "guess": "NIFTY"
+     },
+     {
+      "word": "3A",
+      "guess": ""
+     },
+     {
+      "word": "5D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "CHINMAYI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "GREWAL": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "MARSH": 3
+      }
+     },
+     {
+      "word": "1D",
+      "tries": {
+       "VERMA": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "QAZI": 3
+      }
+     },
+     {
+      "word": "8A",
+      "tries": {
+       "NIFTY": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {}
+     },
+     {
+      "word": "5D",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "headlines": [
+   "Pitch Invader Sparks Panic! Jemimah Rodrigues, Harmanpreet Kaur & Other Indian Players Left Startled After IND W vs SA W 3rd ODI | WATCH",
+   "From Losing ODI Vice-Captaincy To Leading India Against Zimbabwe, Shreyas Iyer Gets Fresh Chance To Revive His ODI Career",
+   "PM Narendra Modi Hugs Mohammed Shami During Hapur Visit As Buzz Around Cricketer's Political Entry Intensifies | Watch",
+   "Aditya Mittal-Led Westview Sports Completes $1.65 Billion Rajasthan Royals Takeover, Adar Poonawalla Joins With 19% Stake",
+   "India Women Beat South Africa By 154 Runs As Smriti Mandhana And Shafali Verma's Centuries Seal 3-0 ODI Series Whitewash | Watch",
+   "'Is He Doing His Homework?': Vaibhav Sooryavanshi's Viral Dugout Moment During IND vs SL 1st T20I Leaves Fans Amused",
+   "'No One In Pakistan Wants To Be Mitchell Marsh': Stuart Broad Questions PSL's Multi-Million-Dollar Deals For Overseas Stars Amid Growing Pay Disparity",
+   "PSL Vs IPL: Pakistan Explores Fantasy Cricket League To Boost Tournament's Popularity As India's Fantasy Gaming Industry Takes A Hit",
+   "Chinmayi Sripaada Slams Anil Kapoor For Refusing To Speak English For Tamil Actors: 'This Demeanour Is Lacking In Social Graces'",
+   "Year Ender 2026: Badshah-Isha Rikhi To Mouni Roy-Suraj Nambair, Celebs Divorces And Breakups That Shocked Fans",
+   "Did Qazi Touqeer Apologise To Salman Khan At Bigg Boss 20 Success Party? Viral Video Shows Singer Folding Hands",
+   "When Bollywood Got The Underworld Right",
+   "Ajaz Khan Stopped By Security At Bigg Boss 20 Success Party? Viral Video Sparks 'Uninvited Guest' Claims - Watch",
+   "'Brutal Insult': Samay Raina Takes A Dig At Sunil Pal On Koffee With Karan 9, Jokes About His ₹45K 'Price Tag' - VIDEO",
+   "Hrithik Roshan Gets 'Teary-Eyed' Remembering Hollywood Legend Clint Eastwood: 'Thank You For Inspiring The Boy In Me'",
+   "ED Raids Gippy Grewal's Premises In Punjab Over Alleged Suspicious Foreign Transactions In FEMA Probe",
+   "Rupee Slips To 92.83 Against US Dollar, Foreign Fund Outflows Extend Losing Streak To Six Sessions",
+   "India Opens 2027 Import Approval Window For Laptops, Tablets & Servers; Applications Open Until December 15",
+   "Deadly Landslide Devastates Peru's San Gabán, Killing 23 As Rescue Teams Race To Find People Trapped Under Debris | Video",
+   "BJP Workers Sprinkle Gangajal, Perform 'Shuddhikaran' On Road After Rahul Gandhi's Visit To Bengal's Mine Blast Site",
+   "'Govt Provides Additional Funds For Fertiliser Sector As West Asia Conflict Lifts Global Prices': FM Nirmala Sitharaman | VIDEO",
+   "Anthropic's AI Agents Could Bypass Human Oversight Without Getting Caught: METR",
+   "Thailand: Indian Woman Goes Missing During Scuba Diving, Moment Of Her Entering Water Captured On Camera",
+   "Nifty Likely To Hit 29,500 By December 2027 With 15% Upside Potential Driven By Earnings Growth, Says Emkay Global Report"
+  ]
+ },
+ "change": {
+  "before": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/body/tricky": 2,
+    "entertainment/headline/plain": 1,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/tricky": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/headline/tricky": 1
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.97,
+     "sports/body": 0.56,
+     "entertainment/headline": 0.94,
+     "entertainment/body": 0.18,
+     "current_affairs/headline": 0.95,
+     "current_affairs/body": 0.39
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.93,
+     "sports/body": 0.14,
+     "entertainment/headline": 0.98,
+     "entertainment/body": 0.68,
+     "current_affairs/headline": 0.96,
+     "current_affairs/body": 0.41
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.93,
+     "sports/body": 0.08,
+     "entertainment/headline": 0.94,
+     "entertainment/body": 0.12,
+     "current_affairs/headline": 0.95,
+     "current_affairs/body": 0.18
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "RAHUL",
+      "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "GAMBHIR",
+      "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": []
+   }
+  },
+  "after": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/headline/tricky": 1,
+    "sports/body/tricky": 2,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/tricky": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/headline/tricky": 1
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.7,
+     "entertainment/headline": 0.95,
+     "entertainment/body": 0.12,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.44
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.95,
+     "sports/body": 0.22,
+     "entertainment/headline": 0.98,
+     "entertainment/body": 0.8,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.55
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.96,
+     "sports/body": 0.17,
+     "entertainment/headline": 0.95,
+     "entertainment/body": 0.08,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.24
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "RAHUL",
+      "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "GAMBHIR",
+      "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "MARSH",
+      "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": []
+   }
+  }
+ }
+}

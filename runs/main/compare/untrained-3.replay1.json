@@ -1,0 +1,241 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "SOLAN"
+   },
+   {
+    "word": "2D",
+    "guess": "PASWAN"
+   },
+   {
+    "word": "4A",
+    "guess": "RANDHAWA"
+   },
+   {
+    "word": "5D",
+    "guess": "PUNE"
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": true,
+  "words_solved": 4,
+  "tries": [
+   {
+    "word": "1A",
+    "tries": {
+     "SOLAN": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "PASWAN": 3
+    }
+   },
+   {
+    "word": "4A",
+    "tries": {
+     "RANDHAWA": 3
+    }
+   },
+   {
+    "word": "5D",
+    "tries": {
+     "PUNE": 3
+    }
+   },
+   {
+    "word": "1D",
+    "tries": {}
+   },
+   {
+    "word": "3D",
+    "tries": {}
+   },
+   {
+    "word": "6A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "SUHANA"
+   },
+   {
+    "word": "2D",
+    "guess": "PASWAN"
+   },
+   {
+    "word": "4A",
+    "guess": "RANDHAWA"
+   },
+   {
+    "word": "5D",
+    "guess": "PUNE"
+   },
+   {
+    "word": "7A",
+    "guess": "NAYAGAN"
+   },
+   {
+    "word": "3D",
+    "guess": "PARSI"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "SUHANA": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "PASWAN": 3
+    }
+   },
+   {
+    "word": "4A",
+    "tries": {
+     "RANDHAWA": 3
+    }
+   },
+   {
+    "word": "5D",
+    "tries": {
+     "PUNE": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "NAYAGAN": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "PARSI": 2
+    }
+   },
+   {
+    "word": "1A",
+    "tries": {
+     "SOLAN": 1
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "2D",
+    "guess": "PASWAN"
+   },
+   {
+    "word": "4A",
+    "guess": "RANDHAWA"
+   },
+   {
+    "word": "5D",
+    "guess": "PUNE"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   },
+   {
+    "word": "1D",
+    "guess": ""
+   },
+   {
+    "word": "3D",
+    "guess": ""
+   },
+   {
+    "word": "6A",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 3,
+  "tries": [
+   {
+    "word": "2D",
+    "tries": {
+     "PASWAN": 3
+    }
+   },
+   {
+    "word": "4A",
+    "tries": {
+     "RANDHAWA": 3
+    }
+   },
+   {
+    "word": "5D",
+    "tries": {
+     "PUNE": 3
+    }
+   },
+   {
+    "word": "1A",
+    "tries": {}
+   },
+   {
+    "word": "1D",
+    "tries": {}
+   },
+   {
+    "word": "3D",
+    "tries": {}
+   },
+   {
+    "word": "6A",
+    "tries": {}
+   },
+   {
+    "word": "7A",
+    "tries": {}
+   }
+  ]
+ }
+]

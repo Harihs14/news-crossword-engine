@@ -1,0 +1,1281 @@
+{
+ "puzzle_id": "untrained-1",
+ "news_date": "2026-12-28",
+ "grid": [
+  "E######S#",
+  "N######H#",
+  "G###KAPIL",
+  "L###I##N#",
+  "ARJUN##D#",
+  "N###GAMES",
+  "D####X###",
+  "#####I###",
+  "###UTSAV#"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "crossing": 0.14,
+   "answer": "ENGLAND",
+   "clue": "Sonny Baker's team which saw Temba Bavuma survive after third umpire review",
+   "style": "plain",
+   "topic": "sports",
+   "article": 4,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Sonny Baker's Stunning Catch Denied! Temba Bavuma Gets Lifeline After Third Umpire Review | VIDEO",
+    "url": "https://www.freepressjournal.in/sports/sonny-bakers-stunning-catch-denied-temba-bavuma-gets-lifeline-after-third-umpire-review-video",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "crossing": 0.33,
+   "answer": "SHINDE",
+   "clue": "Surname of a doctor named Kailas who urged Navi Mumbai citizens to make fitness routine",
+   "style": "tricky",
+   "topic": "sports",
+   "article": 7,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Navi Mumbai Mayor's Marathon Draws Over 6,000 Participants As Civic Chief Completes 32-Km Run",
+    "url": "https://www.freepressjournal.in/sports/navi-mumbai-mayors-marathon-draws-over-6000-participants-as-civic-chief-completes-32-km-run",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "crossing": 0.4,
+   "answer": "KAPIL",
+   "clue": "First name of ex-captain Dev who told fans not to harass players like Kohli",
+   "style": "plain",
+   "topic": "sports",
+   "article": 3,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "'Do Not Harass Them So Much..': Kapil Dev's Strong Message To Fans Amid Virat Kohli Privacy Row",
+    "url": "https://www.freepressjournal.in/sports/breathing-ka-time-dijiye-kapil-devs-strong-message-to-fans-amid-virat-kohli-privacy-row",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 3,
+   "col": 5,
+   "crossing": 0.75,
+   "answer": "KING",
+   "clue": "Shah Rukh Khan film that crossed Rs 326 crore worldwide amid mixed reviews",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 13,
+   "depth": "headline",
+   "fun": 3.5,
+   "source": {
+    "title": "King Box Office Collection Day 4: Shah Rukh Khan's Film Crosses ₹326 Crore Worldwide Amid Mixed Reviews",
+    "url": "https://www.freepressjournal.in/entertainment/king-box-office-collection-day-4-shah-rukh-khan-deepika-padukone-suhana-khans-film-crosses-326-crore-worldwide-amid-mixed-reviews",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 5,
+   "col": 1,
+   "crossing": 0.4,
+   "answer": "ARJUN",
+   "clue": "Allu family star who praised 12-year-old Ayaan for volunteering",
+   "style": "tricky",
+   "topic": "entertainment",
+   "article": 15,
+   "depth": "headline",
+   "fun": 4.0,
+   "source": {
+    "title": "Proud Father Allu Arjun Shares Video Of 12-Year-Old Son Allu Ayaan As He Completes Ayyappa Deeksha: 'I'm So Happy You Voluntarily Did It'",
+    "url": "https://www.freepressjournal.in/entertainment/proud-father-allu-arjun-shares-video-of-12-year-old-son-allu-ayaan-as-he-completes-ayyappa-deeksha-im-so-happy-you-voluntarily-did-it",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 6,
+   "col": 5,
+   "crossing": 0.6,
+   "answer": "GAMES",
+   "clue": "Asian sporting event where Shreyas Iyer led India to cricket gold",
+   "style": "plain",
+   "topic": "sports",
+   "article": 1,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Shreyas Iyer Reflects On India's 'Amazing' 2026 After Sri Lanka T20I Series Sweep, Lauds Vaibhav Sooryavanshi's Fearless Batting",
+    "url": "https://www.freepressjournal.in/sports/shreyas-iyer-reflects-on-indias-amazing-2026-after-sri-lanka-t20i-series-sweep-lauds-vaibhav-sooryavanshis-fearless-batting",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "crossing": 0.5,
+   "answer": "AXIS",
+   "clue": "India's third-largest private lender, before 'Bank' which reported a cyber incident after Kotak, with services unaffected",
+   "style": "plain",
+   "topic": "current_affairs",
+   "article": 18,
+   "depth": "headline",
+   "fun": 3.5,
+   "source": {
+    "title": "Axis Bank Reports A 'Cybersecurity Incident', Says Banking Services Unaffected",
+    "url": "https://www.freepressjournal.in/tech/axis-bank-reports-a-cybersecurity-incident-says-banking-services-unaffected",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 9,
+   "col": 4,
+   "crossing": 0.2,
+   "answer": "UTSAV",
+   "clue": "Shekhar Suman film in which he was offered a role opposite Rekha",
+   "style": "plain",
+   "topic": "entertainment",
+   "article": 11,
+   "depth": "body",
+   "fun": 4.0,
+   "source": {
+    "title": "Rajpal Yadav, Sneha Ullal & Shekhar Suman To Appear In Alliance Season 2? Actors Reportedly Approached For Kunal Kemmu-Hosted Show",
+    "url": "https://www.freepressjournal.in/entertainment/rajpal-yadav-sneha-ullal-shekhar-suman-to-appear-in-alliance-season-2-actors-reportedly-approached-for-kunal-kemmu-hosted-show",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "recipe": {
+  "sports/headline/plain": 1,
+  "sports/headline/tricky": 1,
+  "sports/body/plain": 1,
+  "sports/body/tricky": 1,
+  "entertainment/headline/plain": 1,
+  "entertainment/headline/tricky": 1,
+  "entertainment/body/plain": 1,
+  "current_affairs/headline/plain": 1
+ },
+ "drafts": [
+  {
+   "answer": "NICHOLAS",
+   "clue": "English commentator Mark who said Bavuma's technique is not far from Tendulkar's",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "NICHOLAS",
+   "clue": "Voice named Mark who spotted elements of Sachin's game in Bavuma",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "TENDULKAR",
+   "clue": "Indian batting legend Sachin whose technique Bavuma nearly matches, says Mark Nicholas",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PROTEAS",
+   "clue": "South Africa's cricket team whose captain Bavuma was compared with Tendulkar",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "PROTEAS",
+   "clue": "Side whose skipper tries to emulate Sachin's technique",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "IYER",
+   "clue": "India's T20I captain Shreyas who hailed 2026 after a 3-0 Sri Lanka sweep",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "IYER",
+   "clue": "Leader whose full-time tenure began with a 0-2 Ireland defeat",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "GAMES",
+   "clue": "Asian sporting event where Shreyas Iyer led India to cricket gold",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MEDAL",
+   "clue": "Gold award that India's cricketers won at the Asian Games",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MEDAL",
+   "clue": "Prize which Iyer's team brought home from Aichi-Nagoya",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MITCHELL",
+   "clue": "Surname of New Zealand batter Daryl whose time-wasting tactics against Travis Head sparked MCG drama",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "HEAD",
+   "clue": "Surname of Australian spinner Travis who took a long run-up after Mitchell's time-wasting",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SPINNER",
+   "clue": "Type of slow bowler that Travis Head is, despite his long MCG run-up",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KOHLI",
+   "clue": "Surname of cricketer Virat whose privacy row prompted Kapil Dev's message to fans",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KAPIL",
+   "clue": "First name of ex-captain Dev who told fans not to harass players like Kohli",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KARNATAKA",
+   "clue": "Indian state where fans mobbed Virat Kohli and his family",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KARNATAKA",
+   "clue": "State where young Vamika and Akaay got a crowd scare",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "BAKER",
+   "clue": "England bowler whose catch to dismiss Temba Bavuma was turned down",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BAKER",
+   "clue": "Player who dived full stretch to his right facing Bavuma",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "BAVUMA",
+   "clue": "South African batter Temba who survived Sonny Baker's catch after third umpire review",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BAVUMA",
+   "clue": "Survivor who played a shot slightly early to Sonny Baker",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "ENGLAND",
+   "clue": "Sonny Baker's team which saw Temba Bavuma survive after third umpire review",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ENGLAND",
+   "clue": "Side which had a frustrating moment just before lunch with Bavuma",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SHAMI",
+   "clue": "Surname of cricketer-turned-politician Mohammed who told Azam Khan to set his house in order",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AMROHA",
+   "clue": "Uttar Pradesh place that features in talk of Mohammed Shami contesting Assembly elections",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AMROHA",
+   "clue": "Place where a possible Shami candidacy has stirred speculation",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SAMAJWADI",
+   "clue": "First word of the party name whose senior leader Azam Khan took a dig at Shami",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SAMAJWADI",
+   "clue": "Half of a party's name where Azam Khan is a senior leader",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "RENEGADES",
+   "clue": "Melbourne Big Bash team whose sale race has narrowed to 6 potential buyers",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RENEGADES",
+   "clue": "Club that Cricket Australia is overseeing for now",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "FRANCHISE",
+   "clue": "IPL team business that could acquire the Melbourne Renegades",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "FRANCHISE",
+   "clue": "Business whose sale prices in The Hundred guide Renegades bids",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "HUNDRED",
+   "clue": "UK cricket competition whose team sale prices are benchmarks for Renegades bids",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "VICTORIA",
+   "clue": "Australian state whose cricket board has six parties chasing the Renegades",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "VICTORIA",
+   "clue": "State where cricket chiefs may reap a $100 million-plus windfall",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MARATHON",
+   "clue": "Navi Mumbai Mayor's road race that drew more than 6,000 runners on Sunday",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MARATHON",
+   "clue": "Event that began at 4.30 am along Palm Beach Road",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "YADAV",
+   "clue": "Surname of runner Nilesh who won the men's 32-km race in Navi Mumbai",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SHINDE",
+   "clue": "Surname of Navi Mumbai civic chief Kailas who completed the 32-km run on Sunday",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SHINDE",
+   "clue": "Surname of a doctor named Kailas who urged Navi Mumbai citizens to make fitness routine",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "PATIL",
+   "clue": "Surname of Navi Mumbai Mayor Sujata who flagged off the 6,000-strong race",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ILEANA",
+   "clue": "Actress D'Cruz who called 2026 her hardest year yet",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CHRISTMAS",
+   "clue": "December festival that felt different for Ileana D'Cruz in 2026",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CHRISTMAS",
+   "clue": "Occasion which Ileana awaits like an eager little child",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SALMAN",
+   "clue": "Actor Khan who greeted fans through bulletproof glass at 61",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SALMAN",
+   "clue": "Khan who skipped his Panvel farmhouse for this year's party",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MONSTER",
+   "clue": "Salman Khan action film whose first teaser arrived on his 61st birthday",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BANDRA",
+   "clue": "Mumbai neighbourhood where fans flocked to see Salman Khan at 61",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ANAND",
+   "clue": "Director Siddharth who reacted to a fan's X post about King",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ANAND",
+   "clue": "Filmmaker Siddharth who sent a red heart over a King video",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KING",
+   "clue": "Shah Rukh Khan film which an X post defended against 'paid negativity'",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KING",
+   "clue": "Release that collected Rs 36.75 crore net on Day 4",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "ULLAL",
+   "clue": "Actress Sneha who was reportedly approached for Alliance Season 2",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": false
+  },
+  {
+   "answer": "ULLAL",
+   "clue": "Sneha the star who debuted opposite Salman Khan in Lucky",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "YADAV",
+   "clue": "Actor Rajpal who was reportedly approached for Alliance Season 2",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "YADAV",
+   "clue": "Rajpal the star whose comic turns include Hungama and Phir Hera Pheri",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "BOLLYWOOD",
+   "clue": "Hindi film industry where Sneha Ullal debuted opposite Salman Khan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BOLLYWOOD",
+   "clue": "Industry where a 2005 film launched Sneha Ullal",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "UTSAV",
+   "clue": "Shekhar Suman film in which he was offered a role opposite Rekha",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ASHLEY",
+   "clue": "Surname of actress Simone who sang Jeena Jeena during her Jodhpur stay",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ASHLEY",
+   "clue": "Surname of a star whose auto-rickshaw ride came on a Mumbai visit",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "JEENA",
+   "clue": "Repeated word in an Atif Aslam song title that Simone Ashley sang during her Jodhpur stay",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BADLAPUR",
+   "clue": "2015 Varun Dhawan film that first featured the song Simone Ashley sang",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "BADLAPUR",
+   "clue": "Title whose 2015 cast included Yami Gautam",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DHAWAN",
+   "clue": "Surname of a star whose 2015 film featured an Atif Aslam romantic track",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "KING",
+   "clue": "Shah Rukh Khan film that crossed Rs 326 crore worldwide amid mixed reviews",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KAPOOR",
+   "clue": "Surname of actor Anil who features in King alongside Jackie Shroff",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "KAPOOR",
+   "clue": "Surname that Anil and Kareena bring to Shah Rukh's film",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "SUHANA",
+   "clue": "Actress with the surname Khan who made her theatrical debut in King",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SUHANA",
+   "clue": "Newcomer Khan whose first theatrical outing also features Deepika Padukone",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "ARJUN",
+   "clue": "Actor with first name Allu who shared son Ayaan's Ayyappa Deeksha video",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "ARJUN",
+   "clue": "Allu family star who praised 12-year-old Ayaan for volunteering",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "AVENGERS",
+   "clue": "Marvel title word before 'Doomsday' where Allu Arjun hosts the India premiere in Hyderabad",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AVENGERS",
+   "clue": "Team whose Doomsday chapter is premiering at Allu Cinemas",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "FINANCE",
+   "clue": "Nirmala Sitharaman's ministry which says regulators are jointly tackling digital lending risks",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AXIS",
+   "clue": "India's third-largest private lender, before 'Bank' which reported a cyber incident after Kotak, with services unaffected",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "AXIS",
+   "clue": "Lender whose filing left 5.4 crore customers unsure about their data",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "MINT",
+   "clue": "News outlet which reported that Kotak Mahindra Bank restored suspended services",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "MINT",
+   "clue": "Source that said Kotak had found no evidence of compromised data",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CUBA",
+   "clue": "Island nation where Trump says US strikes wiped out attack drones",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CUBA",
+   "clue": "Country whose 'communist regime' Trump targeted with precision strikes",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "HAVANA",
+   "clue": "City where a strike led New Delhi to flag unease Monday",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "CAINE",
+   "clue": "Surname of General Dan, Joint Chiefs chairman who flanked Trump at the Mar-a-Lago briefing",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RAI",
+   "clue": "Samajwadi Party MP Rajiv who sought Congress candidate names in seat-sharing talks",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "RAI",
+   "clue": "Parliamentarian who found only seat numbers in Congress's sealed envelope",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "VADRA",
+   "clue": "Surname of Congress MP Priyanka Gandhi who urged media to stay out of SP talks",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "SAMAJWADI",
+   "clue": "First word of Rajiv Rai's party name which is negotiating seat-sharing with the Congress",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "STRAIT",
+   "clue": "Waterway that Tehran won't reopen until its demands are met",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": false
+  },
+  {
+   "answer": "IRANIAN",
+   "clue": "Nationality of leaders who vow to keep exporting crude despite American sanctions",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "IRANIAN",
+   "clue": "Nationality whose oil Trump claimed America controlled during Santa calls",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "TEHRAN",
+   "clue": "Iran's capital which Trump warned to comply with Washington's demands",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "TEHRAN",
+   "clue": "City that got Trump's warning about not being around long",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DEEPMIND",
+   "clue": "Google's AI arm that is rolling out Gemini safeguards to protect encryption",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "DEEPMIND",
+   "clue": "Company that is adding protections to its Carbon and Neon models",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "GEMINI",
+   "clue": "Google AI model family that is getting DeepMind safeguards against breaking encryption",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CARBON",
+   "clue": "Gemini AI model that is getting new encryption safeguards along with Neon",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "CARBON",
+   "clue": "Model whose partner in DeepMind's security rollout is Neon",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "HASINA",
+   "clue": "Ousted PM Sheikh who failed return bid from India sparked NCP fury",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "HASINA",
+   "clue": "Politician Sheikh who fled Bangladesh on August 5, 2024",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  },
+  {
+   "answer": "DHAKA",
+   "clue": "Bangladesh capital where bulldozers tore into the Awami League headquarters",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "fair": true
+  },
+  {
+   "answer": "DHAKA",
+   "clue": "City whose Gulistan area gained a party headquarters around 1981",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "tricky",
+   "fair": true
+  }
+ ],
+ "predicted": {
+  "sports_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  },
+  "entertainment_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  },
+  "current_affairs_fan": {
+   "expected_solved": 4.0,
+   "chance_on_target": 0.33
+  }
+ },
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "2D",
+     "guess": "SHINDE"
+    },
+    {
+     "word": "3A",
+     "guess": "KAPIL"
+    },
+    {
+     "word": "3D",
+     "guess": "KING"
+    },
+    {
+     "word": "4A",
+     "guess": "ARJUN"
+    },
+    {
+     "word": "6D",
+     "guess": "AXIS"
+    },
+    {
+     "word": "5A",
+     "guess": "GAMES"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6,
+   "tries": [
+    {
+     "word": "2D",
+     "tries": {
+      "SHINDE": 3
+     }
+    },
+    {
+     "word": "3A",
+     "tries": {
+      "KAPIL": 3
+     }
+    },
+    {
+     "word": "3D",
+     "tries": {
+      "KING": 3
+     }
+    },
+    {
+     "word": "4A",
+     "tries": {
+      "ARJUN": 3
+     }
+    },
+    {
+     "word": "6D",
+     "tries": {
+      "AXIS": 3
+     }
+    },
+    {
+     "word": "5A",
+     "tries": {
+      "GAMES": 3
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {}
+    },
+    {
+     "word": "7A",
+     "tries": {}
+    }
+   ]
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KAPIL"
+    },
+    {
+     "word": "3D",
+     "guess": "KING"
+    },
+    {
+     "word": "4A",
+     "guess": "ARJUN"
+    },
+    {
+     "word": "6D",
+     "guess": "AXIS"
+    },
+    {
+     "word": "7A",
+     "guess": "UTSAV"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5,
+   "tries": [
+    {
+     "word": "3A",
+     "tries": {
+      "KAPIL": 3
+     }
+    },
+    {
+     "word": "3D",
+     "tries": {
+      "KING": 3
+     }
+    },
+    {
+     "word": "4A",
+     "tries": {
+      "ARJUN": 3
+     }
+    },
+    {
+     "word": "6D",
+     "tries": {
+      "AXIS": 3
+     }
+    },
+    {
+     "word": "7A",
+     "tries": {
+      "UTSAV": 3
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {}
+    },
+    {
+     "word": "2D",
+     "tries": {}
+    },
+    {
+     "word": "5A",
+     "tries": {}
+    }
+   ]
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3A",
+     "guess": "KAPIL"
+    },
+    {
+     "word": "3D",
+     "guess": "KING"
+    },
+    {
+     "word": "4A",
+     "guess": "ARJUN"
+    },
+    {
+     "word": "6D",
+     "guess": "AXIS"
+    },
+    {
+     "word": "1D",
+     "guess": ""
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 4,
+   "tries": [
+    {
+     "word": "3A",
+     "tries": {
+      "KAPIL": 3
+     }
+    },
+    {
+     "word": "3D",
+     "tries": {
+      "KING": 3
+     }
+    },
+    {
+     "word": "4A",
+     "tries": {
+      "ARJUN": 3
+     }
+    },
+    {
+     "word": "6D",
+     "tries": {
+      "AXIS": 3
+     }
+    },
+    {
+     "word": "1D",
+     "tries": {}
+    },
+    {
+     "word": "2D",
+     "tries": {}
+    },
+    {
+     "word": "5A",
+     "tries": {}
+    },
+    {
+     "word": "7A",
+     "tries": {}
+    }
+   ]
+  }
+ ],
+ "extra_plays": [],
+ "headlines": [
+  "'He Is Actually Not Far From Sachin Tendulkar': Mark Nicholas Hails Temba Bavuma's Batting Technique During Boxing Day Test",
+  "Shreyas Iyer Reflects On India's 'Amazing' 2026 After Sri Lanka T20I Series Sweep, Lauds Vaibhav Sooryavanshi's Fearless Batting",
+  "Travis Head Takes Unusually Long Run-Up After Daryl Mitchell’s Time-Wasting Tactics Spark MCG Drama | VIDEO",
+  "'Do Not Harass Them So Much..': Kapil Dev's Strong Message To Fans Amid Virat Kohli Privacy Row",
+  "Sonny Baker's Stunning Catch Denied! Temba Bavuma Gets Lifeline After Third Umpire Review | VIDEO",
+  "'Pehle Khud Ka Ghar Sambhalo': Mohammed Shami Responds To Azam Khan's 'Ghar Ki Izzat' Remarks; VIDEO",
+  "IPL Franchise Could Acquire Melbourne Renegades As Big Bash League Privatisation Process Narrows To 6 Potential Buyers",
+  "Navi Mumbai Mayor's Marathon Draws Over 6,000 Participants As Civic Chief Completes 32-Km Run",
+  "'It Broke Me In More Ways Than I Imagined': Ileana D'Cruz Calls 2026 Her 'Hardest' Year, Pens Emotional Note About Personal Struggles",
+  "Salman Khan Gets Emotional While Greeting Fans Through Bulletproof Glass At Galaxy Apartments On 61st Birthday – VIDEO",
+  "'Too Much Love': Siddharth Anand REACTS To Fan's X Post Slamming 'Paid Negativity' Against Shah Rukh Khan's King",
+  "Rajpal Yadav, Sneha Ullal & Shekhar Suman To Appear In Alliance Season 2? Actors Reportedly Approached For Kunal Kemmu-Hosted Show",
+  "Bridgerton Star Simone Ashley Sings Atif Aslam's 'Jeena Jeena' During Jodhpur Stay, Video Goes Viral",
+  "King Box Office Collection Day 4: Shah Rukh Khan's Film Crosses ₹326 Crore Worldwide Amid Mixed Reviews",
+  "Ahaan Panday's Cousin Ronit Kanuga's Funeral: Bobby Deol, Aryan Khan's Rumoured Girlfriend Larissa Bonesi & Others Pay Last Respects - VIDEO",
+  "Proud Father Allu Arjun Shares Video Of 12-Year-Old Son Allu Ayaan As He Completes Ayyappa Deeksha: 'I'm So Happy You Voluntarily Did It'",
+  "Jaipur Police Recover 40 GB Child Abuse Material From Phones Of US Couple",
+  "Digital Lending App Complaints Surge To 8,936 In FY27, Government Steps Up Crackdown",
+  "Axis Bank Reports A 'Cybersecurity Incident', Says Banking Services Unaffected",
+  "President Donald Trump Claims US Wiped Out Cuba's Drone Arsenal In 'Successful' Strikes, Havana Disputes Scale | Video",
+  "SP-Congress Seat-Sharing Talks Face Hurdle Over Candidate Names, Rajiv Rai Seeks Clarity",
+  "Brent Holds Near $91 Per Barrel Amid Strait Of Hormuz Tanker Attacks, Escalating US-Iran Tensions",
+  "Google DeepMind Rolls Out New Gemini Safeguards To Prevent AI Misuse In Breaking Encryption",
+  "Ousted PM Sheikh Hasina's Return Bid Sparks Fury As NCP Bulldozes Awami League Headquarters"
+ ]
+}

@@ -1,0 +1,2709 @@
+{
+ "version": 4,
+ "recipe": {
+  "sports/headline/plain": 3,
+  "sports/headline/tricky": 1,
+  "entertainment/headline/plain": 1,
+  "current_affairs/headline/plain": 1,
+  "current_affairs/body/tricky": 2
+ },
+ "lessons": {
+  "worked": [
+   {
+    "answer": "QAZI",
+    "clue": "Star Touqeer who saw immense love within Salman",
+    "solved_by": 3,
+    "guesses": []
+   },
+   {
+    "answer": "PEDNEKAR",
+    "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+    "solved_by": 3,
+    "guesses": []
+   },
+   {
+    "answer": "PRASAD",
+    "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+    "solved_by": 3,
+    "guesses": []
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Player whose new deal pays USD 2.8 million per season",
+    "solved_by": 3,
+    "guesses": []
+   }
+  ],
+  "failed": [
+   {
+    "answer": "CORRIDOR",
+    "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+    "solved_by": 0,
+    "guesses": []
+   }
+  ]
+ },
+ "beliefs": {
+  "sports_fan": {
+   "sports/headline": 0.98,
+   "sports/body": 0.82,
+   "entertainment/headline": 0.79,
+   "entertainment/body": 0.15,
+   "current_affairs/headline": 0.84,
+   "current_affairs/body": 0.08
+  },
+  "entertainment_fan": {
+   "sports/headline": 0.95,
+   "sports/body": 0.3,
+   "entertainment/headline": 0.89,
+   "entertainment/body": 0.81,
+   "current_affairs/headline": 0.79,
+   "current_affairs/body": 0.09
+  },
+  "current_affairs_fan": {
+   "sports/headline": 0.9,
+   "sports/body": 0.28,
+   "entertainment/headline": 0.79,
+   "entertainment/body": 0.19,
+   "current_affairs/headline": 0.88,
+   "current_affairs/body": 0.26
+  }
+ },
+ "weights": {
+  "persona=sports_fan": 0.14052211929349803,
+  "topic=sports": 0.691957465194786,
+  "depth=body": -0.9348505814478004,
+  "style=tricky": -0.2244928123427976,
+  "sports_fan*sports": 1.0491192995567193,
+  "sports_fan*body": -0.3963545246029216,
+  "sports_fan*tricky": -0.2741992095330397,
+  "sports_fan*sports*body": 0.8771786762848766,
+  "crossings": 1.5783916013691233,
+  "topic=current_affairs": -0.4116415936540922,
+  "depth=headline": 1.2245299694000331,
+  "style=plain": 0.514172200295029,
+  "sports_fan*current_affairs": -0.3772673590344367,
+  "sports_fan*headline": 0.5368766438964204,
+  "sports_fan*plain": 0.4147213288265386,
+  "sports_fan*current_affairs*headline": 0.47442334676357156,
+  "topic=entertainment": 0.009363516411538672,
+  "sports_fan*entertainment": -0.5313298212287848,
+  "sports_fan*entertainment*headline": -0.10948732613899474,
+  "sports_fan*sports*headline": 0.17194062327184326,
+  "sports_fan*entertainment*body": -0.4218424950897904,
+  "persona=entertainment_fan": 0.15729791390303433,
+  "entertainment_fan*current_affairs": -0.4684240127319171,
+  "entertainment_fan*headline": 0.3071396410637755,
+  "entertainment_fan*plain": -0.10167074251609148,
+  "entertainment_fan*current_affairs*headline": 0.3250255661074614,
+  "entertainment_fan*entertainment": 0.7771290786556004,
+  "entertainment_fan*tricky": 0.2589686564191254,
+  "entertainment_fan*entertainment*headline": -0.5716126241674013,
+  "entertainment_fan*sports": -0.15140715202064933,
+  "entertainment_fan*sports*headline": 0.5537266991237147,
+  "entertainment_fan*body": -0.14984172716074148,
+  "entertainment_fan*entertainment*body": 1.348741702823001,
+  "entertainment_fan*sports*body": -0.705133851144364,
+  "persona=current_affairs_fan": -0.00814064524430022,
+  "current_affairs_fan*current_affairs": 0.4340497781122615,
+  "current_affairs_fan*headline": 0.3805136844398377,
+  "current_affairs_fan*plain": 0.20112161398458314,
+  "current_affairs_fan*current_affairs*headline": 0.389089838775943,
+  "current_affairs_fan*entertainment": -0.2364357410152772,
+  "current_affairs_fan*tricky": -0.2092622592288834,
+  "current_affairs_fan*entertainment*headline": -0.10387738976517548,
+  "current_affairs_fan*sports": -0.20575468234128483,
+  "current_affairs_fan*sports*headline": 0.09530123542906968,
+  "current_affairs_fan*body": -0.388654329684137,
+  "current_affairs_fan*sports*body": -0.3010559177703544,
+  "current_affairs_fan*entertainment*body": -0.1325583512501017,
+  "sports_fan*current_affairs*body": -0.8516907057980085,
+  "entertainment_fan*current_affairs*body": -0.793449578839379,
+  "current_affairs_fan*current_affairs*body": 0.04495993933631865
+ },
+ "observations": [
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.57,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.33,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.33,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.29,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.5,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "tricky",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "sports_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "entertainment_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.2,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.4,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.6,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.17,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "entertainment",
+   "depth": "headline",
+   "style": "tricky",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.43,
+   "solved": 1,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "sports",
+   "depth": "headline",
+   "style": "plain",
+   "crossing": 0.14,
+   "solved": 0,
+   "weight": 0.58
+  },
+  {
+   "persona": "current_affairs_fan",
+   "topic": "current_affairs",
+   "depth": "body",
+   "style": "plain",
+   "crossing": 0.25,
+   "solved": 0,
+   "weight": 0.58
+  }
+ ]
+}
