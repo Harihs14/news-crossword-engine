@@ -1,0 +1,265 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "CHRISTMAS"
+   },
+   {
+    "word": "2D",
+    "guess": "MUSETTI"
+   },
+   {
+    "word": "3A",
+    "guess": "CUBA"
+   },
+   {
+    "word": "7A",
+    "guess": "AUSTRALIA"
+   },
+   {
+    "word": "4D",
+    "guess": "YUVRAJ"
+   },
+   {
+    "word": "5A",
+    "guess": "RYU"
+   },
+   {
+    "word": "6D",
+    "guess": "KHAT"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "CHRISTMAS": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "MUSETTI": 3
+    }
+   },
+   {
+    "word": "3A",
+    "tries": {
+     "CUBA": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "AUSTRALIA": 3
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {
+     "YUVRAJ": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "RYU": 3
+    }
+   },
+   {
+    "word": "6D",
+    "tries": {
+     "KHAT": 3
+    }
+   },
+   {
+    "word": "1A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "CHRISTMAS"
+   },
+   {
+    "word": "3A",
+    "guess": "CUBA"
+   },
+   {
+    "word": "2D",
+    "guess": "MUSETTI"
+   },
+   {
+    "word": "6D",
+    "guess": "KHAT"
+   },
+   {
+    "word": "4D",
+    "guess": "YUVRAJ"
+   },
+   {
+    "word": "5A",
+    "guess": "RYU"
+   },
+   {
+    "word": "7A",
+    "guess": "AUSTRALIA"
+   },
+   {
+    "word": "1A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "CHRISTMAS": 3
+    }
+   },
+   {
+    "word": "3A",
+    "tries": {
+     "CUBA": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "MUSETTI": 3
+    }
+   },
+   {
+    "word": "6D",
+    "tries": {
+     "KHAT": 3
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {
+     "BACHAN": 1,
+     "YUVRAJ": 2
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "RYU": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "AUSTRALIA": 3
+    }
+   },
+   {
+    "word": "1A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1A",
+    "guess": "CHAUDHARY"
+   },
+   {
+    "word": "1D",
+    "guess": "CHRISTMAS"
+   },
+   {
+    "word": "2D",
+    "guess": "MUSETTI"
+   },
+   {
+    "word": "3A",
+    "guess": "CUBA"
+   },
+   {
+    "word": "6D",
+    "guess": "KHAT"
+   },
+   {
+    "word": "7A",
+    "guess": "AUSTRALIA"
+   },
+   {
+    "word": "5A",
+    "guess": "MEN"
+   },
+   {
+    "word": "4D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6,
+  "tries": [
+   {
+    "word": "1A",
+    "tries": {
+     "CHAUDHARY": 3
+    }
+   },
+   {
+    "word": "1D",
+    "tries": {
+     "CHRISTMAS": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "MUSETTI": 3
+    }
+   },
+   {
+    "word": "3A",
+    "tries": {
+     "CUBA": 3
+    }
+   },
+   {
+    "word": "6D",
+    "tries": {
+     "KHAT": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "AUSTRALIA": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "MEN": 2,
+     "RYU": 1
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {}
+   }
+  ]
+ }
+]

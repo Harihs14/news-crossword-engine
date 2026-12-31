@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-2",
+ "news_date": "2026-12-29",
+ "grid": [
+  "CHAUDHARY",
+  "H########",
+  "R##M#####",
+  "I#CUBA##Y",
+  "S##S##RYU",
+  "T##E#K##V",
+  "M##T#H##R",
+  "AUSTRALIA",
+  "S##I#T##J"
+ ],
+ "words": [
+  {
+   "id": "1A",
+   "direction": "across",
+   "row": 1,
+   "col": 1,
+   "answer": "CHAUDHARY",
+   "clue": "Surname of a Pankaj who linked crypto taxation to a PAN-based compliance mechanism",
+   "topic": "current_affairs",
+   "source": {
+    "title": "No New Crypto Regulatory Framework On The Horizon, Government Keeps Exchanges Under AML Watch",
+    "url": "https://www.freepressjournal.in/business/no-new-crypto-regulatory-framework-on-the-horizon-government-keeps-exchanges-under-aml-watch",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 1,
+   "answer": "CHRISTMAS",
+   "clue": "Occasion whose message of love and harmony Soren highlighted",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Jharkhand CM Hemant Soren Meets Jesuit Conference President Father Ajit Khes In Ranchi, Exchanges Christmas Greetings",
+    "url": "https://www.freepressjournal.in/india/jharkhand-cm-hemant-soren-meets-jesuit-conference-president-father-ajit-khes-in-ranchi-exchanges-christmas-greetings",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 3,
+   "col": 4,
+   "answer": "MUSETTI",
+   "clue": "Italy's Lorenzo who meets Djokovic in the Six Kings Slam final",
+   "topic": "sports",
+   "source": {
+    "title": "Novak Djokovic Defeats World No. 1 Alexander Zverev In Straight Sets To Reach Six Kings Slam 2026 Final Against Lorenzo Musetti | Watch",
+    "url": "https://www.freepressjournal.in/sports/novak-djokovic-defeats-world-no-1-alexander-zverev-in-straight-sets-to-reach-six-kings-slam-2026-final-against-lorenzo-musetti-watch",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "3A",
+   "direction": "across",
+   "row": 4,
+   "col": 3,
+   "answer": "CUBA",
+   "clue": "Country that CPM backs against an alleged US military attack",
+   "topic": "current_affairs",
+   "source": {
+    "title": "‘Stand Firmly With Cuba’: CPM Condemns US Military Attack On Havana, Calls For Global Solidarity Against US Aggression",
+    "url": "https://www.freepressjournal.in/india/stand-firmly-with-cuba-cpm-condemns-us-military-attack-on-havana-calls-for-global-solidarity-against-us-aggression",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 4,
+   "col": 9,
+   "answer": "YUVRAJ",
+   "clue": "Star whose house came with a night curfew for Abhishek",
+   "topic": "sports",
+   "source": {
+    "title": "Yuvraj Singh's Mother Caught Abhishek Sharma Sneaking Out At Night; Ex-Cricketer Made Him Run Around 3.6 Km | VIDEO",
+    "url": "https://www.freepressjournal.in/sports/yuvraj-singhs-mother-caught-abhishek-sharma-sneaking-out-at-night-ex-cricketer-made-him-run-around-36-km-video",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 5,
+   "col": 7,
+   "answer": "RYU",
+   "clue": "Second half of the Shito karate team that won first-place trophy with 34 medals",
+   "topic": "sports",
+   "source": {
+    "title": "Shito Ryu Clinches First-Place Trophy At 27th Open State-Level Karate Championship 2026 With 34 Medals, Including 7 Gold",
+    "url": "https://www.freepressjournal.in/sports/shito-ryu-clinches-first-place-trophy-at-27th-open-state-level-karate-championship-2026-with-34-medals-including-7-gold",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "6D",
+   "direction": "down",
+   "row": 6,
+   "col": 6,
+   "answer": "KHAT",
+   "clue": "Second word of Rajesh Khanna's debut film which turns 60 as his 84th birth anniversary passes",
+   "topic": "entertainment",
+   "source": {
+    "title": "Rajesh Khanna’s 84th Birth Anniversary: Revisiting His Forgotten Debut Film Aakhri Khat As It Turns 60",
+    "url": "https://www.freepressjournal.in/entertainment/rajesh-khannas-84th-birth-anniversary-revisiting-his-forgotten-debut-film-aakhri-khat-as-it-turns-60",
+    "published_date": "2026-12-29"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 1,
+   "answer": "AUSTRALIA",
+   "clue": "Cricket team whose Hazlewood and Clayton stayed away from wicket celebrations",
+   "topic": "sports",
+   "source": {
+    "title": "Why Josh Hazlewood & Jack Clayton Refused To Join Australian Teammates During Wicket Celebration Against New Zealand?",
+    "url": "https://www.freepressjournal.in/sports/why-josh-hazlewood-jack-clayton-refused-to-join-australian-teammates-during-wicket-celebration-against-new-zealand",
+    "published_date": "2026-12-29"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "3A",
+     "guess": "CUBA"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSETTI"
+    },
+    {
+     "word": "4D",
+     "guess": "YUVRAJ"
+    },
+    {
+     "word": "5A",
+     "guess": "RYU"
+    },
+    {
+     "word": "6D",
+     "guess": "KHAT"
+    },
+    {
+     "word": "7A",
+     "guess": "AUSTRALIA"
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "2D",
+     "guess": "MUSETTI"
+    },
+    {
+     "word": "3A",
+     "guess": "CUBA"
+    },
+    {
+     "word": "6D",
+     "guess": "KHAT"
+    },
+    {
+     "word": "5A",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1A",
+     "guess": "CHAUDHARY"
+    },
+    {
+     "word": "1D",
+     "guess": "CHRISTMAS"
+    },
+    {
+     "word": "3A",
+     "guess": "CUBA"
+    },
+    {
+     "word": "7A",
+     "guess": "AUSTRALIA"
+    },
+    {
+     "word": "6D",
+     "guess": "KHAT"
+    },
+    {
+     "word": "5A",
+     "guess": "RYU"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "4D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  }
+ ]
+}

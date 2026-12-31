@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-1",
+ "news_date": "2026-12-28",
+ "grid": [
+  "#######S#",
+  "ARJUN##T#",
+  "####IYER#",
+  "####C##A#",
+  "#D#SHAMI#",
+  "#H##O##T#",
+  "KAPIL####",
+  "#K##AXIS#",
+  "#A##S####"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 8,
+   "answer": "STRAIT",
+   "clue": "Narrow sea passage, like Hormuz where tanker attacks have raised oil supply concerns",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Brent Holds Near $91 Per Barrel Amid Strait Of Hormuz Tanker Attacks, Escalating US-Iran Tensions",
+    "url": "https://www.freepressjournal.in/business/brent-holds-near-91-per-barrel-amid-strait-of-hormuz-tanker-attacks-escalating-us-iran-tensions",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "ARJUN",
+   "clue": "Actor Allu who shared son Ayaan's Ayyappa Deeksha video",
+   "topic": "entertainment",
+   "source": {
+    "title": "Proud Father Allu Arjun Shares Video Of 12-Year-Old Son Allu Ayaan As He Completes Ayyappa Deeksha: 'I'm So Happy You Voluntarily Did It'",
+    "url": "https://www.freepressjournal.in/entertainment/proud-father-allu-arjun-shares-video-of-12-year-old-son-allu-ayaan-as-he-completes-ayyappa-deeksha-im-so-happy-you-voluntarily-did-it",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 5,
+   "answer": "NICHOLAS",
+   "clue": "Voice who spotted elements of Sachin's game in Bavuma",
+   "topic": "sports",
+   "source": {
+    "title": "'He Is Actually Not Far From Sachin Tendulkar': Mark Nicholas Hails Temba Bavuma's Batting Technique During Boxing Day Test",
+    "url": "https://www.freepressjournal.in/sports/he-is-actually-not-far-from-sachin-tendulkar-mark-nicholas-hails-temba-bavumas-batting-technique-during-boxing-day-test",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "4A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "IYER",
+   "clue": "India T20I skipper Shreyas who hailed an amazing 2026 after sweeping Sri Lanka",
+   "topic": "sports",
+   "source": {
+    "title": "Shreyas Iyer Reflects On India's 'Amazing' 2026 After Sri Lanka T20I Series Sweep, Lauds Vaibhav Sooryavanshi's Fearless Batting",
+    "url": "https://www.freepressjournal.in/sports/shreyas-iyer-reflects-on-indias-amazing-2026-after-sri-lanka-t20i-series-sweep-lauds-vaibhav-sooryavanshis-fearless-batting",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "5D",
+   "direction": "down",
+   "row": 5,
+   "col": 2,
+   "answer": "DHAKA",
+   "clue": "City where NCP activists gathered at the National Museum",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Ousted PM Sheikh Hasina's Return Bid Sparks Fury As NCP Bulldozes Awami League Headquarters",
+    "url": "https://www.freepressjournal.in/world/ousted-pm-sheikh-hasinas-return-bid-sparks-fury-as-ncp-bulldozes-awami-league-headquarters",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 4,
+   "answer": "SHAMI",
+   "clue": "Surname of cricketer-turned-politician Mohammed, who who hit back at Azam Khan over family remarks",
+   "topic": "sports",
+   "source": {
+    "title": "'Pehle Khud Ka Ghar Sambhalo': Mohammed Shami Responds To Azam Khan's 'Ghar Ki Izzat' Remarks; VIDEO",
+    "url": "https://www.freepressjournal.in/sports/pehle-khud-ka-ghar-sambhalo-mohammed-shami-responds-to-azam-khans-ghar-ki-izzat-remarks-video",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 7,
+   "col": 1,
+   "answer": "KAPIL",
+   "clue": "First name of ex-captain Dev who urged fans to respect Virat Kohli's privacy",
+   "topic": "sports",
+   "source": {
+    "title": "'Do Not Harass Them So Much..': Kapil Dev's Strong Message To Fans Amid Virat Kohli Privacy Row",
+    "url": "https://www.freepressjournal.in/sports/breathing-ka-time-dijiye-kapil-devs-strong-message-to-fans-amid-virat-kohli-privacy-row",
+    "published_date": "2026-12-28"
+   }
+  },
+  {
+   "id": "8A",
+   "direction": "across",
+   "row": 8,
+   "col": 5,
+   "answer": "AXIS",
+   "clue": "Lender whose filing left 5.4 crore customers' data question open",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Axis Bank Reports A 'Cybersecurity Incident', Says Banking Services Unaffected",
+    "url": "https://www.freepressjournal.in/tech/axis-bank-reports-a-cybersecurity-incident-says-banking-services-unaffected",
+    "published_date": "2026-12-28"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "STRAIT"
+    },
+    {
+     "word": "2A",
+     "guess": "ARJUN"
+    },
+    {
+     "word": "4A",
+     "guess": "IYER"
+    },
+    {
+     "word": "3D",
+     "guess": "NICHOLAS"
+    },
+    {
+     "word": "6A",
+     "guess": "SHAMI"
+    },
+    {
+     "word": "7A",
+     "guess": "KAPIL"
+    },
+    {
+     "word": "8A",
+     "guess": "AIBA"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "IYER"
+    },
+    {
+     "word": "1D",
+     "guess": "STRAIT"
+    },
+    {
+     "word": "6A",
+     "guess": "SHAMI"
+    },
+    {
+     "word": "3D",
+     "guess": "NICHOLAS"
+    },
+    {
+     "word": "2A",
+     "guess": "ARJUN"
+    },
+    {
+     "word": "7A",
+     "guess": "KAPIL"
+    },
+    {
+     "word": "5D",
+     "guess": ""
+    },
+    {
+     "word": "8A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "STRAIT"
+    },
+    {
+     "word": "2A",
+     "guess": "ARJUN"
+    },
+    {
+     "word": "3D",
+     "guess": "NICHOLAS"
+    },
+    {
+     "word": "4A",
+     "guess": "IYER"
+    },
+    {
+     "word": "5D",
+     "guess": "DHAKA"
+    },
+    {
+     "word": "6A",
+     "guess": "SHAMI"
+    },
+    {
+     "word": "7A",
+     "guess": "KAPIL"
+    },
+    {
+     "word": "8A",
+     "guess": "AXIS"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

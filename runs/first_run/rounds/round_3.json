@@ -1,0 +1,1882 @@
+{
+ "round": 3,
+ "puzzle": {
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-24",
+  "grid": [
+   "#######I#",
+   "###VIJAY#",
+   "##O####E#",
+   "PEDNEKAR#",
+   "R#I##I###",
+   "A#SESSION",
+   "S#S##H###",
+   "A#I##A###",
+   "D###ANAND"
+  ],
+  "words": [
+   {
+    "id": "1D",
+    "direction": "down",
+    "row": 1,
+    "col": 8,
+    "crossing": 0.5,
+    "answer": "IYER",
+    "clue": "India captain Shreyas who lost the toss to Sri Lanka despite a dummy",
+    "style": "plain",
+    "topic": "sports",
+    "article": 1,
+    "depth": "headline",
+    "fun": 3.5,
+    "source": {
+     "title": "Shreyas Iyer Loses Toss Despite Pulling Off A Dummy Before Coin Flip In IND Vs SL 2nd T20I | VIDEO",
+     "url": "https://www.freepressjournal.in/sports/shreyas-iyer-loses-toss-despite-pulling-off-a-dummy-before-coin-flip-in-ind-vs-sl-2nd-t20i-video",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "2A",
+    "direction": "across",
+    "row": 2,
+    "col": 4,
+    "crossing": 0.2,
+    "answer": "VIJAY",
+    "clue": "Team that piled up 161 for 4 at Matunga Gymkhana",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 2,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "Ajitkumar Ghosh Memorial Women's T20 Cricket: Vijay CC Upset Favourites John Bright CC By 29 Runs To Clinch Title",
+     "url": "https://www.freepressjournal.in/sports/ajitkumar-ghosh-memorial-womens-t20-cricket-vijay-cc-upset-favourites-john-bright-cc-by-29-runs-to-clinch-title",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 3,
+    "crossing": 0.33,
+    "answer": "ODISSI",
+    "clue": "Dance form whose Mayfair Hotel welcome for Indian cricketers drew flak",
+    "style": "plain",
+    "topic": "sports",
+    "article": 0,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Netizens Object To Odissi Performance To Welcome Indian Cricket Team in Odisha, Allege Cultural Insensitivity",
+     "url": "https://www.freepressjournal.in/sports/netizens-object-to-odissi-performance-to-welcome-indian-cricket-team-in-odisha-allege-cultural-insensitivity",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "4A",
+    "direction": "across",
+    "row": 4,
+    "col": 1,
+    "crossing": 0.5,
+    "answer": "PEDNEKAR",
+    "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+    "style": "tricky",
+    "topic": "entertainment",
+    "article": 9,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Adhure Hum Adhure Tum Review: Imran Khan's Comeback Film Will Leave You With 'Adhura' Feeling; Bhumi Pednekar, Gurfateh Pirzada Steal The Show",
+     "url": "https://www.freepressjournal.in/entertainment/adhure-hum-adhure-tum-review-imran-khans-comeback-film-will-leave-you-with-adhura-feeling-bhumi-pednekar-gurfateh-pirzada-steal-the-show",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 4,
+    "col": 1,
+    "crossing": 0.17,
+    "answer": "PRASAD",
+    "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+    "style": "tricky",
+    "topic": "sports",
+    "article": 5,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "IPL Vs PSL: Venkatesh Prasad Mocks Pakistan League For Giving ‘Hair Dryer’ And ‘Trimmer’ As POTM Awards",
+     "url": "https://www.freepressjournal.in/sports/ipl-vs-psl-venkatesh-prasad-mocks-pakistan-league-for-giving-hair-dryer-and-trimmer-as-potm-awards",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 6,
+    "crossing": 0.5,
+    "answer": "KISHAN",
+    "clue": "Batter Ishan whose 82 powered India to a 30-run win over Sri Lanka",
+    "style": "plain",
+    "topic": "sports",
+    "article": 4,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "IND Vs SL 2nd T20I: Ishan Kishan's 82 Powers India To 30-Run Win Over Sri Lanka; Seal Series 2-0",
+     "url": "https://www.freepressjournal.in/sports/ind-vs-sl-2nd-t20i-ishan-kishans-82-powers-india-to-30-run-win-over-sri-lanka-seal-series-2-0",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 6,
+    "col": 3,
+    "crossing": 0.29,
+    "answer": "SESSION",
+    "clue": "Winter sitting of Parliament whose strategy PM Modi will discuss with NDA MPs",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 16,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "NDA Parliamentary Party To Meet Today In Delhi As PM Modi Prepares To Address MPs On Winter Session Strategy",
+     "url": "https://www.freepressjournal.in/india/nda-parliamentary-party-to-meet-today-in-delhi-as-pm-modi-prepares-to-address-mps-on-winter-session-strategy",
+     "published_date": "2026-12-24"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 9,
+    "col": 5,
+    "crossing": 0.2,
+    "answer": "ANAND",
+    "clue": "Surname which follows Siddharth on a much-awaited film",
+    "style": "tricky",
+    "topic": "entertainment",
+    "article": 11,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "King X Review: 'Paisa Vasool', 'Tedious Watch'; Shah Rukh Khan, Deepika Padukone, Suhana Khan Starrer Gets Mixed Response From Netizens",
+     "url": "https://www.freepressjournal.in/entertainment/king-x-review-paisa-vasool-tedious-watch-shah-rukh-khan-deepika-padukone-suhana-khan-starrer-gets-mixed-response-from-netizens",
+     "published_date": "2026-12-24"
+    }
+   }
+  ],
+  "recipe": {
+   "sports/headline/plain": 1,
+   "sports/headline/tricky": 1,
+   "sports/body/tricky": 2,
+   "entertainment/headline/tricky": 1,
+   "entertainment/body/tricky": 1,
+   "current_affairs/headline/plain": 1,
+   "current_affairs/headline/tricky": 1
+  },
+  "drafts": [
+   {
+    "answer": "ODISSI",
+    "clue": "Dance form whose Mayfair Hotel welcome for Indian cricketers drew flak",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ODISHA",
+    "clue": "State where a dance welcome for Indian cricketers upset netizens",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ODISHA",
+    "clue": "Land where one of India's eight classical dances was born",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "India captain Shreyas who lost the toss to Sri Lanka despite a dummy",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "Skipper who spun a Rajkot coin with his left hand",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CUTTACK",
+    "clue": "City where a coin flip briefly stalled on Thursday",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BRIGHT",
+    "clue": "Second word in John's cricket club name that lost the title to Vijay CC by 29 runs",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "VIJAY",
+    "clue": "Cricket club that upset favourites John Bright by 29 runs",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "VIJAY",
+    "clue": "Team that piled up 161 for 4 at Matunga Gymkhana",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "LOKHANDE",
+    "clue": "Surname of opener Arya who led Vijay CC to the title with 47",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RONALDO",
+    "clue": "Surname of Cristiano who led Al-Nassr players in a Viking celebration",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RONALDO",
+    "clue": "Star whose career goal tally moved to 992 in Kuwait",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CLAP",
+    "clue": "Viking Thunder celebration that Ronaldo led after Al-Nassr's Super Cup triumph",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CLAP",
+    "clue": "Routine in which Al-Nassr players joined Ronaldo in unison",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ARABIAN",
+    "clue": "Word after Saudi for the club that Ronaldo guided to the Super Cup title",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KUWAIT",
+    "clue": "Country where Al-Nassr beat Al-Ahli 3-1 in the final",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IYER",
+    "clue": "India captain Shreyas who fell for a duck as Chameera struck twice",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Batter Ishan whose 82 powered India to a 30-run win over Sri Lanka",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Star who struck seven fours while rescuing India from 36/3",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RATNAYAKE",
+    "clue": "Sri Lanka's Tharindu whose unbeaten 50 couldn't stop India winning by 30 runs",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CUTTACK",
+    "clue": "Host city of the second T20I where India beat Sri Lanka by 30 runs",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CUTTACK",
+    "clue": "City where a 54-ball knock lit up Barabati Stadium",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PRASAD",
+    "clue": "Ex-India pacer Venkatesh who mocked PSL over hair dryer and trimmer prizes",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PRASAD",
+    "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Australia's Mitchell who picked PSL over IPL in $8.4 million deal",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MARSH",
+    "clue": "Star whose three-year contract is with Hyderabad Kingsmen",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "INFANTINO",
+    "clue": "FIFA President Gianni whose apparent snub by Ronaldo set fans debating",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "INFANTINO",
+    "clue": "Chief who once shared a warm hug with Ronaldo",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RONALDO",
+    "clue": "Footballer Cristiano whose trophy moment sparked talk of an Infantino snub",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RONALDO",
+    "clue": "Star whose side Al-Nassr beat Al-Ahli 3-1 in a final",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Surname of Indian wicketkeeper Ishan who asked Iska Naam Kya Hai? before signing a T-shirt",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KISHAN",
+    "clue": "Surname of a left-hander whose Iska Naam Kya Hai? moment charmed cricket fans",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AUTOGRAPH",
+    "clue": "Signature that Ishan Kishan gave after asking a child's name",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AUTOGRAPH",
+    "clue": "Souvenir that a delighted youngster received from Kishan",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MEHTA",
+    "clue": "Filmmaker Hansal who defended Naseeruddin Shah amid the Dhurandhar controversy",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MEHTA",
+    "clue": "Surname of a director who captioned his Dhurandhar row post 'Chill dude'",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHAH",
+    "clue": "Actor Naseeruddin who was defended by Hansal Mehta over Dhurandhar remarks",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SHAH",
+    "clue": "Surname of a star whose chat with Yuvaa set off a film row",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "IMRAN",
+    "clue": "Actor Khan whose Netflix comeback leaves viewers with an 'Adhura' feeling",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IMRAN",
+    "clue": "Star whose last lead before an 11-year wait was Katti Batti",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PEDNEKAR",
+    "clue": "Surname of actress Bhumi who steals the show alongside Gurfateh Pirzada",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PEDNEKAR",
+    "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RHEA",
+    "clue": "Anchor whose romance with young cricketer Armaan blossoms",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ARMAAN",
+    "clue": "Gurfateh Pirzada's young cricketer who finds romance with sports anchor Rhea",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ARMAAN",
+    "clue": "Cricketer whose scenes with Rhea are shot very well",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "EMILY",
+    "clue": "Paris heroine whose Season 6 finale raises the big Gabriel question",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GABRIEL",
+    "clue": "Emily's love interest who may be her final choice in Season 6",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GABRIEL",
+    "clue": "Man whose hands catch Bianca's wedding bouquet",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BIANCA",
+    "clue": "Luc's bride who tells Emily that twins are on the way",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BIANCA",
+    "clue": "Newlywed whose thrown bouquet lands with Gabriel",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "NETFLIX",
+    "clue": "Streaming service where Emily In Paris Season 6 is available",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "NETFLIX",
+    "clue": "Company whose France handle shared an Instagram post on Emily",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KING",
+    "clue": "Shah Rukh Khan's new film that got a mixed response from netizens on X",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KING",
+    "clue": "Release that one X user scored just 2 out of 5",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PADUKONE",
+    "clue": "Surname of actor Deepika whose film with Shah Rukh Khan drew mixed reviews",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANAND",
+    "clue": "Surname of director Siddharth whose Shah Rukh Khan film got mixed reviews",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANAND",
+    "clue": "Surname which follows Siddharth on a much-awaited film",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MEDHA",
+    "clue": "Actress Shankr who forgave Tanmay Bhat after his bowing apology",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MEDHA",
+    "clue": "Ms Shankr who playfully blessed a folded-handed Tanmay in a photo",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHANKR",
+    "clue": "Surname of actress Medha who forgave Tanmay Bhat after his bowing apology",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SHANKR",
+    "clue": "Surname of star Medha whose playful blessing was sought by a bowing Tanmay",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KARAN",
+    "clue": "Mr Johar whose rapid-fire round left Tanmay Bhat apologising",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SAMAY",
+    "clue": "Comedian Raina who called Medha Shankr a very good friend",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AVENGERS",
+    "clue": "Marvel team whose Doomsday crossed Rs 400 crore net in India",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DOOMSDAY",
+    "clue": "Robert Downey Jr's Avengers film which crossed Rs 400 crore net in India",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DOOMSDAY",
+    "clue": "Film which drew 2.5 stars from The Free Press Journal",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SACNILK",
+    "clue": "Box office tracker which put Doomsday's day seven at Rs 19.25 crore",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SESSION",
+    "clue": "Winter sitting of Parliament whose strategy PM Modi will discuss with NDA MPs",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MODI",
+    "clue": "Surname of Prime Minister Narendra who is set to address NDA MPs on Thursday",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MODI",
+    "clue": "Surname of a leader who hailed the country's achievements on December 21",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SABHA",
+    "clue": "Second word of the Lok and Rajya Houses whose NDA members are all asked to Mangal Milan",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ALLIANCE",
+    "clue": "National Democratic grouping whose MPs meet in Delhi to plan Winter Session",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ALLIANCE",
+    "clue": "Partnership whose members were called to a 9:30 a.m. gathering",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "NIFTY",
+    "clue": "Stock index that breached 25,500 as Sensex dropped over 400 points",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHRISTMAS",
+    "clue": "December holiday whose chill gripped Dalal Street as Sensex sank",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MENON",
+    "clue": "Surname of Anil, astronaut who is set for a sixth spacewalk on Christmas Eve",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MENON",
+    "clue": "Flyer who will exit through Quest airlock alongside Kutryk",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SPACEWALK",
+    "clue": "Outing in orbit that Anil Menon will undertake to repair ISS cooling",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SPACEWALK",
+    "clue": "Event that is scheduled to begin at 6 pm IST",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "KUTRYK",
+    "clue": "Surname of Joshua, astronaut who will join Menon to replace a faulty pump",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KUTRYK",
+    "clue": "Canadian who will leave the station through its Quest airlock",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CANADIAN",
+    "clue": "Nationality of Joshua Kutryk, astronaut who will join Menon to replace a faulty pump",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "STARLINK",
+    "clue": "SpaceX satellite service whose Ukraine speeds were capped at 80 mph",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "STARLINK",
+    "clue": "Network that got an 80 mph leash in Ukraine",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "UKRAINE",
+    "clue": "Country where SpaceX capped Starlink speeds at 80 mph",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "UKRAINE",
+    "clue": "Nation whose top road speed limit is 80 mph",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "UKRAINIAN",
+    "clue": "Kind of officials who say the wider Starlink restrictions remain in place",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "UKRAINIAN",
+    "clue": "Nationality whose Washington embassy has Denys Sienik as chargé d'affaires",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "FORCE",
+    "clue": "Second word of US Air ___, service which manages about 3,500 Starlink lines for Ukraine",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "POLLARD",
+    "clue": "Surname of Catherine, the diplomat who became the first woman to lead the UN",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "POLLARD",
+    "clue": "Surname of a veteran who studied accounting at a university in Kingston",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "COUNCIL",
+    "clue": "UN Security body that unanimously recommended Catherine Pollard as interim chief",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GUYANA",
+    "clue": "Nation where a history-making diplomat was born in 1960",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   }
+  ],
+  "predicted": {
+   "sports_fan": {
+    "expected_solved": 6.5,
+    "chance_on_target": 0.48
+   },
+   "entertainment_fan": {
+    "expected_solved": 6.3,
+    "chance_on_target": 0.61
+   },
+   "current_affairs_fan": {
+    "expected_solved": 5.4,
+    "chance_on_target": 0.85
+   }
+  },
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "2A",
+      "guess": "VIJAY"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {
+       "VIJAY": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "7A",
+      "guess": "ANAND"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "ANAND": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 2
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 2
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 2
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "extra_plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "2A",
+      "guess": "VIJAY"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {
+       "VIJAY": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 2
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "7A",
+      "guess": "ANAND"
+     },
+     {
+      "word": "6A",
+      "guess": ""
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "ANAND": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 1
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 1
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "2A",
+      "guess": "VIJAY"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {
+       "VIJAY": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "7A",
+      "guess": "ANAND"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 7,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "ANAND": 2
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "1D",
+      "guess": "IYER"
+     },
+     {
+      "word": "3D",
+      "guess": "ODISSI"
+     },
+     {
+      "word": "6A",
+      "guess": "SESSION"
+     },
+     {
+      "word": "5D",
+      "guess": "KISHAN"
+     },
+     {
+      "word": "4D",
+      "guess": "PRASAD"
+     },
+     {
+      "word": "4A",
+      "guess": "PEDNEKAR"
+     },
+     {
+      "word": "2A",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "1D",
+      "tries": {
+       "IYER": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "ODISSI": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "SESSION": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "KISHAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "PRASAD": 2
+      }
+     },
+     {
+      "word": "4A",
+      "tries": {
+       "PEDNEKAR": 2
+      }
+     },
+     {
+      "word": "2A",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "headlines": [
+   "Netizens Object To Odissi Performance To Welcome Indian Cricket Team in Odisha, Allege Cultural Insensitivity",
+   "Shreyas Iyer Loses Toss Despite Pulling Off A Dummy Before Coin Flip In IND Vs SL 2nd T20I | VIDEO",
+   "Ajitkumar Ghosh Memorial Women's T20 Cricket: Vijay CC Upset Favourites John Bright CC By 29 Runs To Clinch Title",
+   "WATCH: Cristiano Ronaldo Leads Al-Nassr Players In Thunderous Viking Clap Celebration After Saudi Super Cup Triumph",
+   "IND Vs SL 2nd T20I: Ishan Kishan's 82 Powers India To 30-Run Win Over Sri Lanka; Seal Series 2-0",
+   "IPL Vs PSL: Venkatesh Prasad Mocks Pakistan League For Giving ‘Hair Dryer’ And ‘Trimmer’ As POTM Awards",
+   "Did Cristiano Ronaldo Snub Gianni Infantino After Lifting Trophy? Viral Video Sparks Buzz Among Fans",
+   "'Iska Naam Kya Hai?': Ishan Kishan Wins Hearts With Heartwarming Gesture As He Asks Young Fan's Name Before Signing His T-Shirt | WATCH",
+   "Hansal Mehta Defends Naseeruddin Shah Amid Dhurandhar Controversy: 'The Right To An Opinion Outranks Your Outrage'",
+   "Adhure Hum Adhure Tum Review: Imran Khan's Comeback Film Will Leave You With 'Adhura' Feeling; Bhumi Pednekar, Gurfateh Pirzada Steal The Show",
+   "Emily In Paris Season 6 Ending Explained: Does Emily Finally Choose Gabriel? Who Gets Married & Is Mindy Back With Alfie? Here's What Happens In The Finale",
+   "King X Review: 'Paisa Vasool', 'Tedious Watch'; Shah Rukh Khan, Deepika Padukone, Suhana Khan Starrer Gets Mixed Response From Netizens",
+   "Mumbai: 3-4 Congress Workers Arrested For Spray-Painting 'Gaddar', 'BJP Dalal' Slogans Outside Anupam Kher's Office",
+   "'Your Favourite Actress Forgives You': Medha Shankr Reacts As Tanmay Bhat Bows Down To Apologise To 12th Fail Actress After Saying She 'Shouldn't Act' On KWK 9",
+   "Divya Agarwal Confirms Divorce From Apurva Padgaonkar Two Years After Marriage: 'Relationship Has Run Its Course'",
+   "Avengers Doomsday Box Office Collection Day 7: Robert Downey Jr Starrer Crosses ₹400 Crore Mark In India",
+   "NDA Parliamentary Party To Meet Today In Delhi As PM Modi Prepares To Address MPs On Winter Session Strategy",
+   "Christmas Chill Grips Dalal Street, Sensex Drops Over 400 Points & Nifty Breaches 25,500 Mark",
+   "Indian-American Astronaut Anil Menon To Undertake 6th Spacewalk On Christmas Eve To Repair ISS Cooling System",
+   "China Chemical Plant Explosion In Shanxi Leaves 2 Dead, 5 Missing & 1 Injured As Massive Fireball Lights Up Sky | Video",
+   "'Punjab Lost One Generation To Terrorism, Now Losing Another To Drugs': Raghav Chadha Flags Growing Drug Menace | Video",
+   "'Khulti Ka Naam Saree...': Mumbai-Based Market Analyst Sushil Kedia SLAMMED Over Sexist Remarks To Female Anchor On LIVE TV",
+   "SpaceX Says It Restricted Starlink Speeds In Ukraine To Curb Unauthorised Drone Use",
+   "Who Is Catherine Pollard? Meet The First Woman To Lead The UN As Interim Secretary-General In Its 81-Year History"
+  ]
+ },
+ "change": {
+  "before": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/headline/tricky": 1,
+    "sports/body/tricky": 2,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/tricky": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/headline/tricky": 1
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.7,
+     "entertainment/headline": 0.95,
+     "entertainment/body": 0.12,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.44
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.95,
+     "sports/body": 0.22,
+     "entertainment/headline": 0.98,
+     "entertainment/body": 0.8,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.55
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.96,
+     "sports/body": 0.17,
+     "entertainment/headline": 0.95,
+     "entertainment/body": 0.08,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.24
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "RAHUL",
+      "clue": "Mr Kanal whose meeting with trophy-holding Yung set netizens talking",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "GAMBHIR",
+      "clue": "Boss Gautam who walked out to Iyer during a drinks break",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "MARSH",
+      "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": []
+   }
+  },
+  "after": {
+   "recipe": {
+    "sports/headline/plain": 1,
+    "sports/headline/tricky": 1,
+    "entertainment/headline/tricky": 1,
+    "entertainment/body/plain": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/headline/tricky": 1,
+    "current_affairs/body/plain": 2
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.99,
+     "sports/body": 0.81,
+     "entertainment/headline": 0.96,
+     "entertainment/body": 0.11,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.41
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.97,
+     "sports/body": 0.28,
+     "entertainment/headline": 0.98,
+     "entertainment/body": 0.84,
+     "current_affairs/headline": 0.92,
+     "current_affairs/body": 0.4
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.22,
+     "entertainment/headline": 0.96,
+     "entertainment/body": 0.07,
+     "current_affairs/headline": 0.97,
+     "current_affairs/body": 0.2
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "MARSH",
+      "clue": "Mitchell who left IPL 2027 after Lucknow had retained him",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PEDNEKAR",
+      "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PRASAD",
+      "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": []
+   }
+  }
+ }
+}

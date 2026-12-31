@@ -1,0 +1,152 @@
+{
+ "untrained": {
+  "plays": [
+   {
+    "puzzle": 1,
+    "play": 1,
+    "sports_fan": 6,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 4
+   },
+   {
+    "puzzle": 1,
+    "play": 2,
+    "sports_fan": 6,
+    "entertainment_fan": 4,
+    "current_affairs_fan": 4
+   },
+   {
+    "puzzle": 1,
+    "play": 3,
+    "sports_fan": 6,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 4
+   },
+   {
+    "puzzle": 2,
+    "play": 1,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   {
+    "puzzle": 2,
+    "play": 2,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   {
+    "puzzle": 2,
+    "play": 3,
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 5
+   },
+   {
+    "puzzle": 3,
+    "play": 1,
+    "sports_fan": 3,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 3
+   },
+   {
+    "puzzle": 3,
+    "play": 2,
+    "sports_fan": 4,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 3
+   },
+   {
+    "puzzle": 3,
+    "play": 3,
+    "sports_fan": 5,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 3
+   }
+  ],
+  "first_play_on_target": "5 of 9",
+  "all_plays_on_target": "16 of 27",
+  "mean_distance_from_target": 0.56,
+  "mean_solved": {
+   "sports_fan": 5.6,
+   "entertainment_fan": 5.4,
+   "current_affairs_fan": 4
+  }
+ },
+ "final": {
+  "plays": [
+   {
+    "puzzle": 1,
+    "play": 1,
+    "sports_fan": 6,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 8
+   },
+   {
+    "puzzle": 1,
+    "play": 2,
+    "sports_fan": 6,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 8
+   },
+   {
+    "puzzle": 1,
+    "play": 3,
+    "sports_fan": 6,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 8
+   },
+   {
+    "puzzle": 2,
+    "play": 1,
+    "sports_fan": 7,
+    "entertainment_fan": 4,
+    "current_affairs_fan": 6
+   },
+   {
+    "puzzle": 2,
+    "play": 2,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 7
+   },
+   {
+    "puzzle": 2,
+    "play": 3,
+    "sports_fan": 7,
+    "entertainment_fan": 7,
+    "current_affairs_fan": 6
+   },
+   {
+    "puzzle": 3,
+    "play": 1,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 7
+   },
+   {
+    "puzzle": 3,
+    "play": 2,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 7
+   },
+   {
+    "puzzle": 3,
+    "play": 3,
+    "sports_fan": 7,
+    "entertainment_fan": 6,
+    "current_affairs_fan": 7
+   }
+  ],
+  "first_play_on_target": "4 of 9",
+  "all_plays_on_target": "12 of 27",
+  "mean_distance_from_target": 0.67,
+  "mean_solved": {
+   "sports_fan": 6.7,
+   "entertainment_fan": 5.7,
+   "current_affairs_fan": 7.1
+  }
+ }
+}

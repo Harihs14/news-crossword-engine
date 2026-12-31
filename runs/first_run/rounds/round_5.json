@@ -1,0 +1,1814 @@
+{
+ "round": 5,
+ "puzzle": {
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+   "RESERVE##",
+   "#####Y###",
+   "#GAMES###",
+   "#E#O#Y#L#",
+   "#N#DHAWAN",
+   "#E#I###K#",
+   "#L#####E#",
+   "CIVIC##R#",
+   "#A#####S#"
+  ],
+  "words": [
+   {
+    "id": "1A",
+    "direction": "across",
+    "row": 1,
+    "col": 1,
+    "crossing": 0.14,
+    "answer": "RESERVE",
+    "clue": "Position that grew by $129 million at the IMF",
+    "style": "tricky",
+    "topic": "current_affairs",
+    "article": 20,
+    "depth": "body",
+    "fun": 4.0,
+    "source": {
+     "title": "India's Forex Reserves Fall By $1.17 Billion To $700.87 Billion As Gold Reserves Decline Sharply",
+     "url": "https://www.freepressjournal.in/business/indias-forex-reserves-fall-by-117-billion-to-70087-billion-as-gold-reserves-decline-sharply",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "2D",
+    "direction": "down",
+    "row": 1,
+    "col": 6,
+    "crossing": 0.6,
+    "answer": "VYSYA",
+    "clue": "Second word of Karur bank's name that restored DLite services after a suspected cyber incident",
+    "style": "plain",
+    "topic": "current_affairs",
+    "article": 22,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Karur Vysya Bank Restores Mobile Banking Services After Suspected Cybersecurity Incident, Says No Material Impact Reported",
+     "url": "https://www.freepressjournal.in/business/karur-vysya-bank-restores-mobile-banking-services-after-suspected-cybersecurity-incident-says-no-material-impact-reported",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3A",
+    "direction": "across",
+    "row": 3,
+    "col": 2,
+    "crossing": 0.6,
+    "answer": "GAMES",
+    "clue": "Multi-sport events whose 2030 Commonwealth preparations are a focus of Shah's visit",
+    "style": "plain",
+    "topic": "sports",
+    "article": 5,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "Amit Shah's Gujarat Visit To Focus On 2030 Commonwealth Games, Olympic Preparations And Development Projects",
+     "url": "https://www.freepressjournal.in/sports/amit-shahs-gujarat-visit-to-focus-on-2030-commonwealth-games-olympic-preparations-and-development-projects",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "3D",
+    "direction": "down",
+    "row": 3,
+    "col": 2,
+    "crossing": 0.29,
+    "answer": "GENELIA",
+    "clue": "Actress Deshmukh who broke silence on X over feminism trolling",
+    "style": "plain",
+    "topic": "entertainment",
+    "article": 13,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "'Equality, Dignity And Fairness For All': Genelia Deshmukh Breaks Silence On Feminism Controversy Amid Trolling",
+     "url": "https://www.freepressjournal.in/entertainment/equality-dignity-and-fairness-for-all-genelia-deshmukh-breaks-silence-on-feminism-controversy-amid-trolling",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "4D",
+    "direction": "down",
+    "row": 3,
+    "col": 4,
+    "crossing": 0.5,
+    "answer": "MODI",
+    "clue": "Leader who got a festival invitation, as did Amit Shah",
+    "style": "tricky",
+    "topic": "current_affairs",
+    "article": 19,
+    "depth": "body",
+    "fun": 3.5,
+    "source": {
+     "title": "Karnataka CM D K Shivakumar, Kerala CM V D Satheesan To Attend Vijay's Grand 3-Day Vetri Pongal Festival In Madurai",
+     "url": "https://www.freepressjournal.in/india/karnataka-cm-d-k-shivakumar-kerala-cm-v-d-satheesan-to-attend-vijays-grand-3-day-vetri-pongal-festival-in-madurai",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "5D",
+    "direction": "down",
+    "row": 4,
+    "col": 8,
+    "crossing": 0.17,
+    "answer": "LAKERS",
+    "clue": "NBA team whose fans greeted LeBron James with cheers and boos",
+    "style": "plain",
+    "topic": "sports",
+    "article": 3,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "LeBron James Receives Mixed Reception From Lakers Fans With Cheers And Boos During Emotional Return To LA | WATCH",
+     "url": "https://www.freepressjournal.in/sports/lebron-james-receives-mixed-reception-from-lakers-fans-with-cheers-and-boos-during-emotional-return-to-la-watch",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "6A",
+    "direction": "across",
+    "row": 5,
+    "col": 4,
+    "crossing": 0.5,
+    "answer": "DHAWAN",
+    "clue": "Surname of the ex-India cricketer who penned an emotional birthday note for son Zorawar",
+    "style": "plain",
+    "topic": "sports",
+    "article": 0,
+    "depth": "headline",
+    "fun": 4.0,
+    "source": {
+     "title": "‘Wonder How You Look’: Shikhar Dhawan Pens Emotional Birthday Note For Estranged Son Zorawar On His 13th Birthday",
+     "url": "https://www.freepressjournal.in/sports/wonder-how-you-look-shikhar-dhawan-pens-emotional-birthday-note-for-estranged-son-zorawar-on-his-13th-birthday",
+     "published_date": "2026-12-26"
+    }
+   },
+   {
+    "id": "7A",
+    "direction": "across",
+    "row": 8,
+    "col": 1,
+    "crossing": 0.2,
+    "answer": "CIVIC",
+    "clue": "Poll type in which turnout jumped from 60.8 to 75.30 per cent",
+    "style": "tricky",
+    "topic": "current_affairs",
+    "article": 21,
+    "depth": "body",
+    "fun": 3.5,
+    "source": {
+     "title": "Chandigarh Civic Poll Results 2026: BJP Wins 14 Wards, Congress Gets 12 As AAP Suffers Major Setback With Just One Seat",
+     "url": "https://www.freepressjournal.in/india/chandigarh-civic-poll-results-2026-bjp-wins-14-wards-congress-gets-12-as-aap-suffers-major-setback-with-just-one-seat",
+     "published_date": "2026-12-26"
+    }
+   }
+  ],
+  "recipe": {
+   "sports/headline/plain": 3,
+   "sports/headline/tricky": 1,
+   "entertainment/headline/plain": 1,
+   "current_affairs/headline/plain": 1,
+   "current_affairs/body/tricky": 2
+  },
+  "drafts": [
+   {
+    "answer": "DHAWAN",
+    "clue": "Surname of the ex-India cricketer who penned an emotional birthday note for son Zorawar",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DHAWAN",
+    "clue": "Surname of a star who posted throwback pictures as Zorawar turned 13",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PAPA",
+    "clue": "Person who is just one shout away from Zorawar",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SHARMA",
+    "clue": "Surname of Chandigarh golfer Shubhankar who lost the TATA Open lead to a 63",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KAUL",
+    "clue": "Surname of Delhi golfer Kshitij Naveed who fired a 63 to lead by two shots",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BELDIH",
+    "clue": "Jamshedpur golf course where TATA Open leaders play their last nine holes",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "BELDIH",
+    "clue": "Venue where a 45-footer dropped for birdie at the 10th",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GOLMURI",
+    "clue": "Jamshedpur golf course where TATA Open leaders play their first nine holes",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GOLMURI",
+    "clue": "Venue where a 12-under starter made up most ground",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AUSTRALIA",
+    "clue": "Cricket team that reached 50 for 2 against New Zealand",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AUSTRALIA",
+    "clue": "Side whose captain Pat Cummins returned for Boxing Day",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "HEAD",
+    "clue": "Surname of opener Travis who was unbeaten on 35 against New Zealand",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "HENRY",
+    "clue": "Surname of New Zealand pacer Matt who returned and took a wicket against Australia",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "HENRY",
+    "clue": "Surname of a bowler who returned as New Zealand made two changes",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "JAMIESON",
+    "clue": "Surname of New Zealand pacer Kyle who returned and took a wicket against Australia",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JAMES",
+    "clue": "Surname of LeBron, the star who got cheers and boos from Lakers fans",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "JAMES",
+    "clue": "Surname of a star who swapped Los Angeles for the Philadelphia 76ers",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "LAKERS",
+    "clue": "NBA team whose fans greeted LeBron James with cheers and boos",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "LAKERS",
+    "clue": "Franchise that saluted LeBron's purple and gold years on video",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "ANGELES",
+    "clue": "Second word of the city where LeBron James got cheers and boos on return",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANGELES",
+    "clue": "Half of a city name where LeBron spent an eight-year stint",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GAMES",
+    "clue": "Second word of the 2026 Asian ___ where India approved a 15-member contingent",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GAMES",
+    "clue": "Showpiece where eFootball is one of India's four titles",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SPORTS",
+    "clue": "Word that follows EA in one of India's eight titles",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GAMES",
+    "clue": "Multi-sport events whose 2030 Commonwealth preparations are a focus of Shah's visit",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GAMES",
+    "clue": "Contests whose World Police and Fire edition gets Shah's review",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GUJARAT",
+    "clue": "State whose BJP unit posted about Shah's airport welcome",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AHMEDABAD",
+    "clue": "Gujarat city where Amit Shah will chair a 1.30 p.m. review meeting",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AHMEDABAD",
+    "clue": "City whose Airport Road Circuit House hosts Shah's meeting",
+    "topic": "sports",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SALVI",
+    "clue": "India women's bowling coach Aavishkar who says the South Africa ODI series is behind them",
+    "topic": "sports",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "TROPHY",
+    "clue": "ICC Women's Champions event whose India squad is yet to be picked, says Salvi",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RENUKA",
+    "clue": "First name of pacer Singh Thakur who returns to India's attack for South Africa tour",
+    "topic": "sports",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SENA",
+    "clue": "Rashtriya Sanatan outfit that wants Shah Rukh Khan's film King banned",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SENA",
+    "clue": "Rashtriya Sanatan group whose activists tore down posters at Kesar Tower",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GWALIOR",
+    "clue": "Madhya Pradesh city where protesters tore down posters of Shah Rukh's King",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GWALIOR",
+    "clue": "City whose Racecourse Road multiplex saw a Friday protest",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "BHATT",
+    "clue": "Surname of actress Alia who danced adorably with Raha at a Christmas celebration",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHRISTMAS",
+    "clue": "Festival that Alia and Ranbir celebrated at home with Raha",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CHRISTMAS",
+    "clue": "Occasion that had Shah Rukh Khan and Suhana decorating a tree",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SUHANA",
+    "clue": "Shah Rukh Khan's daughter who decorated a Christmas tree at home with Shah Rukh",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SUHANA",
+    "clue": "Someone who Shah Rukh Khan hinted is his special gift",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RAZDAN",
+    "clue": "Surname of Alia's mother Soni who joined the family's Christmas celebration with Neetu Kapoor",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RAZDAN",
+    "clue": "Surname of a mother who marked the festivities alongside Ranbir's mum Neetu",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "SUNDAR",
+    "clue": "Surname of actress-politician Khushbu who slammed Naseeruddin Shah over his 'Dhurandhar' remarks",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SUNDAR",
+    "clue": "Star who told Naseeruddin Shah that apologising takes grace",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CRITICISM",
+    "clue": "Constructive feedback that Khushbu Sundar found missing in Shah's remarks",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "KING",
+    "clue": "Shah Rukh Khan film which is losing its controversial Durga Puja fight scene",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "ANAND",
+    "clue": "Surname of the director who is removing a Durga Puja fight from King",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RUNTIME",
+    "clue": "Length of a film which will get shorter for King after a cut",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RUNTIME",
+    "clue": "Figure which stands at 3 hours 17 minutes for King",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "IDOL",
+    "clue": "Singing show, after 'Indian' in which Vishal Dadlani won't judge season 17",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IDOL",
+    "clue": "TV title word where Himesh Reshammiya joins Shreya Ghoshal in judging",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DADLANI",
+    "clue": "Surname of musician Vishal who confirmed he won't judge Indian Idol 17",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "DADLANI",
+    "clue": "Surname of a star who wanted more time for concerts after Season 15",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "GENELIA",
+    "clue": "Actress Deshmukh who broke silence on X over feminism trolling",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "GENELIA",
+    "clue": "Star who said at a Zoom roundtable she's no feminist",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "DESHMUKH",
+    "clue": "Surname of actress Genelia who answered feminism trolling with a note on X",
+    "topic": "entertainment",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "SALMAN",
+    "clue": "Star Khan who admitted Maatrubhumi fell short on Bigg Boss 20",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "VAMSHI",
+    "clue": "Filmmaker Paidipally who asked fans to wait just 24 hours more",
+    "topic": "entertainment",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "REFUND",
+    "clue": "GST payback whose rules are set for an April 2027 overhaul",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IRAN",
+    "clue": "Country that threatened US AI centres if Trump resumes strikes",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "IRAN",
+    "clue": "Nation whose Revolutionary Guard vowed to leave American facilities in ashes",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CHRISTMAS",
+    "clue": "Festival whose eve brought a fresh Trump warning to Tehran",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "TEHRAN",
+    "clue": "Iran's capital where an IRGC spokesman warned of risks to American investments",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "TEHRAN",
+    "clue": "City where Brigadier General Hossein Mohebbi addressed the press",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MOHEBBI",
+    "clue": "Surname of IRGC spokesman Hossein who vowed to turn American AI centres into ashes",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MOHEBBI",
+    "clue": "Surname of a Brigadier General who warned 25 million barrels of daily oil could stop",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MADURAI",
+    "clue": "Tamil Nadu city where Shivakumar and Satheesan will attend Vijay's grand festival",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MADURAI",
+    "clue": "City where 2,000 folk artists will perform over three days",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "PONGAL",
+    "clue": "Harvest festival which Shivakumar and Satheesan will join Vijay to celebrate",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PONGAL",
+    "clue": "Celebration that is bringing 2,000 folk artists to Madurai",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "MODI",
+    "clue": "Prime Minister Narendra who is set to attend an AIIMS event on January 15",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "MODI",
+    "clue": "Leader who got a festival invitation, as did Amit Shah",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "RESERVE",
+    "clue": "India's forex stockpile that fell to $700.87 billion as gold declined",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "RESERVE",
+    "clue": "Position that grew by $129 million at the IMF",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "CIVIC",
+    "clue": "Type of Chandigarh poll in which BJP won 14 wards and Congress got 12",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "CIVIC",
+    "clue": "Poll type in which turnout jumped from 60.8 to 75.30 per cent",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "AADMI",
+    "clue": "Word after 'Aam' in the party that won just one seat in Chandigarh",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "AADMI",
+    "clue": "Party word that goes with 14 seats won in Chandigarh in 2021",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": false
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "State whose ruling AAP won just one Chandigarh ward",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "PUNJAB",
+    "clue": "State whose mood Chandigarh reflects, according to RP Singh",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": true
+   },
+   {
+    "answer": "VYSYA",
+    "clue": "Second word of Karur bank's name that restored DLite services after a suspected cyber incident",
+    "topic": "current_affairs",
+    "depth": "headline",
+    "style": "plain",
+    "fair": true
+   },
+   {
+    "answer": "VYSYA",
+    "clue": "Name in banking that blocked suspicious IP addresses on Karur lender's platform",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "tricky",
+    "fair": false
+   },
+   {
+    "answer": "CUSTOMERS",
+    "clue": "KVB account holders who can resume transactions on the restored DLite app",
+    "topic": "current_affairs",
+    "depth": "body",
+    "style": "plain",
+    "fair": true
+   }
+  ],
+  "predicted": {
+   "sports_fan": {
+    "expected_solved": 5.1,
+    "chance_on_target": 0.9
+   },
+   "entertainment_fan": {
+    "expected_solved": 5.1,
+    "chance_on_target": 0.84
+   },
+   "current_affairs_fan": {
+    "expected_solved": 5.5,
+    "chance_on_target": 0.81
+   }
+  },
+  "plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": true,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "CIVIC": 1
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "4D",
+      "guess": "MODI"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "MODI": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {
+       "RESERVE": 1
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "CIVIC": 1
+      }
+     }
+    ]
+   }
+  ],
+  "extra_plays": [
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": true,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     },
+     {
+      "word": "7A",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "CIVIC": 1
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "sports_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "7A",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     }
+    ],
+    "gave_up": true,
+    "words_solved": 5,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "MIXED": 1
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "entertainment_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "7A",
+      "guess": "CIVIC"
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 2
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "CIVIC": 2
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {
+       "RECEIVE": 1
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {}
+     }
+    ]
+   },
+   {
+    "persona": "current_affairs_fan",
+    "attempts": [
+     {
+      "word": "2D",
+      "guess": "VYSYA"
+     },
+     {
+      "word": "3A",
+      "guess": "GAMES"
+     },
+     {
+      "word": "5D",
+      "guess": "LAKERS"
+     },
+     {
+      "word": "6A",
+      "guess": "DHAWAN"
+     },
+     {
+      "word": "3D",
+      "guess": "GENELIA"
+     },
+     {
+      "word": "7A",
+      "guess": "CIVIC"
+     },
+     {
+      "word": "4D",
+      "guess": ""
+     },
+     {
+      "word": "1A",
+      "guess": ""
+     }
+    ],
+    "gave_up": false,
+    "words_solved": 6,
+    "tries": [
+     {
+      "word": "2D",
+      "tries": {
+       "VYSYA": 3
+      }
+     },
+     {
+      "word": "3A",
+      "tries": {
+       "GAMES": 3
+      }
+     },
+     {
+      "word": "5D",
+      "tries": {
+       "LAKERS": 3
+      }
+     },
+     {
+      "word": "6A",
+      "tries": {
+       "DHAWAN": 3
+      }
+     },
+     {
+      "word": "3D",
+      "tries": {
+       "GENELIA": 2
+      }
+     },
+     {
+      "word": "7A",
+      "tries": {
+       "CIVIC": 2
+      }
+     },
+     {
+      "word": "4D",
+      "tries": {
+       "MODI": 1
+      }
+     },
+     {
+      "word": "1A",
+      "tries": {}
+     }
+    ]
+   }
+  ],
+  "headlines": [
+   "‘Wonder How You Look’: Shikhar Dhawan Pens Emotional Birthday Note For Estranged Son Zorawar On His 13th Birthday",
+   "TATA Open 2026: Kshitij Naveed Kaul Fires Eight-Under 63 To Overtake Shubhankar Sharma, Takes Two-Shot Lead After Third Round",
+   "Australia Reach 50/2 Against New Zealand As Rain Interrupts Boxing Day Test At MCG, With Travis Head Unbeaten On 35",
+   "LeBron James Receives Mixed Reception From Lakers Fans With Cheers And Boos During Emotional Return To LA | WATCH",
+   "Indian Esports Industry 2026: Indian Teams Expand Global Presence As Cricket Stars Enter Gaming And Esports Ecosystem",
+   "Amit Shah's Gujarat Visit To Focus On 2030 Commonwealth Games, Olympic Preparations And Development Projects",
+   "'ODI Series Is Behind Us': India Women’s Bowling Coach Aavishkar Salvi Reveals Team India’s Focus Ahead Of South Africa T20Is",
+   "Shane Warne Remembered At MCG As Thousands Join 'Wear It Like Warnie' Tribute During Boxing Day Test Led By Son Jackson | Watch",
+   "Right-Wing Outfit Protests Against Shah Rukh Khan's Film 'King', Seeks Ban For 'Hurting Religious Sentiments' | Videos",
+   "Alia Bhatt's Adorable Dance With Raha Steals The Show At Their Intimate Christmas Celebration With Ranbir Kapoor And Family Members | WATCH",
+   "Khushbu Sundar Slams Naseeruddin Shah Over 'Dhurandhar' Remarks, Says Apologising Takes Grace",
+   "'We Have Heard Our Fans And Their Thoughts': Shah Rukh Khan's King Director Siddharth Anand Announces Removal Of Controversial Durga Puja Fight Sequence",
+   "Vishal Dadlani Confirms Exit From Indian Idol 17, Asks Aspiring Singers To Stop Sending Audition Clips",
+   "'Equality, Dignity And Fairness For All': Genelia Deshmukh Breaks Silence On Feminism Controversy Amid Trolling",
+   "Salman Khan And Nayanthara Starrer SVC63 To Get BIG Update On Actor's 61st Birthday; Director Vamshi Paidipally Announces 'Tomorrow, Chains Break'",
+   "'Mumbai Ka Bhi Waat Lagela Hai...': Jackie Shroff's Speech At Bishnoi Community Event In Jodhpur Goes Viral Months After Tiger Shroff Firing Incident",
+   "GST Refund Rules Set For April 2027 Overhaul, EY Sees Relief For Businesses With Blocked Capital",
+   "'We Will Turn America's AI Centres Into Ashes': Iran Threatens US AI Infrastructure And Middle East Oil Supplies If Trump Resumes Strikes | Video",
+   "5.5 Magnitude Earthquake Strikes Makassar Strait Near Indonesia's Sulawesi Island",
+   "Karnataka CM D K Shivakumar, Kerala CM V D Satheesan To Attend Vijay's Grand 3-Day Vetri Pongal Festival In Madurai",
+   "India's Forex Reserves Fall By $1.17 Billion To $700.87 Billion As Gold Reserves Decline Sharply",
+   "Chandigarh Civic Poll Results 2026: BJP Wins 14 Wards, Congress Gets 12 As AAP Suffers Major Setback With Just One Seat",
+   "Karur Vysya Bank Restores Mobile Banking Services After Suspected Cybersecurity Incident, Says No Material Impact Reported",
+   "US Christmas Day Shooting: Indian-Origin Woman Charged With Murder After Brother Dies, Two Family Members Injured"
+  ]
+ },
+ "change": {
+  "before": {
+   "recipe": {
+    "sports/headline/plain": 3,
+    "sports/headline/tricky": 1,
+    "entertainment/headline/plain": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/body/tricky": 2
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.82,
+     "entertainment/headline": 0.79,
+     "entertainment/body": 0.15,
+     "current_affairs/headline": 0.84,
+     "current_affairs/body": 0.08
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.95,
+     "sports/body": 0.3,
+     "entertainment/headline": 0.89,
+     "entertainment/body": 0.81,
+     "current_affairs/headline": 0.79,
+     "current_affairs/body": 0.09
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.9,
+     "sports/body": 0.28,
+     "entertainment/headline": 0.79,
+     "entertainment/body": 0.19,
+     "current_affairs/headline": 0.88,
+     "current_affairs/body": 0.26
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PEDNEKAR",
+      "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PRASAD",
+      "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "MARSH",
+      "clue": "Player whose new deal pays USD 2.8 million per season",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": [
+     {
+      "answer": "CORRIDOR",
+      "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+      "solved_by": 0,
+      "guesses": []
+     }
+    ]
+   }
+  },
+  "after": {
+   "recipe": {
+    "sports/headline/plain": 3,
+    "sports/headline/tricky": 1,
+    "entertainment/headline/plain": 1,
+    "current_affairs/headline/plain": 1,
+    "current_affairs/body/tricky": 2
+   },
+   "beliefs": {
+    "sports_fan": {
+     "sports/headline": 0.98,
+     "sports/body": 0.82,
+     "entertainment/headline": 0.8,
+     "entertainment/body": 0.15,
+     "current_affairs/headline": 0.82,
+     "current_affairs/body": 0.06
+    },
+    "entertainment_fan": {
+     "sports/headline": 0.96,
+     "sports/body": 0.3,
+     "entertainment/headline": 0.9,
+     "entertainment/body": 0.8,
+     "current_affairs/headline": 0.81,
+     "current_affairs/body": 0.09
+    },
+    "current_affairs_fan": {
+     "sports/headline": 0.91,
+     "sports/body": 0.29,
+     "entertainment/headline": 0.8,
+     "entertainment/body": 0.19,
+     "current_affairs/headline": 0.89,
+     "current_affairs/body": 0.26
+    }
+   },
+   "lessons": {
+    "worked": [
+     {
+      "answer": "QAZI",
+      "clue": "Star Touqeer who saw immense love within Salman",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PEDNEKAR",
+      "clue": "Surname of a star who joins Imran Khan's comeback on Netflix",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "PRASAD",
+      "clue": "Bowler who urged PSL to reward its own performers meaningfully",
+      "solved_by": 3,
+      "guesses": []
+     },
+     {
+      "answer": "MARSH",
+      "clue": "Player whose new deal pays USD 2.8 million per season",
+      "solved_by": 3,
+      "guesses": []
+     }
+    ],
+    "failed": [
+     {
+      "answer": "CORRIDOR",
+      "clue": "China-Myanmar economic link that includes the Kyaukphyu port under Belt and Road",
+      "solved_by": 0,
+      "guesses": []
+     },
+     {
+      "answer": "RESERVE",
+      "clue": "Position that grew by $129 million at the IMF",
+      "solved_by": 0,
+      "guesses": []
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "final-3",
+ "news_date": "2026-12-30",
+ "grid": [
+  "##B######",
+  "SLAM#L#B#",
+  "O#N#KIWIS",
+  "L#K##Y#H#",
+  "A#SUHANA#",
+  "N####N#R#",
+  "#####A###",
+  "#BELAGAVI",
+  "#####E###"
+ ],
+ "words": [
+  {
+   "id": "1D",
+   "direction": "down",
+   "row": 1,
+   "col": 3,
+   "answer": "BANKS",
+   "clue": "Institutions that may woo customers with better deposit rates after December",
+   "topic": "current_affairs",
+   "source": {
+    "title": "How Will RBI's Repo Rate Hike Impact The Banking Sector And General Public? Know Here",
+    "url": "https://www.freepressjournal.in/business/how-will-rbis-repo-rate-hike-impact-the-banking-sector-and-general-public-know-here",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2A",
+   "direction": "across",
+   "row": 2,
+   "col": 1,
+   "answer": "SLAM",
+   "clue": "Word after Six Kings where a tweener attempt left Djokovic's young partner hurt",
+   "topic": "sports",
+   "source": {
+    "title": "Novak Djokovic Rushes To Help Injured Young Player, Calls Physios During Six Kings Slam Practice | WATCH",
+    "url": "https://www.freepressjournal.in/sports/novak-djokovic-rushes-to-help-injured-young-player-calls-physios-during-six-kings-slam-practice-watch",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "2D",
+   "direction": "down",
+   "row": 2,
+   "col": 1,
+   "answer": "SOLAN",
+   "clue": "Himachal cricket side whose batter Namhe Mittal struck 66 runs in one over",
+   "topic": "sports",
+   "source": {
+    "title": "66 Runs In One Over! 14-Year-Old Namhe Mittal Stuns Cricket World With Explosive Century",
+    "url": "https://www.freepressjournal.in/sports/66-runs-in-one-over-14-year-old-namhe-mittal-stuns-cricket-world-with-explosive-century",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "3D",
+   "direction": "down",
+   "row": 2,
+   "col": 6,
+   "answer": "LIYANAGE",
+   "clue": "Surname of Sri Lankan all-rounder Janith who got his lost wallet back in Pune",
+   "topic": "sports",
+   "source": {
+    "title": "Sri Lankan All-Rounder Janith Liyanage Gets Lost Wallet Back In Pune After Indian Man's Heartwarming Gesture",
+    "url": "https://www.freepressjournal.in/sports/sri-lankan-all-rounder-janith-liyanage-gets-lost-wallet-back-in-pune-after-indian-mans-heartwarming-gesture",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "4D",
+   "direction": "down",
+   "row": 2,
+   "col": 8,
+   "answer": "BIHAR",
+   "clue": "Samrat Choudhary's state whose cabinet cleared a ₹2,606 crore industrial expansion",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Chirag Paswan Welcomes Bihar Cabinet's Key Development Decisions On ₹2,606 Crore Industrial Expansion, Buddha Museum & Ganga Path",
+    "url": "https://www.freepressjournal.in/business/chirag-paswan-welcomes-bihar-cabinets-key-development-decisions-on-2606-crore-industrial-expansion-buddha-museum-ganga-path",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "5A",
+   "direction": "across",
+   "row": 3,
+   "col": 5,
+   "answer": "KIWIS",
+   "clue": "New Zealand's cricketers, by nickname who kept a 1-0 series lead with MCG draw",
+   "topic": "sports",
+   "source": {
+    "title": "Australia vs New Zealand 3rd Test Ends In Rain-Hit Draw At MCG As Kiwis Retain 1-0 Series Lead",
+    "url": "https://www.freepressjournal.in/sports/australia-vs-new-zealand-3rd-test-ends-in-rain-hit-draw-at-mcg-as-kiwis-retain-1-0-series-lead",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "6A",
+   "direction": "across",
+   "row": 5,
+   "col": 3,
+   "answer": "SUHANA",
+   "clue": "Shah Rukh Khan's daughter whose newcomer honour for King is questioned by Meerra",
+   "topic": "entertainment",
+   "source": {
+    "title": "'Her First Movie Was Archies': Priyanka Chopra's Cousin Meerra Chopraa Questions Shah Rukh Khan's Daughter Suhana Khan's Best Debutant Tag for King",
+    "url": "https://www.freepressjournal.in/entertainment/her-first-movie-was-archies-priyanka-chopras-cousin-meerra-chopraa-questions-shah-rukh-khans-daughter-suhana-khans-best-debutant-tag-for-king",
+    "published_date": "2026-12-30"
+   }
+  },
+  {
+   "id": "7A",
+   "direction": "across",
+   "row": 8,
+   "col": 2,
+   "answer": "BELAGAVI",
+   "clue": "District whose Chikkodi taluk includes Meerapurahatti village",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Karnataka: Massive Gas Cylinder Explosion During Cooking Blows Off House Roof In Belagavi, 5 Family Members Injured | Video",
+    "url": "https://www.freepressjournal.in/india/karnataka-massive-gas-cylinder-explosion-during-cooking-blows-off-house-roof-in-belagavi-5-family-members-injured-video",
+    "published_date": "2026-12-30"
+   }
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BANKS"
+    },
+    {
+     "word": "2A",
+     "guess": "SLAM"
+    },
+    {
+     "word": "2D",
+     "guess": "SOLAN"
+    },
+    {
+     "word": "3D",
+     "guess": "LIYANAGE"
+    },
+    {
+     "word": "4D",
+     "guess": "BIHAR"
+    },
+    {
+     "word": "5A",
+     "guess": "KIWIS"
+    },
+    {
+     "word": "6A",
+     "guess": "SUHANA"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BANKS"
+    },
+    {
+     "word": "2A",
+     "guess": "SLAM"
+    },
+    {
+     "word": "3D",
+     "guess": "LIYANAGE"
+    },
+    {
+     "word": "4D",
+     "guess": "BIHAR"
+    },
+    {
+     "word": "5A",
+     "guess": "KIWIS"
+    },
+    {
+     "word": "6A",
+     "guess": "SUHANA"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 6
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "BANKS"
+    },
+    {
+     "word": "2A",
+     "guess": "SLAM"
+    },
+    {
+     "word": "4D",
+     "guess": "BIHAR"
+    },
+    {
+     "word": "5A",
+     "guess": "KIWIS"
+    },
+    {
+     "word": "3D",
+     "guess": "LIYANAGE"
+    },
+    {
+     "word": "6A",
+     "guess": "SUHANA"
+    },
+    {
+     "word": "7A",
+     "guess": "BELAGAVI"
+    },
+    {
+     "word": "2D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

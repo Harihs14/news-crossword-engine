@@ -1,0 +1,45 @@
+{
+ "version": 0,
+ "recipe": {
+  "sports/headline/plain": 1,
+  "sports/headline/tricky": 1,
+  "sports/body/plain": 1,
+  "sports/body/tricky": 1,
+  "entertainment/headline/plain": 1,
+  "entertainment/headline/tricky": 1,
+  "entertainment/body/plain": 1,
+  "current_affairs/headline/plain": 1
+ },
+ "lessons": {
+  "worked": [],
+  "failed": []
+ },
+ "beliefs": {
+  "sports_fan": {
+   "sports/headline": 0.5,
+   "sports/body": 0.5,
+   "entertainment/headline": 0.5,
+   "entertainment/body": 0.5,
+   "current_affairs/headline": 0.5,
+   "current_affairs/body": 0.5
+  },
+  "entertainment_fan": {
+   "sports/headline": 0.5,
+   "sports/body": 0.5,
+   "entertainment/headline": 0.5,
+   "entertainment/body": 0.5,
+   "current_affairs/headline": 0.5,
+   "current_affairs/body": 0.5
+  },
+  "current_affairs_fan": {
+   "sports/headline": 0.5,
+   "sports/body": 0.5,
+   "entertainment/headline": 0.5,
+   "entertainment/body": 0.5,
+   "current_affairs/headline": 0.5,
+   "current_affairs/body": 0.5
+  }
+ },
+ "weights": {},
+ "observations": []
+}

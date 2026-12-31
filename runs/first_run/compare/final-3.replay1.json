@@ -1,0 +1,261 @@
+[
+ {
+  "persona": "sports_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "BANKS"
+   },
+   {
+    "word": "2A",
+    "guess": "SLAM"
+   },
+   {
+    "word": "2D",
+    "guess": "SOLAN"
+   },
+   {
+    "word": "3D",
+    "guess": "LIYANAGE"
+   },
+   {
+    "word": "4D",
+    "guess": "BIHAR"
+   },
+   {
+    "word": "5A",
+    "guess": "KIWIS"
+   },
+   {
+    "word": "6A",
+    "guess": "SUHANA"
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "BANKS": 3
+    }
+   },
+   {
+    "word": "2A",
+    "tries": {
+     "SLAM": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {
+     "SOLAN": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "LIYANAGE": 3
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {
+     "BIHAR": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "KIWIS": 3
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {
+     "SUHANA": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "entertainment_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "BANKS"
+   },
+   {
+    "word": "2A",
+    "guess": "SLAM"
+   },
+   {
+    "word": "3D",
+    "guess": "LIYANAGE"
+   },
+   {
+    "word": "4D",
+    "guess": "BIHAR"
+   },
+   {
+    "word": "5A",
+    "guess": "KIWIS"
+   },
+   {
+    "word": "6A",
+    "guess": "SUHANA"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   },
+   {
+    "word": "7A",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 6,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "BANKS": 3
+    }
+   },
+   {
+    "word": "2A",
+    "tries": {
+     "SLAM": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "LIYANAGE": 3
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {
+     "BIHAR": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "KIWIS": 3
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {
+     "SUHANA": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {}
+   },
+   {
+    "word": "7A",
+    "tries": {}
+   }
+  ]
+ },
+ {
+  "persona": "current_affairs_fan",
+  "attempts": [
+   {
+    "word": "1D",
+    "guess": "BANKS"
+   },
+   {
+    "word": "2A",
+    "guess": "SLAM"
+   },
+   {
+    "word": "3D",
+    "guess": "LIYANAGE"
+   },
+   {
+    "word": "4D",
+    "guess": "BIHAR"
+   },
+   {
+    "word": "5A",
+    "guess": "KIWIS"
+   },
+   {
+    "word": "6A",
+    "guess": "SUHANA"
+   },
+   {
+    "word": "7A",
+    "guess": "BELAGAVI"
+   },
+   {
+    "word": "2D",
+    "guess": ""
+   }
+  ],
+  "gave_up": false,
+  "words_solved": 7,
+  "tries": [
+   {
+    "word": "1D",
+    "tries": {
+     "BANKS": 3
+    }
+   },
+   {
+    "word": "2A",
+    "tries": {
+     "SLAM": 3
+    }
+   },
+   {
+    "word": "3D",
+    "tries": {
+     "LIYANAGE": 3
+    }
+   },
+   {
+    "word": "4D",
+    "tries": {
+     "BIHAR": 3
+    }
+   },
+   {
+    "word": "5A",
+    "tries": {
+     "KIWIS": 3
+    }
+   },
+   {
+    "word": "6A",
+    "tries": {
+     "SUHANA": 3
+    }
+   },
+   {
+    "word": "7A",
+    "tries": {
+     "BELAGAVI": 3
+    }
+   },
+   {
+    "word": "2D",
+    "tries": {}
+   }
+  ]
+ }
+]
