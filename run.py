@@ -66,7 +66,7 @@ def learn(run, days):
         if not out.exists():
             creator = cr.load(run / f"creator_v{n - 1}.json")
             puzzle = puzzle_round(creator, day, f"round-{n}", seed=n, sittings=3)
-            change = creator.learn(puzzle, explore=n < len(days))
+            change = creator.learn(puzzle)
             save(run / f"creator_v{n}.json", creator.state())
             save(out, {"round": n, "puzzle": puzzle, "change": change})
         report.improvement_log(run)

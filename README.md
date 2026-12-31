@@ -5,6 +5,9 @@ different readers. After each round the creator changes itself, using only how t
 
 The creator writes its clues with Claude. The player is a small open model on your own machine, so it stays the same.
 
+**Result of the submitted run:** the creator worked out what each reader knows without being told, but its final puzzles
+were not better than the untrained creator's (4 of 9 readers on target against 5 of 9). [NOTE.md](NOTE.md) explains why.
+
 ## Run it
 
 You need Python 3.10 or newer (no packages to install), [Ollama](https://ollama.com) for the player, and
@@ -47,3 +50,5 @@ The creator is never told what the three readers like. It starts at 50% for ever
 - `runs/main/final/final-1.json` to `final-3.json` the three puzzles
 - `runs/main/comparison.md` trained against untrained creator
 - `runs/main/creator_v0.json` to `creator_v5.json` the creator's full state after each round
+- `NOTE.md` key choices, what was learned and what went wrong
+- branch `next-learner`: a fix for the learner, tested only in simulation

@@ -1,29 +1,22 @@
 """What the creator has learned about who solves what.
 
-An item response model, the kind used to score exams: whether a reader solves a
-word depends on the reader, on the kind of word, and on that one clue.
+A small Bayesian logistic regression, refitted after every round on all the
+attempts seen so far:
 
     logit P(solve) = persona + topic + depth + style + crossings
                    + persona x topic + persona x depth + persona x style
                    + persona x topic x depth
-                   + this clue's own difficulty
 
-The last part matters. When one odd clue beats everybody, the model can blame
-the clue instead of deciding that all words of that kind are hard. For a new
-clue its own difficulty is unknown, so predictions are pulled towards 50%.
-
-Every weight starts at zero with a Gaussian prior and is refitted after each
-round on all plays so far. The untrained creator believes every word is a coin
-flip for everyone. It is never told what the personas read; it has to find that
-out from the plays.
+Every weight starts at zero with a Gaussian prior, so the untrained creator
+believes every word is a coin flip for everyone. It is never told what the
+personas read; it has to find that out from the plays.
 """
 import math
 from itertools import combinations_with_replacement
 
 from .config import DEPTHS, PERSONAS, STYLES, TARGET, TOPICS, WORDS
 
-PRIOR_SD = 1.5
-CLUE_SD = 2.5                 # how much single clues differ, chosen on the data of the first full run
+PRIOR_SD = 1.2
 
 
 def features(persona, topic, depth, style, crossing=0.0):
@@ -45,34 +38,24 @@ class SolveModel:
         self.obs = list(observations or [])
 
     def p(self, persona, topic, depth, style, crossing=0.0):
-        z = sum(self.w.get(k, 0.0) * v for k, v in features(persona, topic, depth, style, crossing).items())
-        return _sig(z / math.sqrt(1 + math.pi / 8 * CLUE_SD ** 2))      # averaged over how hard a new clue may be
+        return _sig(sum(self.w.get(k, 0.0) * v
+                        for k, v in features(persona, topic, depth, style, crossing).items()))
 
     def learn(self, new_observations):
         self.obs += new_observations
-        grouped = {}                                # sittings at the same clue share one row
-        for o in self.obs:
-            tries = grouped.setdefault((o["persona"], o["clue"]), [o, 0, 0])
-            tries[1] += o["solved"]
-            tries[2] += 1
-        rows = [({**features(o["persona"], o["topic"], o["depth"], o["style"], o["crossing"]), "clue:" + clue: 1.0},
-                 solved, n) for (_, clue), (o, solved, n) in grouped.items()]
-        total = sum(n for _, _, n in rows)
+        rows = [(features(o["persona"], o["topic"], o["depth"], o["style"], o["crossing"]),
+                 o["solved"], o["weight"]) for o in self.obs]
         w = {k: 0.0 for f, _, _ in rows for k in f}
-        sd = {k: CLUE_SD if k.startswith("clue:") else PRIOR_SD for k in w}
-        for _ in range(1500):                       # convex, so plain gradient ascent is enough
-            g = {k: -v / sd[k] ** 2 for k, v in w.items()}
-            for f, solved, n in rows:
-                err = solved - n * _sig(sum(w[k] * v for k, v in f.items()))
+        lr = 4.0 / (len(rows) + 4)
+        for _ in range(3000):                       # convex, so plain gradient ascent is enough
+            g = {k: -v / PRIOR_SD ** 2 for k, v in w.items()}
+            for f, y, weight in rows:
+                err = weight * (y - _sig(sum(w[k] * v for k, v in f.items())))
                 for k, v in f.items():
                     g[k] += err * v
             for k in w:
-                w[k] += 1.5 / (total + 4) * g[k]
+                w[k] += lr * 0.25 * g[k]
         self.w = w
-
-    def seen(self, topic, depth):
-        """How many different clues of this kind the readers have tried."""
-        return len({o["clue"] for o in self.obs if (o["topic"], o["depth"]) == (topic, depth)})
 
     def table(self):
         """P(solve) for every persona and kind of word, averaged over clue style."""
@@ -87,13 +70,15 @@ def observations(puzzle):
     nothing about how hard those words were.
     """
     by_id = {w["id"]: w for w in puzzle["words"]}
+    sittings = 1 + len(puzzle.get("extra_plays", [])) // len(PERSONAS)
+    weight = round(sittings ** -0.5, 2)       # three tries at one clue tell you less than three clues
     rows = []
     for play in puzzle["plays"] + puzzle.get("extra_plays", []):
         for a in play["attempts"]:
             w = by_id[a["word"]]
             rows.append({"persona": play["persona"], "topic": w["topic"], "depth": w["depth"],
                          "style": w["style"], "crossing": w["crossing"],
-                         "solved": int(a["guess"] == w["answer"]), "clue": f"{puzzle['news_date']} {w['answer']}"})
+                         "solved": int(a["guess"] == w["answer"]), "weight": weight})
     return rows
 
 
@@ -113,13 +98,8 @@ def on_target(ps):
 CELLS = [(t, d, s) for t in TOPICS for d in DEPTHS for s in STYLES]
 
 
-def best_recipe(model, explore=False):
-    """The mix of 8 words that gives all three personas the best chance of solving 5 or 6.
-
-    While it is still learning, the creator also gets a small bonus for kinds of words it has rarely
-    tried, so it does not settle on a belief it formed from two or three clues.
-    """
-    curious = {(t, d): 0.3 / (1 + model.seen(t, d)) if explore else 0 for t in TOPICS for d in DEPTHS}
+def best_recipe(model):
+    """The mix of 8 words that gives all three personas the best chance of solving 5 or 6."""
     p = {u: [model.p(u, *c) for c in CELLS] for u in PERSONAS}
     best, best_score = None, -1e9
     for combo in combinations_with_replacement(range(len(CELLS)), WORDS):
@@ -128,9 +108,8 @@ def best_recipe(model, explore=False):
             continue
         fit = sum(math.log(on_target([p[u][i] for i in combo]) + 1e-6) for u in PERSONAS)
         variety = 0.02 * len(set(combo))            # tie-break: spread out while nothing is known
-        curiosity = sum(curious[c] for c in {CELLS[i][:2] for i in combo})
-        if fit + variety + curiosity > best_score:
-            best, best_score = combo, fit + variety + curiosity
+        if fit + variety > best_score:
+            best, best_score = combo, fit + variety
     recipe = {}
     for i in best:
         key = "/".join(CELLS[i])
