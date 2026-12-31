@@ -63,31 +63,31 @@ def _think(persona, memory, clue, pattern, seed):
     """What could this clue be? Returns (guess, how many of the tries agreed, all tries)."""
     memory = recall(memory, clue)
     known = "" if set(pattern) == {"_"} else f" Letters so far: {' '.join(pattern)}."
-    # a person can count squares and small models cannot, so the reply is held to the shape of the squares
-    # (written like a name, "Kohli" and not "KOHLI", because that is how the model knows words)
+    # written like a name, "Kohli" and not "KOHLI", because that is how the model knows words
     shape = "^" + "".join(("[A-Z]" if i == 0 else "[a-z]") if ch == "_" else ch if i == 0 else ch.lower()
                           for i, ch in enumerate(pattern)) + "$"
+    in_mind = {w.upper() for w in re.findall(r"[A-Za-z]+", memory) if len(w) == len(pattern)}
+    system = f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know."
+    prompt = (f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\n"
+              "What is the word?")
     votes = {}
     for n in range(TRIES):
-        d = ask(PLAYER_MODEL,
-                f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know.",
-                f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\n"
-                "What is the word?",
-                obj(answer={"type": "string", "pattern": shape}), seed + 101 * n, temperature=0.5, max_tokens=30)
-        a = str((d or {}).get("answer", ""))
+        d = ask(PLAYER_MODEL, system, prompt, obj(answer=STR), seed + 101 * n, temperature=0.5, max_tokens=30)
+        a = re.sub(r"[^a-z]", "", str((d or {}).get("answer", "")).lower()).capitalize()
+        if not re.match(shape, a):
+            # a person counts the squares, sees it does not fit and thinks again
+            d = ask(PLAYER_MODEL, system, f"{prompt} It is not {a or 'blank'}, that does not fit the squares.",
+                    obj(answer={"type": "string", "pattern": shape}), seed + 101 * n, temperature=0.5, max_tokens=30)
+            a = str((d or {}).get("answer", ""))
         if re.match(shape, a):
             a = a.upper()
+            if a not in in_mind:            # a slip of one letter in a word it is looking at
+                near = [w for w in sorted(in_mind) if sum(x != y for x, y in zip(w, a)) == 1 and re.match(shape, w.capitalize())]
+                a = near[0] if near else a
             votes[a] = votes.get(a, 0) + 1
     if not votes:
         return "", 0, votes
     best = max(votes, key=votes.get)
-    if votes[best] >= SURE_ENOUGH and not re.search(rf"\b{best}\b", memory, re.I):
-        # the squares can force a made-up word ("ELEPHA"), so outside the news it must also come up freely
-        d = ask(PLAYER_MODEL, f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know.",
-                f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\nWhat is the word?",
-                obj(answer=STR), seed, temperature=0, max_tokens=30)
-        if re.sub(r"[^A-Z]", "", str((d or {}).get("answer", "")).upper()) != best:
-            return "", 0, votes
     return best, votes[best], votes
 
 
