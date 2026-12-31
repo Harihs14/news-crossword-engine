@@ -15,11 +15,12 @@ You need Python 3.10 or newer (no packages to install), [Ollama](https://ollama.
 
 ```
 ollama pull llama3.2
-python run.py all 2026-12-22 2026-12-23 2026-12-24 2026-12-25 2026-12-26 2026-12-28 2026-12-29 2026-12-30
+python run.py all 2026-12-22 2026-12-23 2026-12-24 2026-12-25 2026-12-26 2026-12-28 2026-12-29 2026-12-30 --run mytest
 ```
 
 The first 5 days are the learning rounds. The last 3 are the final run, on days the creator has not seen. A full run takes a few hours on a laptop. Results go to
-`runs/main/`. To run your own, use `--run mytest`. If it stops, run the same command again and it carries on.
+`runs/mytest/`. The submitted results are in `runs/main/`, and finished steps are never run twice, so give your run its own name.
+If it stops, run the same command again and it carries on.
 
 No Claude? Set `CREATOR_MODEL=gemma3:4b-it-qat` after `ollama pull gemma3:4b-it-qat`. It works, but its clues are weaker.
 
