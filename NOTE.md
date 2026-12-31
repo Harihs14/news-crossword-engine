@@ -15,7 +15,7 @@ Without that control, round 5 alone would have looked like success.
 
 **What the creator learned.** From the plays alone, it worked out that the sports fan knows sports and the entertainment fan knows entertainment. It never worked out the current affairs fan: it gave that fan 26% on current affairs details and 29% on sports. It also learned that words in headlines are easy for everyone.
 
-**Where it went wrong.** Three clues nobody could solve (CORRIDOR, RESERVE, CIVIC) made it believe current affairs details were hard even for the current affairs fan: 26% in its estimate, but that fan solved all of them in the finals. So it used too many headline words, and most final puzzles came out one word too easy. The next version gives each clue its own difficulty and explores more while learning. In a simulation with made-up readers it was on target 74% of the time, against 64% untrained and 70% for this version. It has not had a real run. It is on the `next-learner` branch, so `main` is exactly the code behind these results.
+**Where it went wrong.** It tried no current affairs details until round 4, and nobody could solve three of the five it then tried (CORRIDOR, RESERVE, CIVIC). So it kept believing they were hard even for the current affairs fan, who went on to solve all six in the finals. So it used too many headline words, and most final puzzles came out one word too easy. The next version gives each clue its own difficulty and explores more while learning. In a simulation with made-up readers it was on target 74% of the time, against 64% untrained and 70% for this version. It has not had a real run. It is on the `next-learner` branch, so `main` is exactly the code behind these results.
 
 **Key choices**
 
