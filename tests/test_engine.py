@@ -24,7 +24,7 @@ def fake_news():
     for i, w in enumerate(WORDS):
         head = i % 2 == 0
         out.append({"topic": TOPICS[i // 12], "title": f"Story {i} on {w.lower() if head else 'things'}",
-                    "body": f"Long text about {w.lower()} here.", "url": f"https://example.com/{i}", "date": "2026-12-20"})
+                    "body": f"Page {i} text about {w.title()} here.", "url": f"https://example.com/{i}", "date": "2026-12-20"})
     return out
 
 
@@ -35,13 +35,13 @@ class FakeModel:
         self.seed = seed
 
     def ask(self, model, system, prompt, schema, seed, **_):
-        if "Choose the words" in prompt:
-            n = int(prompt.split("Story ")[1].split()[0])
-            slot = next(k for k, v in schema["properties"].items() if WORDS[n] in v["properties"]["answer"]["enum"])
-            return {slot: {"answer": WORDS[n], "plain": f"Hint number {n} plain", "tricky": f"Hint number {n} tricky"}}
+        if "Write two crossword clues" in prompt:
+            answer = prompt.split("for the answer ")[1].split(",")[0]
+            n = WORDS.index(answer) if answer in WORDS else 99
+            return {"plain": f"Hint number {n} plain Page", "tricky": f"Hint number {n} tricky Page"}
         if "Answer each clue" in prompt:
             n = int(prompt.split("Hint number ")[1].split()[0])
-            return {"answers": [WORDS[n]] * schema["properties"]["answers"]["minItems"]}
+            return {"answers": [WORDS[n] if n < 99 else ""] * schema["properties"]["answers"]["minItems"]}
         if "over breakfast" in prompt:
             return {"facts": ["a fact"]}
         memory, clue = prompt.split("Crossword clue: ")
@@ -86,6 +86,12 @@ class Tests(unittest.TestCase):
         self.assertEqual(creator.tidy("Won the final by two wickets (5)", "INDIA"), "Won the final by two wickets")
         for clue in ("Too short", "The Indian side that won", "City named in the headline today", "Man killed in the city"):
             self.assertIsNone(creator.tidy(clue, "INDIA"))
+
+    def test_clue_must_name_something_real_from_the_story(self):
+        a = {"title": "Kohli ton", "body": "Kohli hit 117 in Pune against Australia."}
+        self.assertTrue(creator.specific("He made 117 in Pune", a))
+        self.assertFalse(creator.specific("The team leader made a surprising decision", a))
+        self.assertFalse(creator.specific("He made 117 in Chennai", a))
 
     def test_words_never_reached_teach_nothing(self):
         from engine.learner import observations

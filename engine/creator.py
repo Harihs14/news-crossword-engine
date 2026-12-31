@@ -34,7 +34,9 @@ should since through told until week weeks month months today people according i
 monday tuesday wednesday thursday friday saturday sunday january february march april june july august september
 october november december guardian article around because against another already without within became become across
 himself herself themselves something nothing however though although having made went going back down even next then
-four five six seven eight nine ten million billion per cent percent read photo image via film movie match team india indian south north east west new day december official statement""".upper().split())
+four five six seven eight nine ten million billion per cent percent read photo image via film movie match team india indian south north east west new day official statement
+lanka africa zealand kong pradesh bengal nadu kingdom states khan singh kumar instagram twitter facebook youtube journal
+press ltd limited party group minister president singer actor actress player captain""".upper().split())
 
 
 class Creator:
@@ -66,43 +68,43 @@ class Creator:
 
     def _write(self, i, articles, seed):
         a = articles[i]
-        text = f"{a['title']}\n\n{a['body'][:ARTICLE_CHARS]}"
         head, body = answer_options(a, articles)
-        # one word that any headline reader has seen, and two that only a reader of the story would know
-        slots = {f"answer_{n}": o for n, o in enumerate([o for o in (head[:6], body[:10:2], body[1:10:2]) if o], 1)}
-        if not slots:
-            return []
-        lists = "\n".join(f"{k}: choose one of {', '.join(o)}" for k, o in slots.items())
-        d = ask(CREATOR_MODEL, SETTER, f"""{text}
-
-You are writing crossword clues from this story. Choose the words that matter most to it:
-{lists}
-
-For each chosen word write two different clues, at most 14 words each. Both must be true to the story and must not
-contain the word itself.
-- plain: say what happened, with a real name, place or number from the story, so the reader knows which news it is.
-- tricky: point at the same word from the side, still with one real detail from this story.
-
-The reader sees only the clue. "The team leader made a surprising decision" is bad: which team, what decision?
-Good clues, from made-up news:
-- TROPHY, plain: Silverware Kerala lifted after beating Goa on penalties
-- TROPHY, tricky: It left Kochi in the arms of the Kerala captain
-- MUMBAI, plain: City where the new metro line opened to 90,000 riders
-- MUMBAI, tricky: Home of the Gateway, and now of a 33 km underground line
-{self._lesson_text()}""",
-                obj(**{k: obj(answer={"type": "string", "enum": o}, plain=STR, tricky=STR) for k, o in slots.items()}),
-                seed, temperature=0.6)
         clues = []
-        for it in (d or {}).values():
-            for style in STYLES:
-                clue = tidy(it[style], it["answer"])
-                if clue and all(c["clue"] != clue for c in clues):
-                    clues.append({"answer": it["answer"], "clue": clue, "style": style})
-        fair = self._open_book_test(text, clues, seed)
+        for answer in head[:2] + body[:2]:
+            clues += self._clues_for(answer, a, seed)
+        fair = self._open_book_test(f"{a['title']}\n\n{a['body'][:ARTICLE_CHARS]}", clues, seed)
         done = [self._finish(c, i, articles) for c in clues]
         self.drafts += [{**{k: c[k] for k in ("answer", "clue", "topic", "depth", "style")}, "fair": c0 in fair}
                         for c0, c in zip(clues, done)]
         return [c for c0, c in zip(clues, done) if c0 in fair]
+
+    def _clues_for(self, answer, a, seed):
+        """One small job at a time: turn the sentences that mention one word into two clues for it."""
+        got, note = {}, ""
+        for attempt in range(2):
+            d = ask(CREATOR_MODEL, SETTER, f"""Today's news: {a['title']}
+What it says about {answer.title()}: {evidence(answer, a)}
+
+Write two crossword clues for the answer {answer}, each at most 14 words, using only the facts above.
+- plain: say what happened, so anyone who saw this news gets it.
+- tricky: point at {answer.title()} from the side, so the reader has to think for a moment.
+Each clue must name another person, team, place, title or number from the facts above, so the reader knows which news
+it is. Never use the word {answer} itself.
+
+Examples from made-up news:
+- TROPHY, plain: Silverware Kerala lifted after beating Goa on penalties
+- TROPHY, tricky: It left Kochi in the arms of the Kerala captain
+- KAPOOR, plain: Surname of the actor who sang live at the Pune premiere of Monsoon
+- KAPOOR, tricky: He swapped his script for a microphone in Pune
+{self._lesson_text()}{note}""", obj(plain=STR, tricky=STR), seed + attempt, temperature=0.5, max_tokens=120)
+            for style in STYLES:
+                clue = tidy((d or {}).get(style, ""), answer)
+                if style not in got and clue and specific(clue, a) and clue not in got.values():
+                    got[style] = clue
+            if len(got) == len(STYLES):
+                break
+            note = f"\nYour last try had no name or number from the facts, or used the word {answer}. Do better."
+        return [{"answer": answer, "clue": c, "style": s} for s, c in got.items()]
 
     def _lesson_text(self):
         out = ""
@@ -162,6 +164,20 @@ Good clues, from made-up news:
         self.lessons = {k: v[-KEEP_LESSONS:] for k, v in lessons.items()}      # newest last
 
 
+def evidence(answer, a):
+    """The two sentences that mention the word and say the most about it."""
+    sentences = [x for x in re.split(r"(?<=[.!?])\s+", a["body"][:ARTICLE_CHARS]) if re.search(rf"\b{answer}\b", x, re.I)]
+    detail = lambda x: len(re.findall(r"(?<=[a-z,] )[A-Z][a-z]+|\d+", x)) - len(x) / 150
+    return " ".join(sorted(sentences, key=detail, reverse=True)[:2])[:600] or a["title"]
+
+
+def specific(clue, a):
+    """A clue needs a real name or number from the story, and none that the story does not have."""
+    text = " " + (a["title"] + " " + a["body"]).lower()
+    details = re.findall(r"(?<=\s)[A-Z][A-Za-z]{2,}|\d[\d,.]*\d|\d", clue)
+    return bool(details) and all(re.search(rf"(?<![\w]){re.escape(x.lower())}", text) for x in details)
+
+
 def answer_options(a, articles):
     """Words from the article that could be answers, best first: (seen in a headline, only in the text).
     The model may only choose from these, so an answer that is not in the news is impossible."""
@@ -181,14 +197,24 @@ def answer_options(a, articles):
             # half a name ("South" in South Africa) makes an unfair answer; a surname is fine
             follows = bool(re.match(r" [A-Z][a-z]", text[m.end():m.end() + 3]))
             part[key] = part.get(key, 0) + (1 if follows else -1)
-    ranked = sorted((w for w in score if part.get(w, 0) <= 0),
+    names = {m.group().upper() for m in re.finditer(r"(?<=[a-z,] )[A-Z][a-z]{2,8}\b", text[len(a["title"]) + 2:])}
+    spread = lambda w: sum(bool(re.search(rf"\b{w}\b", b["title"] + " " + b["body"], re.I)) for b in articles)
+
+    def good(w):
+        """Names, unless half the day's stories have them, and nouns that belong to this story alone."""
+        if w in names:
+            return spread(w) <= 5
+        return len(w) >= 5 and spread(w) == 1 and score[w] >= 0.8 and not re.search(r"(ING|ED|LY)$", w)
+
+    ranked = sorted((w for w in score if part.get(w, 0) <= 0 and good(w)),
                     key=lambda w: (-min(score[w], 9) - (len(w) >= 5), w))
     return [w for w in ranked if w in heads], [w for w in ranked if w not in heads]
 
 
 def tidy(clue, answer):
     """Clean a clue, or reject it."""
-    clue = re.sub(r"\s*\(\d+( letters)?\)\s*$", "", str(clue)).strip().strip('"').rstrip(".").strip()
+    clue = re.sub(r"<[^>]*>|[”“\"*]", "", str(clue))
+    clue = re.sub(r"\s*\(\d+( letters)?\)\s*$", "", clue.strip()).rstrip(". ").strip()
     stem = answer[:max(4, len(answer) - 2)] if len(answer) > 4 else answer
     if not 3 <= len(clue.split()) <= 18 or stem in re.sub(r"[^A-Z]", "", clue.upper()):
         return None

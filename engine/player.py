@@ -5,8 +5,8 @@ Two steps for each persona, both starting from nothing:
    it would still remember that evening. The articles are then gone.
 2. Play. With only those notes, the day's headlines and the letters so far, it
    answers each open clue three times. How often it gives the same answer is how
-   sure it is, and it writes in the one it is surest of. This file, not the model, marks the guess, fills in the
-   letters and counts the misses.
+   sure it is, and it writes in the one it is surest of. This file, not the
+   model, marks the guess, fills in the letters and counts the misses.
 """
 import random
 import re
@@ -58,6 +58,13 @@ def _think(persona, memory, clue, pattern, seed):
     if not votes:
         return "", 0
     best = max(votes, key=votes.get)
+    if votes[best] >= SURE_ENOUGH and not re.search(rf"\b{best}\b", memory, re.I):
+        # the squares can force a made-up word ("ELEPHA"), so outside the news it must also come up freely
+        d = ask(PLAYER_MODEL, f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know.",
+                f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\nWhat is the word?",
+                obj(answer=STR), seed, temperature=0, max_tokens=30)
+        if re.sub(r"[^A-Z]", "", str((d or {}).get("answer", "")).upper()) != best:
+            return "", 0
     return best, votes[best]
 
 

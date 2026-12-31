@@ -38,7 +38,7 @@ def ask(model, system, prompt, schema, seed, temperature=0.4, max_tokens=700):
             "model": model, "stream": False, "format": schema, "keep_alive": "20m",
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}],
             "options": {"seed": seed + 7919 * attempt, "temperature": temperature,
-                        "num_ctx": 8192, "num_predict": max_tokens}})
+                        "num_ctx": 4096, "num_predict": max_tokens}})
         try:
             return json.loads(out["message"]["content"])
         except ValueError:
