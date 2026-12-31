@@ -41,6 +41,7 @@ board league cup final test school area green blue gold seals strip times office
 football stadium assembly congress seats section team club trust fund bank central state city district high supreme
 chief sir shri smt prime dear love life world big top best full free live super royal star stars award awards season
 episode series show song songs film films actors players minister ministry cabinet indians hindi english tamil
+control national support rate rates company solutions command commander officer candidate ratings member members
 lanka africa zealand kong pradesh bengal nadu kingdom states khan singh kumar instagram twitter facebook youtube journal
 press ltd limited party group minister president singer actor actress player captain""".upper().split())
 
@@ -87,9 +88,11 @@ class Creator:
 Write crossword clues for these answers, using only this news:
 {about}
 
+The headline is the main point of this story. For any answer that is in the headline, the plain fact must be what the
+headline says, not a side detail.
 Build every clue from three parts that read as one phrase describing the answer: kind + link + fact.
 plain: say exactly who or what the answer is, then the main thing it did or that happened to it in this news.
-tricky: give only a loose kind ("Player", "City", "Company"), then a smaller fact, so the reader has to think.
+tricky: give only a loose but true kind (such as "Star", "City", "Company"), then a smaller fact, so the reader has to think.
 Each fact is 4 to 10 words and includes another name or number from the news. Never use the answer word itself.
 
 Examples from made-up news, for the answer KOCHI:
@@ -103,7 +106,7 @@ tricky: kind "Star", link "who", fact "swapped his script for a microphone in Pu
         for w in words:
             for style in STYLES:
                 c = (d or {}).get(w, {}).get(style)
-                clue = tidy(f"{c['kind']} {c['link']} {c['fact']}", w) if c else None
+                clue = tidy(join(c), w) if c else None
                 if clue and specific(clue, a) and all(x["clue"] != clue for x in clues):
                     clues.append({"answer": w, "clue": clue, "style": style})
         fair = self._open_book_test(text, clues, seed)
@@ -136,10 +139,13 @@ tricky: kind "Star", link "who", fact "swapped his script for a microphone in Pu
 
     def _finish(self, c, i, articles):
         a = articles[i]
-        word = re.compile(rf"\b{c['answer']}\b", re.I)
+        # "headline" means a headline reader could get it: the word is there, and so is what the clue says
+        in_title = {w[:5] for w in re.findall(r"[a-z]{3,}|\d+", a["title"].lower())}
+        said = {w[:5] for w in re.findall(r"[a-z]{4,}|\d+", c["clue"].lower())} - {"whose", "where", "which", "that", "with", "from"}
+        visible = c["answer"].lower()[:5] in in_title and len(said & in_title) >= max(1, 0.3 * len(said))
         name = re.search(rf"[a-z,] ({c['answer'].title()})\b", a["body"]) is not None
         return {**c, "topic": a["topic"], "article": i,
-                "depth": "headline" if any(word.search(b["title"]) for b in articles) else "body",
+                "depth": "headline" if visible else "body",
                 "fun": 3 + 0.5 * name + 0.5 * (len(c["answer"]) >= 5)}
 
     # ---------- learn ----------
@@ -232,6 +238,22 @@ def answer_options(a, articles):
     ranked = sorted((w for w in score if part.get(w, 0) <= 0 and good(w)),
                     key=lambda w: (-min(score[w], 9) - (len(w) >= 5), w))
     return [w for w in ranked if w in heads], [w for w in ranked if w not in heads]
+
+
+def join(c):
+    """kind + link + fact as one readable phrase, or "" if the parts cannot fit together."""
+    kind, link, fact = (str(c[k]).strip(" .,") for k in ("kind", "link", "fact"))
+    fact = re.sub(r"^(who|whose|where|that|which|in which)\s+", "", fact, flags=re.I)
+    if not kind or not fact:
+        return ""
+    first = fact.split()[0]
+    if re.search(r"ed$", first) or first.lower() in ("gave", "was", "is", "has", "took", "made", "hit", "won", "will", "guest"):
+        fact = fact[0].lower() + fact[1:]
+        link = "who" if link in ("whose", "where", "in which") else link
+    if link == "who" and re.search(r"\b(conglomerate|company|firm|nation|country|city|state|team|side|film|movie|series|platform|"
+                                   r"party|body|board|brand|club|industry|place|location|location|tournament)$", kind, re.I):
+        link = "that"
+    return f"{kind} {link} {fact}"
 
 
 def tidy(clue, answer):

@@ -53,7 +53,7 @@ def public(p):
     """Only the fields in dubdub's file format."""
     keep = ("id", "direction", "row", "col", "answer", "clue", "topic", "source")
     return {"puzzle_id": p["puzzle_id"], "news_date": p["news_date"], "grid": p["grid"],
-            "words": [{k: w[k] for k in keep} for w in p["words"]], "plays": p["plays"]}
+            "words": [{k: w[k] for k in keep} for w in p["words"]], "plays": [{k: x[k] for k in ("persona", "attempts", "gave_up", "words_solved")} for x in p["plays"]]}
 
 
 def learn(run, days):

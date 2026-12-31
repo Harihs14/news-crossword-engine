@@ -60,23 +60,26 @@ def _cells(w):
 
 
 def _think(persona, memory, clue, pattern, seed):
-    """What could this clue be? Returns (guess, how many of the tries agreed)."""
+    """What could this clue be? Returns (guess, how many of the tries agreed, all tries)."""
     memory = recall(memory, clue)
     known = "" if set(pattern) == {"_"} else f" Letters so far: {' '.join(pattern)}."
     # a person can count squares and small models cannot, so the reply is held to the shape of the squares
-    shape = "^" + "".join("[A-Z]" if ch == "_" else ch for ch in pattern) + "$"
+    # (written like a name, "Kohli" and not "KOHLI", because that is how the model knows words)
+    shape = "^" + "".join(("[A-Z]" if i == 0 else "[a-z]") if ch == "_" else ch if i == 0 else ch.lower()
+                          for i, ch in enumerate(pattern)) + "$"
     votes = {}
     for n in range(TRIES):
         d = ask(PLAYER_MODEL,
                 f"You are {PERSONAS[persona]['who']}, doing today's news crossword. Answer from what you know.",
                 f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\n"
                 "What is the word?",
-                obj(answer={"type": "string", "pattern": shape}), seed + 101 * n, temperature=0.8, max_tokens=30)
-        a = re.sub(r"[^A-Z]", "", str((d or {}).get("answer", "")).upper())
+                obj(answer={"type": "string", "pattern": shape}), seed + 101 * n, temperature=0.5, max_tokens=30)
+        a = str((d or {}).get("answer", ""))
         if re.match(shape, a):
+            a = a.upper()
             votes[a] = votes.get(a, 0) + 1
     if not votes:
-        return "", 0
+        return "", 0, votes
     best = max(votes, key=votes.get)
     if votes[best] >= SURE_ENOUGH and not re.search(rf"\b{best}\b", memory, re.I):
         # the squares can force a made-up word ("ELEPHA"), so outside the news it must also come up freely
@@ -84,13 +87,14 @@ def _think(persona, memory, clue, pattern, seed):
                 f"{memory}\n\nCrossword clue: {clue}\nThe answer is one word of {len(pattern)} letters.{known}\nWhat is the word?",
                 obj(answer=STR), seed, temperature=0, max_tokens=30)
         if re.sub(r"[^A-Z]", "", str((d or {}).get("answer", "")).upper()) != best:
-            return "", 0
-    return best, votes[best]
+            return "", 0, votes
+    return best, votes[best], votes
 
 
 def play_one(persona, words, articles, seed=1):
     memory = read_news(persona, articles, seed)
     cells, attempts, thoughts, streak = {}, [], {}, 0
+    said = []
     todo = {w["id"]: w for w in words}
     while todo and streak < PERSONAS[persona]["limit"]:
         for w in todo.values():
@@ -99,10 +103,11 @@ def play_one(persona, words, articles, seed=1):
                 thoughts[w["id"], pattern] = _think(persona, memory, w["clue"], pattern, seed)
         now = {i: thoughts[i, "".join(cells.get(c, "_") for c in _cells(w))] for i, w in todo.items()}
         wid = max(now, key=lambda i: now[i][1])
-        guess, sure = now[wid]
+        guess, sure, votes = now[wid]
         guess = guess if sure >= SURE_ENOUGH else ""
         w = todo.pop(wid)
         attempts.append({"word": wid, "guess": guess})
+        said.append({"word": wid, "tries": votes})
         if guess == w["answer"]:
             streak = 0
             cells.update(zip(_cells(w), guess))
@@ -111,7 +116,7 @@ def play_one(persona, words, articles, seed=1):
     answers = {w["id"]: w["answer"] for w in words}
     return {"persona": persona, "attempts": attempts,
             "gave_up": streak >= PERSONAS[persona]["limit"],
-            "words_solved": sum(a["guess"] == answers[a["word"]] for a in attempts)}
+            "words_solved": sum(a["guess"] == answers[a["word"]] for a in attempts), "tries": said}
 
 
 def play(words, articles, seed=1):

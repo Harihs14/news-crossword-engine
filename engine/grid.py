@@ -8,7 +8,6 @@ on clue quality and on how well it interlocks. The best one wins.
 import math
 import random
 import re
-import time
 
 from .config import PERSONAS, SIZE, TOPICS, WORDS
 from .learner import on_target
@@ -95,14 +94,13 @@ def _crossings(placed):
             / len(cand["answer"]) for cand, r, c, down in placed]
 
 
-def make(cands, model, recipe, seed, seconds=25):
+def make(cands, model, recipe, seed, builds=12000):
     """`cands`: dicts with answer, clue, topic, depth, style, article, fun."""
     rng = random.Random(seed)
     cands = [dict(c, weight=0.25 + recipe.get("/".join((c["topic"], c["depth"], c["style"])), 0))
              for c in cands]
     best, best_score, tried = None, -1e9, 0
-    end = time.time() + seconds
-    while time.time() < end:
+    for _ in range(builds):          # a fixed amount of search, so the same input gives the same puzzle
         built = _build(cands, rng)
         if not built:
             continue

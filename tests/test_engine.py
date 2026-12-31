@@ -55,14 +55,14 @@ class FakeModel:
         who = next(u for u, p in PERSONAS.items() if p["who"] in system)
         p = 0.95 if TOPICS[n // 12] == PERSONAS[who]["reads"] else 0.8 if n % 2 == 0 else 0.1
         knows = random.Random(f"{who}{n}{seed // 1000}{self.seed}").random() < p      # same answer on every try
-        return {"answer": WORDS[n] if knows else "NO"}
+        return {"answer": WORDS[n].capitalize() if knows else "No"}
 
 
 class Tests(unittest.TestCase):
     def test_grid_is_valid_and_numbered_like_the_sample(self):
         cands = [{"answer": w, "clue": "x", "topic": TOPICS[i // 12], "depth": "body", "style": "plain",
                   "article": i, "fun": 3} for i, w in enumerate(WORDS)]
-        rows, words = grid.make(cands, SolveModel(), {}, seed=1, seconds=2)[0]
+        rows, words = grid.make(cands, SolveModel(), {}, seed=1, builds=800)[0]
         plays = [{"persona": u, "attempts": [], "gave_up": False, "words_solved": 0} for u in PERSONAS]
         for w in words:
             w["source"] = {"title": "t", "url": "http://x", "published_date": "2026-12-20"}
@@ -115,7 +115,7 @@ class Tests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, \
                 mock.patch.object(creator, "ask", fake.ask), mock.patch.object(player, "ask", fake.ask), \
                 mock.patch.object(run.news, "load", lambda d: [{**a, "date": d} for a in fake_news()]), \
-                mock.patch.object(grid.make, "__defaults__", (2,)):
+                mock.patch.object(grid.make, "__defaults__", (800,)):
             out = Path(tmp)
             run.learn(out, [f"2026-12-2{i}" for i in range(5)])
             run.final(out, ["2026-12-25", "2026-12-26", "2026-12-27"])
