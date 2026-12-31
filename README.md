@@ -1,0 +1,47 @@
+# News crossword engine that learns
+
+Two agents. The **creator** turns one day of news into a 9x9 crossword with 8 words. The **player** plays it as three
+different readers. After each round the creator changes itself, using only how the player played.
+
+Everything runs on your own machine with small open models. No API key, no cost.
+
+## Run it
+
+You need Python 3.10 or newer (no packages to install) and [Ollama](https://ollama.com).
+
+```
+ollama pull gemma3:4b-it-qat
+ollama pull llama3.2
+python run.py all 2026-12-22 2026-12-23 2026-12-24 2026-12-25 2026-12-26 2026-12-28 2026-12-29 2026-12-30
+```
+
+The first 5 days are the learning rounds. The last 3 are the final run, on days the creator has not seen. Results go to
+`runs/main/`. To run your own, use `--run mytest`. If it stops, run the same command again and it carries on.
+
+| Command | What it does |
+|---|---|
+| `python run.py learn` + 5 days | the 5 self-improvement rounds, with no input between them |
+| `python run.py final` + 3 days | the trained creator, frozen, on 3 unseen days |
+| `python run.py compare` + the same 3 days | the creator from before round 1 on those days, to check the improvement is real |
+| `python -m unittest discover tests` | offline tests, no model needed |
+| `python check_puzzle.py runs/main/final/final-1.json` | dubdub's format checker |
+
+Open `runs/main/final/play.html` in a browser to play the three puzzles yourself against the three fans.
+
+## How it works
+
+1. `engine/news.py` reads a day of the Free Press Journal through its dated sitemap.
+2. `engine/creator.py` picks answers and writes a plain and a tricky clue for each. The model can only choose words that
+   are in the article, and every clue must pass an open-book test: a fresh call, holding the article, has to get the answer.
+3. `engine/grid.py` tries thousands of layouts and keeps the one most likely to land all three readers on 5 or 6.
+4. `engine/player.py` reads as one persona, keeps a few facts per article, then plays from memory. Code marks the guesses.
+5. `engine/learner.py` updates the creator's estimate of who can solve what, and from that the mix of words it aims for.
+
+The creator is never told what the three readers like. It starts at 50% for everything and finds out from the plays.
+
+## What is where
+
+- `runs/main/improvement_log.md` one entry per round, written by the code
+- `runs/main/final/final-1.json` to `final-3.json` the three puzzles
+- `runs/main/comparison.md` trained against untrained creator
+- `runs/main/creator_v0.json` to `creator_v5.json` the creator's full state after each round
