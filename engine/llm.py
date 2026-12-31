@@ -6,8 +6,14 @@ The same model, prompt and seed give the same reply, so the player really is fix
 """
 import json
 import os
+import re
+import shutil
+import subprocess
+import tempfile
+import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 
 HOST = os.environ.get("OLLAMA_HOST", "127.0.0.1:11434").replace("0.0.0.0", "127.0.0.1")
 HOST = HOST if HOST.startswith("http") else "http://" + HOST
@@ -33,6 +39,8 @@ def _http(path, payload=None, timeout=300):
 
 def ask(model, system, prompt, schema, seed, temperature=0.4, max_tokens=700):
     """Returns the parsed reply, or None if the model failed twice to produce valid JSON."""
+    if model.startswith("claude:"):
+        return _ask_claude(model[7:], system, prompt, schema)
     for attempt in range(2):
         out = _http("/api/chat", {
             "model": model, "stream": False, "format": schema, "keep_alive": "20m",
@@ -46,13 +54,45 @@ def ask(model, system, prompt, schema, seed, temperature=0.4, max_tokens=700):
     return None
 
 
+def _ask_claude(model, system, prompt, schema):
+    """Claude through the Claude Code command line: a fresh process each time, no tools, no saved session."""
+    exe = shutil.which("claude") or next((str(p) for p in (Path.home() / ".local/bin/claude.exe", Path.home() / ".local/bin/claude")
+                                          if p.exists()), None)
+    if not exe:
+        raise LLMError("Claude Code is not installed. See the README.")
+    cmd = [exe, "-p", "--model", model, "--effort", "low", "--system-prompt", system, "--tools", "", "--setting-sources", "",
+           "--strict-mcp-config", "--no-session-persistence", "--output-format", "json", "--json-schema", json.dumps(schema)]
+    env = {k: v for k, v in os.environ.items() if not k.startswith(("CLAUDE", "ANTHROPIC_BASE", "ANTHROPIC_AUTH"))}
+    for attempt in range(3):
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as cwd:
+            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8", cwd=cwd, env=env, timeout=300)
+        try:
+            out = json.loads(r.stdout)
+        except ValueError:
+            out = {"is_error": True, "result": (r.stderr or r.stdout)[:300]}
+        if out.get("is_error"):
+            if attempt == 2 or "log" in str(out.get("result")).lower():
+                raise LLMError(f"Claude Code: {out.get('result')}")
+            time.sleep(10 * (attempt + 1))
+            continue
+        if isinstance(out.get("structured_output"), dict):
+            return out["structured_output"]
+        try:
+            return json.loads(re.search(r"\{.*\}", out["result"], re.S).group())
+        except (AttributeError, ValueError):
+            continue
+    return None
+
+
 def fingerprint(*models):
     """Exact model builds in use, saved with every run."""
+    cloud = {m: "through Claude Code" for m in models if m.startswith("claude:")}
+    models = [m for m in models if m not in cloud]
     have = {m["name"]: m["digest"][:12] for m in _http("/api/tags")["models"]}
     missing = [m for m in models if m not in have]
     if missing:
         raise LLMError(f"missing Ollama model(s): {', '.join(missing)}. Run `ollama pull <name>`.")
-    return {m: have[m] for m in models}
+    return {**cloud, **{m: have[m] for m in models}}
 
 
 def obj(**props):
