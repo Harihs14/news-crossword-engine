@@ -112,7 +112,7 @@ class Tests(unittest.TestCase):
     def test_words_never_reached_teach_nothing(self):
         from engine.learner import observations
         w = lambda i: {"id": i, "answer": "AAA", "topic": "sports", "depth": "body", "style": "plain", "crossing": 0}
-        p = {"words": [w("1A"), w("2A")], "plays": [{"persona": "sports_fan", "attempts": [{"word": "1A", "guess": ""}]}]}
+        p = {"news_date": "2026-12-20", "words": [w("1A"), w("2A")], "plays": [{"persona": "sports_fan", "attempts": [{"word": "1A", "guess": ""}]}]}
         self.assertEqual(len(observations(p)), 1)
 
     def test_whole_run_and_the_creator_discovers_who_reads_what(self):
@@ -133,6 +133,16 @@ class Tests(unittest.TestCase):
                 self.assertEqual(check(json.loads((out / "final" / f"final-{n}.json").read_text(encoding="utf-8"))), [])
             self.assertIn("Round 5", (out / "improvement_log.md").read_text(encoding="utf-8"))
             self.assertNotIn("/*PUZZLES*/", (out / "final" / "play.html").read_text(encoding="utf-8"))
+
+    def test_one_impossible_clue_does_not_condemn_its_whole_kind(self):
+        """In the first full run a few clues nobody could solve made the creator think all such words were hard."""
+        model = SolveModel()
+        model.learn([{"persona": u, "topic": "current_affairs", "depth": "body", "style": "plain", "crossing": 0.3,
+                      "solved": int(clue > 0), "clue": f"clue{clue}"} for clue in range(4) for u in PERSONAS for _ in range(3)])
+        self.assertGreater(model.p("current_affairs_fan", "current_affairs", "body", "plain", 0.3), 0.5)
+
+    def test_link_word_is_not_written_twice(self):
+        self.assertNotIn("who who", creator.join({"kind": "Surname of cricketer Mohammed, who", "link": "who", "fact": "hit back at Azam"}))
 
     def test_target_chance(self):
         self.assertAlmostEqual(on_target([1] * 5 + [0] * 3), 1)

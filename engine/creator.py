@@ -25,7 +25,7 @@ SETTER = "You set a daily news crossword that people look forward to. You write 
 GRIM = re.compile(r"\b(dead|dies?|died|deaths?|kill\w*|murder\w*|rape\w*|suicide|molest\w*|assault\w*|abus\w*|"
                   r"funeral|bodies|corpse|stabb\w*|terror\w*|bomb\w*|massacre|genocide|cancer|crash\w*|firing|gunm[ae]n|shot dead|"
                   r"passes away|passed away|remembering|tributes?|mourn\w*|earthquake|dating|divorce\w*|affair|rumou?rs?|"
-                  r"nude|sex\w*|arrest\w*)\b", re.I)
+                  r"nude|sex\w*|arrest\w*|explosions?|blast\w*|injur\w*|drown\w*|electrocut\w*|collaps\w*|gas leak|minor girls?)\b", re.I)
 DULL = set("""the and for are but not you all any can had her was one our out has him his how its may new now old see
 two way who did get let say she too use that with have this will your from they know want been good much some time very
 when come here just like long make many more only over such take than them well were what said says year years also
@@ -53,9 +53,10 @@ class Creator:
         self.model = SolveModel(state.get("weights"), state.get("observations"))
         self.recipe = state.get("recipe") or best_recipe(self.model)
         self.lessons = state.get("lessons", {"worked": [], "failed": []})
+        self.used = state.get("used", [])                     # answers of earlier puzzles, avoided where possible
 
     def state(self):
-        return {"version": self.version, "recipe": self.recipe, "lessons": self.lessons,
+        return {"version": self.version, "recipe": self.recipe, "lessons": self.lessons, "used": self.used,
                 "beliefs": self.model.table(), "weights": self.model.w, "observations": self.model.obs}
 
     # ---------- create ----------
@@ -64,7 +65,7 @@ class Creator:
         self.drafts = []                      # every clue written, kept for the record
         cands = []
         for i, a in enumerate(articles):
-            if not GRIM.search(a["title"]):
+            if not GRIM.search(a["title"] + " " + a["body"][:400]):
                 cands += self._write(i, articles, seed)
         rows, words = grid.make(cands, self.model, self.recipe, seed)[0]
         predicted = {u: [self.model.p(u, w["topic"], w["depth"], w["style"], w["crossing"])
@@ -75,7 +76,7 @@ class Creator:
 
     def _write(self, i, articles, seed):
         a = articles[i]
-        head, body = answer_options(a, articles)
+        head, body = (sorted(ws, key=lambda w: w in self.used) for ws in answer_options(a, articles))   # fresh answers first
         words = head[:2] + body[:2]
         if not words:
             return []
@@ -96,6 +97,7 @@ tricky: give only a loose but true kind (such as "Star", "City", "Company"), the
 Each fact is 4 to 10 words and includes another name or number from the news. Never use the answer word itself.
 
 If the answer is one part of a person's name, give the other part or say "Surname of", so only one word fits.
+Never name a child in a clue, and do not mention illness, accidents or death.
 Set skip to true for an answer that is a dull everyday word, a child or private person, or too obscure to be fair.
 
 Examples from made-up news, for the answer KOCHI:
@@ -151,15 +153,16 @@ tricky: kind "Star", link "who", fact "swapped his script for a microphone in Pu
         name = re.search(rf"[a-z,] ({c['answer'].title()})\b", a["body"]) is not None
         return {**c, "topic": a["topic"], "article": i,
                 "depth": "headline" if visible else "body",
-                "fun": 3 + 0.5 * name + 0.5 * (len(c["answer"]) >= 5)}
+                "fun": 3 + 0.5 * name + 0.5 * (len(c["answer"]) >= 5) - 2 * (c["answer"] in self.used)}
 
     # ---------- learn ----------
 
-    def learn(self, puzzle):
+    def learn(self, puzzle, explore=False):
         """Read the plays, work out what to change, change it. Returns the log entry."""
         before = self.state()
         self.model.learn(observations(puzzle))
-        self.recipe = best_recipe(self.model)
+        self.recipe = best_recipe(self.model, explore)
+        self.used += [w["answer"] for w in puzzle["words"]]
         self._keep_lessons(puzzle)
         self.version += 1
         after = self.state()
@@ -249,6 +252,7 @@ def join(c):
     """kind + link + fact as one readable phrase, or "" if the parts cannot fit together."""
     kind, link, fact = (str(c[k]).strip(" .,") for k in ("kind", "link", "fact"))
     fact = re.sub(r"^(who|whose|where|that|which|in which)\s+", "", fact, flags=re.I)
+    kind = re.sub(r",?\s+(who|whose|where|that|which|in which)$", "", kind, flags=re.I)
     if not kind or not fact:
         return ""
     first = fact.split()[0]
