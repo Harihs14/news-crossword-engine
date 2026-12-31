@@ -5,8 +5,8 @@ different readers. After each round the creator changes itself, using only how t
 
 The creator writes its clues with Claude. The player is a small open model on your own machine, so it stays the same.
 
-**Result of the submitted run:** the creator worked out what each reader knows without being told, but its final puzzles
-were not better than the untrained creator's (4 of 9 readers on target against 5 of 9). [NOTE.md](NOTE.md) explains why.
+**Result of the submitted run:** the creator worked out what two of the three readers know without being told, but its
+final puzzles were not better than the untrained creator's (4 of 9 readers on target against 5 of 9). [NOTE.md](NOTE.md) explains why.
 
 ## Run it
 

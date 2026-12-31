@@ -4,7 +4,7 @@ Harisudhan M
 
 **The idea.** The creator is never told what the three readers read. It starts at 50% for every kind of word and has to find out who knows what from their plays alone. To check that the learning is real, I also ran the untrained creator on the same three final days.
 
-**Result: it learned the readers, but the final puzzles did not improve.** In the learning rounds, the readers it got to 5 or 6 went 2, 1, 1, 2, 3 out of 3. On the three unseen days:
+**Result: it worked out two of the three readers, and the final puzzles did not improve.** In the learning rounds, the readers it got to 5 or 6 went 2, 1, 1, 2, 3 out of 3. On the three unseen days:
 
 | Creator | On target, first play | On target, 3 plays each | Average words off target |
 |---|---|---|---|
@@ -13,7 +13,7 @@ Harisudhan M
 
 Without that control, round 5 alone would have looked like success.
 
-**What the creator learned.** It worked out that each reader is strongest on one topic, which nobody told it, and that words in headlines are easy for everyone.
+**What the creator learned.** From the plays alone, it worked out that the sports fan knows sports and the entertainment fan knows entertainment. It never worked out the current affairs fan: it gave that fan 26% on current affairs details and 29% on sports. It also learned that words in headlines are easy for everyone.
 
 **Where it went wrong.** Three clues nobody could solve (CORRIDOR, RESERVE, CIVIC) made it believe current affairs details were hard even for the current affairs fan: 26% in its estimate, but that fan solved all of them in the finals. So it used too many headline words, and most final puzzles came out one word too easy. The next version gives each clue its own difficulty and explores more while learning. In a simulation with made-up readers it was on target 74% of the time, against 64% untrained and 70% for this version. It has not had a real run. It is on the `next-learner` branch, so `main` is exactly the code behind these results.
 
